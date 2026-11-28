@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-11-28T14:29:01.189924+00:00",
+  "generated_at": "2026-11-28T21:52:42.757170+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:kc3JVkMtYF8",
+      "source_url": "https://www.youtube.com/watch?v=kc3JVkMtYF8",
+      "title": "PARALLEL HISTORY: THE BOARD - 978 vs 70,712",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:3RPnKYoeuQs",
+      "source_url": "https://www.youtube.com/watch?v=3RPnKYoeuQs",
+      "title": "The Phone Log Lists Every Call",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ROJzdS6epNs",
+      "source_url": "https://www.youtube.com/watch?v=ROJzdS6epNs",
+      "title": "THE 209 TAKE: TRUMP, NVIDIA, AND THE BLACKMAIL WORD",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ivQHYZG_eFM",
+      "source_url": "https://www.youtube.com/watch?v=ivQHYZG_eFM",
+      "title": "Nine Years. Erased in a Week",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:lGyc0vzzsSA",
       "source_url": "https://www.youtube.com/watch?v=lGyc0vzzsSA",
@@ -251,34 +279,6 @@
       "source_id": "youtube:qje7sw-VC4o",
       "source_url": "https://www.youtube.com/watch?v=qje7sw-VC4o",
       "title": "Receipts of the Ancients | The Common Thread",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:C3ymrgjiJCo",
-      "source_url": "https://www.youtube.com/watch?v=C3ymrgjiJCo",
-      "title": "The Hit That Made the Prophet",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:AuD5k9owKs0",
-      "source_url": "https://www.youtube.com/watch?v=AuD5k9owKs0",
-      "title": "The Receipts They Never Showed",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ie2m7yLJ9mI",
-      "source_url": "https://www.youtube.com/watch?v=ie2m7yLJ9mI",
-      "title": "A Sheriff Spent Federal Money on Plate Readers",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:i72y5yVZATI",
-      "source_url": "https://www.youtube.com/watch?v=i72y5yVZATI",
-      "title": "RANKIN IS OUT. WHO IS NEXT?",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
