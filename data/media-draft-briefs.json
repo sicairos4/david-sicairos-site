@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-11-29T12:29:04.154825+00:00",
+  "generated_at": "2026-11-29T20:50:19.080451+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:D4VvV7S1-pY",
+      "source_url": "https://www.youtube.com/watch?v=D4VvV7S1-pY",
+      "title": "The Paper Trail Is the Story",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:s9D_rdtdqj4",
+      "source_url": "https://www.youtube.com/watch?v=s9D_rdtdqj4",
+      "title": "Help Fund a Fired Teacher's Public Records Fight",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:qoiyJWU5q64",
       "source_url": "https://www.youtube.com/watch?v=qoiyJWU5q64",
@@ -265,20 +279,6 @@
       "source_id": "youtube:Pjr2jPOyi-o",
       "source_url": "https://www.youtube.com/watch?v=Pjr2jPOyi-o",
       "title": "The System Is Stacked Against Us — 721 Pages Prove It",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:jpg28OS6Yq0",
-      "source_url": "https://www.youtube.com/watch?v=jpg28OS6Yq0",
-      "title": "TUNED — The 528 Session (30 min)",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:C8QUT9WyFTk",
-      "source_url": "https://www.youtube.com/watch?v=C8QUT9WyFTk",
-      "title": "ICE Broke a Car Window and Left a 1-Year-Old Alone — Still No Answers",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
