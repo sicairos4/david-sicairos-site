@@ -1,7 +1,109 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T02:55:14.667518+00:00",
+  "generated_at": "2026-11-30T14:19:23.306751+00:00",
   "items": [
+    {
+      "id": "youtube:AJbc6JFVtGc",
+      "platform": "youtube",
+      "title": "📍 WHERE THEY STAGE IS THE STORY",
+      "published_at": "2026-11-30T13:27:48+00:00",
+      "url": "https://www.youtube.com/watch?v=AJbc6JFVtGc",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T13:27:48+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T13:27:48+00:00",
+        "utc_epoch": 1796045268,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:k1A-qjDswtg",
+      "platform": "youtube",
+      "title": "Read the Count Before You Repeat It",
+      "published_at": "2026-11-30T13:00:50+00:00",
+      "url": "https://www.youtube.com/watch?v=k1A-qjDswtg",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T13:00:50+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T13:00:50+00:00",
+        "utc_epoch": 1796043650,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:Kai2pnxb0C0",
+      "platform": "youtube",
+      "title": "The MCOE Race Comes Down to One Small Gap",
+      "published_at": "2026-11-30T05:23:18+00:00",
+      "url": "https://www.youtube.com/watch?v=Kai2pnxb0C0",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T05:23:18+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T05:23:18+00:00",
+        "utc_epoch": 1796016198,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:ifWfh8-1GnU",
+      "platform": "youtube",
+      "title": "Certification Day Will Decide the MCOE Race",
+      "published_at": "2026-11-30T03:51:58+00:00",
+      "url": "https://www.youtube.com/watch?v=ifWfh8-1GnU",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T03:51:58+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T03:51:58+00:00",
+        "utc_epoch": 1796010718,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:Ti6ciGmmb3s",
+      "platform": "youtube",
+      "title": "471,151 Views in One Day, the Record Speaks",
+      "published_at": "2026-11-30T03:30:30+00:00",
+      "url": "https://www.youtube.com/watch?v=Ti6ciGmmb3s",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T03:30:30+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T03:30:30+00:00",
+        "utc_epoch": 1796009430,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:I3te7XbrD4E",
+      "platform": "youtube",
+      "title": "Macronutrients, 4, 4, 9, Fuel the Work",
+      "published_at": "2026-11-30T03:08:10+00:00",
+      "url": "https://www.youtube.com/watch?v=I3te7XbrD4E",
+      "description": "",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-11-30T03:08:10+00:00",
+        "precision": "second",
+        "utc_iso": "2026-11-30T03:08:10+00:00",
+        "utc_epoch": 1796008090,
+        "timezone_assumed_utc": false
+      }
+    },
     {
       "id": "youtube:nGFjATI6RA0",
       "platform": "youtube",
@@ -9,7 +111,7 @@
       "published_at": "2026-11-30T02:37:19+00:00",
       "url": "https://www.youtube.com/watch?v=nGFjATI6RA0",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-30T02:37:19+00:00",
@@ -26,7 +128,7 @@
       "published_at": "2026-11-30T02:26:00+00:00",
       "url": "https://www.youtube.com/watch?v=rbeoPtQHYA8",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-30T02:26:00+00:00",
@@ -43,7 +145,7 @@
       "published_at": "2026-11-29T15:06:07+00:00",
       "url": "https://www.youtube.com/watch?v=D4VvV7S1-pY",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-29T15:06:07+00:00",
@@ -60,7 +162,7 @@
       "published_at": "2026-11-29T12:28:17+00:00",
       "url": "https://www.youtube.com/watch?v=s9D_rdtdqj4",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-29T12:28:17+00:00",
@@ -77,7 +179,7 @@
       "published_at": "2026-11-29T01:20:48+00:00",
       "url": "https://www.youtube.com/watch?v=qoiyJWU5q64",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-29T01:20:48+00:00",
@@ -94,7 +196,7 @@
       "published_at": "2026-11-29T00:28:11+00:00",
       "url": "https://www.youtube.com/watch?v=amrj-dK3ujE",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-29T00:28:11+00:00",
@@ -111,7 +213,7 @@
       "published_at": "2026-11-28T22:25:52+00:00",
       "url": "https://www.youtube.com/watch?v=IHnmaqoIe14",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-28T22:25:52+00:00",
@@ -128,7 +230,7 @@
       "published_at": "2026-11-28T22:08:12+00:00",
       "url": "https://www.youtube.com/watch?v=_vJfv7jFOdQ",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-28T22:08:12+00:00",
@@ -145,7 +247,7 @@
       "published_at": "2026-11-28T22:05:18+00:00",
       "url": "https://www.youtube.com/watch?v=MQDC9R9uftg",
       "description": "",
-      "observed_at": "2026-11-30T02:55:14.667518+00:00",
+      "observed_at": "2026-11-30T14:19:23.306751+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-11-28T22:05:18+00:00",
@@ -4256,22 +4358,22 @@
   "sources": {
     "youtube": {
       "status": "ok",
-      "last_attempt_at": "2026-11-30T02:55:14.667518+00:00",
-      "last_success_at": "2026-11-30T02:55:14.667518+00:00",
+      "last_attempt_at": "2026-11-30T14:19:23.306751+00:00",
+      "last_success_at": "2026-11-30T14:19:23.306751+00:00",
       "returned_count": 15,
       "coverage": "recent_feed_window_not_full_archive"
     },
     "beehiiv": {
       "status": "blocked",
       "last_success_at": null,
-      "last_attempt_at": "2026-11-30T02:55:14.667518+00:00",
+      "last_attempt_at": "2026-11-30T14:19:23.306751+00:00",
       "error_type": "RuntimeError"
     },
     "spotify": {
       "status": "blocked",
       "last_success_at": null,
       "owner_reported_uploads": 8,
-      "last_attempt_at": "2026-11-30T02:55:14.667518+00:00",
+      "last_attempt_at": "2026-11-30T14:19:23.306751+00:00",
       "error_type": "RuntimeError"
     }
   }

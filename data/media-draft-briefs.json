@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-11-30T02:55:14.667518+00:00",
+  "generated_at": "2026-11-30T14:19:23.306751+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:AJbc6JFVtGc",
+      "source_url": "https://www.youtube.com/watch?v=AJbc6JFVtGc",
+      "title": "📍 WHERE THEY STAGE IS THE STORY",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:k1A-qjDswtg",
+      "source_url": "https://www.youtube.com/watch?v=k1A-qjDswtg",
+      "title": "Read the Count Before You Repeat It",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Kai2pnxb0C0",
+      "source_url": "https://www.youtube.com/watch?v=Kai2pnxb0C0",
+      "title": "The MCOE Race Comes Down to One Small Gap",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ifWfh8-1GnU",
+      "source_url": "https://www.youtube.com/watch?v=ifWfh8-1GnU",
+      "title": "Certification Day Will Decide the MCOE Race",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Ti6ciGmmb3s",
+      "source_url": "https://www.youtube.com/watch?v=Ti6ciGmmb3s",
+      "title": "471,151 Views in One Day, the Record Speaks",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:I3te7XbrD4E",
+      "source_url": "https://www.youtube.com/watch?v=I3te7XbrD4E",
+      "title": "Macronutrients, 4, 4, 9, Fuel the Work",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:nGFjATI6RA0",
       "source_url": "https://www.youtube.com/watch?v=nGFjATI6RA0",
@@ -237,48 +279,6 @@
       "source_id": "youtube:DDycgA6ioGQ",
       "source_url": "https://www.youtube.com/watch?v=DDycgA6ioGQ",
       "title": "Nine Years of Service, On the Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:lbUx0SgAlFA",
-      "source_url": "https://www.youtube.com/watch?v=lbUx0SgAlFA",
-      "title": "ILLEGALLY FIRED: Three Letters. One Answer in Writing.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:iNUkj43xDzg",
-      "source_url": "https://www.youtube.com/watch?v=iNUkj43xDzg",
-      "title": "Quoted Back, Word for Word",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8NGO4-3Ng_E",
-      "source_url": "https://www.youtube.com/watch?v=8NGO4-3Ng_E",
-      "title": "Macronutrients — 4. 4. 9.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:xsaPpzmDLGo",
-      "source_url": "https://www.youtube.com/watch?v=xsaPpzmDLGo",
-      "title": "Form 700, Explained: Read a Real Filing in Two Minutes",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:jat9gnJu7rA",
-      "source_url": "https://www.youtube.com/watch?v=jat9gnJu7rA",
-      "title": "Programming the Mind with the Quantum Universe",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:_TXXcP-A51U",
-      "source_url": "https://www.youtube.com/watch?v=_TXXcP-A51U",
-      "title": "The Paper Proves It — Resolution 2026-74 | Merced City Council",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
