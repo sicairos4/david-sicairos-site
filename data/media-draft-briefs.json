@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-11-29T20:50:19.080451+00:00",
+  "generated_at": "2026-11-30T02:55:14.667518+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:nGFjATI6RA0",
+      "source_url": "https://www.youtube.com/watch?v=nGFjATI6RA0",
+      "title": "The Math Is the Story, Protein Carbs Fats",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:rbeoPtQHYA8",
+      "source_url": "https://www.youtube.com/watch?v=rbeoPtQHYA8",
+      "title": "The Math Is the Story, Protein Carbs Fats",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:D4VvV7S1-pY",
       "source_url": "https://www.youtube.com/watch?v=D4VvV7S1-pY",
@@ -265,20 +279,6 @@
       "source_id": "youtube:_TXXcP-A51U",
       "source_url": "https://www.youtube.com/watch?v=_TXXcP-A51U",
       "title": "The Paper Proves It — Resolution 2026-74 | Merced City Council",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:2Nkt-P9ef8o",
-      "source_url": "https://www.youtube.com/watch?v=2Nkt-P9ef8o",
-      "title": "The Count Is the Story — 978 Votes Decide Merced's Schools",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Pjr2jPOyi-o",
-      "source_url": "https://www.youtube.com/watch?v=Pjr2jPOyi-o",
-      "title": "The System Is Stacked Against Us — 721 Pages Prove It",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
