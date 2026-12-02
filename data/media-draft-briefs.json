@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-02T00:21:44.571353+00:00",
+  "generated_at": "2026-12-02T21:58:48.168311+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:XAR378e6aTY",
+      "source_url": "https://www.youtube.com/watch?v=XAR378e6aTY",
+      "title": "Who Is ICE Recruiting, Read the Paper",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:T0BiNeE4eZw",
+      "source_url": "https://www.youtube.com/watch?v=T0BiNeE4eZw",
+      "title": "A Commutation Is a Record Too",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:_VtmOhrGGZc",
+      "source_url": "https://www.youtube.com/watch?v=_VtmOhrGGZc",
+      "title": "California Added Jobs, Who Got Hired",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:s3pHlC0TCVA",
+      "source_url": "https://www.youtube.com/watch?v=s3pHlC0TCVA",
+      "title": "A Jet Bridge Is Not a Courtroom",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:82hGWBWIOF4",
+      "source_url": "https://www.youtube.com/watch?v=82hGWBWIOF4",
+      "title": "Castle Garcia, the Record Comes First",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:WtYBpuiKOVs",
+      "source_url": "https://www.youtube.com/watch?v=WtYBpuiKOVs",
+      "title": "Portland, Read the Paper First",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:93QCYeE8YdE",
+      "source_url": "https://www.youtube.com/watch?v=93QCYeE8YdE",
+      "title": "Louisiana, the University, and the Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:2Z6Hfjq1UQg",
+      "source_url": "https://www.youtube.com/watch?v=2Z6Hfjq1UQg",
+      "title": "Louisiana, the University, and the Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ZZeum2yRRAI",
+      "source_url": "https://www.youtube.com/watch?v=ZZeum2yRRAI",
+      "title": "An ICE Stop at a Car Window",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:TPsLdj2hy7k",
+      "source_url": "https://www.youtube.com/watch?v=TPsLdj2hy7k",
+      "title": "Iran War Funding, Follow the Money",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:H80_ehffvH4",
+      "source_url": "https://www.youtube.com/watch?v=H80_ehffvH4",
+      "title": "CalPERS Bonuses, Whose Money Is It",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:IpIIpkmlO0E",
       "source_url": "https://www.youtube.com/watch?v=IpIIpkmlO0E",
@@ -202,83 +279,6 @@
       "source_id": "youtube:kc3JVkMtYF8",
       "source_url": "https://www.youtube.com/watch?v=kc3JVkMtYF8",
       "title": "PARALLEL HISTORY: THE BOARD - 978 vs 70,712",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:3RPnKYoeuQs",
-      "source_url": "https://www.youtube.com/watch?v=3RPnKYoeuQs",
-      "title": "The Phone Log Lists Every Call",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ROJzdS6epNs",
-      "source_url": "https://www.youtube.com/watch?v=ROJzdS6epNs",
-      "title": "THE 209 TAKE: TRUMP, NVIDIA, AND THE BLACKMAIL WORD",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ivQHYZG_eFM",
-      "source_url": "https://www.youtube.com/watch?v=ivQHYZG_eFM",
-      "title": "Nine Years. Erased in a Week",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/back-to-school-here-s-what-worked-this-week-topic-by-topic",
-      "source_url": "https://209connect.beehiiv.com/p/back-to-school-here-s-what-worked-this-week-topic-by-topic",
-      "title": "Back to school. Here's what worked this week — topic by topic.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:lGyc0vzzsSA",
-      "source_url": "https://www.youtube.com/watch?v=lGyc0vzzsSA",
-      "title": "NINE YEARS. ERASED IN A WEEK.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:E1FnVVdEGi0",
-      "source_url": "https://www.youtube.com/watch?v=E1FnVVdEGi0",
-      "title": "Macronutrients — 4. 4. 9",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:0vbuxUvNDjs",
-      "source_url": "https://www.youtube.com/watch?v=0vbuxUvNDjs",
-      "title": "Macronutrients — 4. 4. 9",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ZZ0bf5pF208",
-      "source_url": "https://www.youtube.com/watch?v=ZZ0bf5pF208",
-      "title": "Guilty on All Counts — Atwater Verdict, Split Screen",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:PzzqyLsWcZo",
-      "source_url": "https://www.youtube.com/watch?v=PzzqyLsWcZo",
-      "title": "Dole Is Closing — Atwater Plant, TV Frame",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:IIgpdfvUVB4",
-      "source_url": "https://www.youtube.com/watch?v=IIgpdfvUVB4",
-      "title": "Certification Nov 30 — MCOE Count, Split Screen",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ZdroGOARQQM",
-      "source_url": "https://www.youtube.com/watch?v=ZdroGOARQQM",
-      "title": "Thanksgiving Storm Knocks Out Power for 750,000+",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
