@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-01T04:59:57.245289+00:00",
+  "generated_at": "2026-12-02T00:21:44.571353+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:IpIIpkmlO0E",
+      "source_url": "https://www.youtube.com/watch?v=IpIIpkmlO0E",
+      "title": "The DMV, ICE, and the Paper Trail",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:YRftIl3OHTM",
+      "source_url": "https://www.youtube.com/watch?v=YRftIl3OHTM",
+      "title": "The Train Story, Read the Paper",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:m5tSOxnlE6s",
+      "source_url": "https://www.youtube.com/watch?v=m5tSOxnlE6s",
+      "title": "Why the LAUSD Walkout Matters",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:eHntBOhJRhc",
+      "source_url": "https://www.youtube.com/watch?v=eHntBOhJRhc",
+      "title": "After the SoCal Quake, Check the Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:qtYba9VxKpc",
+      "source_url": "https://www.youtube.com/watch?v=qtYba9VxKpc",
+      "title": "Title IX in LAUSD, Read the Rule",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-answer-came-back-today",
+      "source_url": "https://209connect.beehiiv.com/p/the-answer-came-back-today",
+      "title": "The Answer Came Back Today",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:dLhd1gd4q8w",
+      "source_url": "https://www.youtube.com/watch?v=dLhd1gd4q8w",
+      "title": "🇺🇸Please donate. I was fired after nine years as a Counselor and substitute teacher. #1stamendment",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:opSCQZhbzdU",
       "source_url": "https://www.youtube.com/watch?v=opSCQZhbzdU",
@@ -230,55 +279,6 @@
       "source_id": "youtube:ZdroGOARQQM",
       "source_url": "https://www.youtube.com/watch?v=ZdroGOARQQM",
       "title": "Thanksgiving Storm Knocks Out Power for 750,000+",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/70-712-didn-t-vote-certification-is-monday-and-the-recall-clock-hasn-t-started",
-      "source_url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote-certification-is-monday-and-the-recall-clock-hasn-t-started",
-      "title": "70,712 didn't vote — certification is Monday, and the recall clock hasn't started",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:rK3RvSWMVM8",
-      "source_url": "https://www.youtube.com/watch?v=rK3RvSWMVM8",
-      "title": "The System Angle",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Gk11TQ6Xu0U",
-      "source_url": "https://www.youtube.com/watch?v=Gk11TQ6Xu0U",
-      "title": "THE WAR CHEST: EVERY DOLLAR",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:-PWhbXM5oss",
-      "source_url": "https://www.youtube.com/watch?v=-PWhbXM5oss",
-      "title": "THE WAR CHEST: FUND 1 — DEC 1",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:A_Ud7astbGE",
-      "source_url": "https://www.youtube.com/watch?v=A_Ud7astbGE",
-      "title": "THE WAR CHEST: FIRED FOR SPEAKING",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ch6IJ1CcPSQ",
-      "source_url": "https://www.youtube.com/watch?v=ch6IJ1CcPSQ",
-      "title": "THE 209 TAKE: NVIDIA",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:jCLiEdF2C-U",
-      "source_url": "https://www.youtube.com/watch?v=jCLiEdF2C-U",
-      "title": "THE 209 TAKE: PATRIOTS",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
