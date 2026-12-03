@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-02T21:58:48.168311+00:00",
+  "generated_at": "2026-12-03T21:46:22.132180+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:lUqaYNw_PlI",
+      "source_url": "https://www.youtube.com/watch?v=lUqaYNw_PlI",
+      "title": "Voluntary Departures, Read the Fine Print",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:XAR378e6aTY",
       "source_url": "https://www.youtube.com/watch?v=XAR378e6aTY",
@@ -272,13 +279,6 @@
       "source_id": "youtube:MQDC9R9uftg",
       "source_url": "https://www.youtube.com/watch?v=MQDC9R9uftg",
       "title": "THE 209 TAKE: 9,700 POUNDS OF LEAD, ONE DAY BEFORE THANKSGIVING",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:kc3JVkMtYF8",
-      "source_url": "https://www.youtube.com/watch?v=kc3JVkMtYF8",
-      "title": "PARALLEL HISTORY: THE BOARD - 978 vs 70,712",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
