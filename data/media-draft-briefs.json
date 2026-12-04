@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-03T21:46:22.132180+00:00",
+  "generated_at": "2026-12-04T11:14:09.740185+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:YH7rF2ElggA",
+      "source_url": "https://www.youtube.com/watch?v=YH7rF2ElggA",
+      "title": "Today's Fight",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:aDyiRNB0ItM",
+      "source_url": "https://www.youtube.com/watch?v=aDyiRNB0ItM",
+      "title": "vid prop1 youtube 0458o18",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:2r2jQXYEErM",
+      "source_url": "https://www.youtube.com/watch?v=2r2jQXYEErM",
+      "title": "A Recall Starts With 100 Names",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:xoZo3Q92Ua4",
+      "source_url": "https://www.youtube.com/watch?v=xoZo3Q92Ua4",
+      "title": "vid atwater 0828",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:pDBMYkp3-8c",
+      "source_url": "https://www.youtube.com/watch?v=pDBMYkp3-8c",
+      "title": "Read the Record With Me: The Form 460",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Vvaz_1isRPE",
+      "source_url": "https://www.youtube.com/watch?v=Vvaz_1isRPE",
+      "title": "Mendota ICE Meeting: Farmers, School Leaders & Officials Pack City Hall",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:lUqaYNw_PlI",
       "source_url": "https://www.youtube.com/watch?v=lUqaYNw_PlI",
@@ -237,48 +279,6 @@
       "source_id": "youtube:D4VvV7S1-pY",
       "source_url": "https://www.youtube.com/watch?v=D4VvV7S1-pY",
       "title": "The Paper Trail Is the Story",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:s9D_rdtdqj4",
-      "source_url": "https://www.youtube.com/watch?v=s9D_rdtdqj4",
-      "title": "Help Fund a Fired Teacher's Public Records Fight",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:qoiyJWU5q64",
-      "source_url": "https://www.youtube.com/watch?v=qoiyJWU5q64",
-      "title": "Maga influencer Cam Higby and Rebel doxxed me and directed his followers to call my school district.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:amrj-dK3ujE",
-      "source_url": "https://www.youtube.com/watch?v=amrj-dK3ujE",
-      "title": "Help Fund a Fired Teacher's Public Records Fight",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:IHnmaqoIe14",
-      "source_url": "https://www.youtube.com/watch?v=IHnmaqoIe14",
-      "title": "Certification Day is November 30 — MCOE",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:_vJfv7jFOdQ",
-      "source_url": "https://www.youtube.com/watch?v=_vJfv7jFOdQ",
-      "title": "The Recall Is Coming",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:MQDC9R9uftg",
-      "source_url": "https://www.youtube.com/watch?v=MQDC9R9uftg",
-      "title": "THE 209 TAKE: 9,700 POUNDS OF LEAD, ONE DAY BEFORE THANKSGIVING",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
