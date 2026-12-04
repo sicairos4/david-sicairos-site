@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T11:14:09.740185+00:00",
+  "generated_at": "2026-12-04T19:52:49.326315+00:00",
   "items": [
     {
       "id": "youtube:YH7rF2ElggA",
@@ -9,7 +9,7 @@
       "published_at": "2026-12-04T05:13:05+00:00",
       "url": "https://www.youtube.com/watch?v=YH7rF2ElggA",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T05:13:05+00:00",
@@ -26,7 +26,7 @@
       "published_at": "2026-12-04T03:46:34+00:00",
       "url": "https://www.youtube.com/watch?v=aDyiRNB0ItM",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T03:46:34+00:00",
@@ -43,7 +43,7 @@
       "published_at": "2026-12-04T03:44:56+00:00",
       "url": "https://www.youtube.com/watch?v=2r2jQXYEErM",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T03:44:56+00:00",
@@ -60,7 +60,7 @@
       "published_at": "2026-12-04T03:43:45+00:00",
       "url": "https://www.youtube.com/watch?v=xoZo3Q92Ua4",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T03:43:45+00:00",
@@ -77,7 +77,7 @@
       "published_at": "2026-12-04T03:43:12+00:00",
       "url": "https://www.youtube.com/watch?v=pDBMYkp3-8c",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T03:43:12+00:00",
@@ -94,7 +94,7 @@
       "published_at": "2026-12-04T03:40:33+00:00",
       "url": "https://www.youtube.com/watch?v=Vvaz_1isRPE",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-04T03:40:33+00:00",
@@ -111,7 +111,7 @@
       "published_at": "2026-12-03T00:46:10+00:00",
       "url": "https://www.youtube.com/watch?v=lUqaYNw_PlI",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-03T00:46:10+00:00",
@@ -128,7 +128,7 @@
       "published_at": "2026-12-02T18:28:04+00:00",
       "url": "https://www.youtube.com/watch?v=XAR378e6aTY",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T18:28:04+00:00",
@@ -145,7 +145,7 @@
       "published_at": "2026-12-02T15:28:01+00:00",
       "url": "https://www.youtube.com/watch?v=T0BiNeE4eZw",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T15:28:01+00:00",
@@ -162,7 +162,7 @@
       "published_at": "2026-12-02T08:50:51+00:00",
       "url": "https://www.youtube.com/watch?v=_VtmOhrGGZc",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T08:50:51+00:00",
@@ -179,7 +179,7 @@
       "published_at": "2026-12-02T08:40:12+00:00",
       "url": "https://www.youtube.com/watch?v=s3pHlC0TCVA",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T08:40:12+00:00",
@@ -196,7 +196,7 @@
       "published_at": "2026-12-02T08:29:53+00:00",
       "url": "https://www.youtube.com/watch?v=82hGWBWIOF4",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T08:29:53+00:00",
@@ -213,7 +213,7 @@
       "published_at": "2026-12-02T08:19:26+00:00",
       "url": "https://www.youtube.com/watch?v=WtYBpuiKOVs",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T08:19:26+00:00",
@@ -230,7 +230,7 @@
       "published_at": "2026-12-02T08:09:08+00:00",
       "url": "https://www.youtube.com/watch?v=93QCYeE8YdE",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T08:09:08+00:00",
@@ -247,7 +247,7 @@
       "published_at": "2026-12-02T05:57:03+00:00",
       "url": "https://www.youtube.com/watch?v=2Z6Hfjq1UQg",
       "description": "",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-02T05:57:03+00:00",
@@ -400,7 +400,7 @@
       "published_at": "Tue, 01 Dec 2026 06:43:23 +0000",
       "url": "https://209connect.beehiiv.com/p/the-answer-came-back-today",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 01 Dec 2026 06:43:23 +0000",
@@ -859,7 +859,7 @@
       "published_at": "Sat, 28 Nov 2026 02:58:30 +0000",
       "url": "https://209connect.beehiiv.com/p/back-to-school-here-s-what-worked-this-week-topic-by-topic",
       "description": "What worked this week, topic by topic — and how it fits together.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 28 Nov 2026 02:58:30 +0000",
@@ -995,7 +995,7 @@
       "published_at": "Fri, 27 Nov 2026 00:45:01 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote-certification-is-monday-and-the-recall-clock-hasn-t-started",
       "description": "The MCOE race is 978 votes. Here is what happens next — and why the work starts now.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 27 Nov 2026 00:45:01 +0000",
@@ -1862,7 +1862,7 @@
       "published_at": "Mon, 23 Nov 2026 20:31:30 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 23 Nov 2026 20:31:30 +0000",
@@ -2831,7 +2831,7 @@
       "published_at": "Fri, 20 Nov 2026 21:32:43 +0000",
       "url": "https://209connect.beehiiv.com/p/the-race-is-decided-the-work-isn-t",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 20 Nov 2026 21:32:43 +0000",
@@ -3460,7 +3460,7 @@
       "published_at": "Tue, 17 Nov 2026 16:03:02 +0000",
       "url": "https://209connect.beehiiv.com/p/1-947-ballots-left",
       "description": "Boyenga 33,067, Lopez 32,059, about 1,947 ballots left. The next count is Tuesday, Nov 17, at 5:00 PM PT. Do not report a winner.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 17 Nov 2026 16:03:02 +0000",
@@ -4769,7 +4769,7 @@
       "published_at": "Tue, 03 Nov 2026 21:11:24 +0000",
       "url": "https://209connect.beehiiv.com/p/21-microbrands",
       "description": "I’ve been connecting the work behind the scenes—making more time for local news, personal stories, and tools you can use.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 03 Nov 2026 21:11:24 +0000",
@@ -4939,7 +4939,7 @@
       "published_at": "Sun, 18 Oct 2026 18:23:32 +0000",
       "url": "https://209connect.beehiiv.com/p/16-days-out",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 18 Oct 2026 18:23:32 +0000",
@@ -5007,7 +5007,7 @@
       "published_at": "Thu, 15 Oct 2026 00:30:00 +0000",
       "url": "https://209connect.beehiiv.com/p/209audit-public-records-transparency-and-civic-accountability",
       "description": "A citizen-led framework for following the systems behind public decisions.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Thu, 15 Oct 2026 00:30:00 +0000",
@@ -5024,7 +5024,7 @@
       "published_at": "Mon, 28 Sep 2026 19:33:34 +0000",
       "url": "https://209connect.beehiiv.com/p/who-gets-to-ask-the-question",
       "description": "Better systems start with better questions. What happens when an educator, parent, or reporter asks one?",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 28 Sep 2026 19:33:34 +0000",
@@ -5041,7 +5041,7 @@
       "published_at": "Tue, 22 Sep 2026 16:39:43 +0000",
       "url": "https://209connect.beehiiv.com/p/over-the-last-several-weeks-something-has-been-changing",
       "description": "I did not expect this many people to understand.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Sep 2026 16:39:43 +0000",
@@ -5058,7 +5058,7 @@
       "published_at": "Fri, 18 Sep 2026 16:16:14 +0000",
       "url": "https://209connect.beehiiv.com/p/today-marks-one-year",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 18 Sep 2026 16:16:14 +0000",
@@ -5075,7 +5075,7 @@
       "published_at": "Tue, 15 Sep 2026 17:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/i-am-still-learning",
       "description": "The work is getting bigger than one story",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 15 Sep 2026 17:00:00 +0000",
@@ -5092,7 +5092,7 @@
       "published_at": "Fri, 11 Sep 2026 18:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/people-are-starting-to-speak-up",
       "description": "What I have been hearing across the valley this week, and why it matters.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 11 Sep 2026 18:00:00 +0000",
@@ -5109,7 +5109,7 @@
       "published_at": "Tue, 08 Sep 2026 16:06:14 +0000",
       "url": "https://209connect.beehiiv.com/p/check-in",
       "description": "Labor Day weekend is over, and September is starting to feel real.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 08 Sep 2026 16:06:14 +0000",
@@ -5126,7 +5126,7 @@
       "published_at": "Fri, 04 Sep 2026 23:17:00 +0000",
       "url": "https://209connect.beehiiv.com/p/the-records-are-starting-to-come-in-here-is-what-happens-next",
       "description": "A response is not the finish line. It is where you compare what you asked for, what arrived, and what is still missing.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 04 Sep 2026 23:17:00 +0000",
@@ -5143,7 +5143,7 @@
       "published_at": "Wed, 02 Sep 2026 00:17:07 +0000",
       "url": "https://209connect.beehiiv.com/p/the-deadline-passed-the-work-did-not",
       "description": "Some answers come through public records. Others require patience, documentation, and making sure institutions follow their own process.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Wed, 02 Sep 2026 00:17:07 +0000",
@@ -5160,7 +5160,7 @@
       "published_at": "Fri, 28 Aug 2026 19:26:00 +0000",
       "url": "https://209connect.beehiiv.com/p/deadline-expires-today",
       "description": "Here are the records.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 28 Aug 2026 19:26:00 +0000",
@@ -5177,7 +5177,7 @@
       "published_at": "Wed, 26 Aug 2026 00:33:23 +0000",
       "url": "https://209connect.beehiiv.com/p/a-quick-check-in-from-me",
       "description": "Taking a short summer reset",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Wed, 26 Aug 2026 00:33:23 +0000",
@@ -5194,7 +5194,7 @@
       "published_at": "Sat, 22 Aug 2026 15:55:14 +0000",
       "url": "https://209connect.beehiiv.com/p/lawsuit-is-moving",
       "description": "The case is moving forward. So is the work of the audit, following the public record.",
-      "observed_at": "2026-12-04T11:14:09.740185+00:00",
+      "observed_at": "2026-12-04T19:52:49.326315+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 22 Aug 2026 15:55:14 +0000",
@@ -5225,15 +5225,15 @@
   "sources": {
     "youtube": {
       "status": "ok",
-      "last_attempt_at": "2026-12-04T11:14:09.740185+00:00",
-      "last_success_at": "2026-12-04T11:14:09.740185+00:00",
+      "last_attempt_at": "2026-12-04T19:52:49.326315+00:00",
+      "last_success_at": "2026-12-04T19:52:49.326315+00:00",
       "returned_count": 15,
       "coverage": "recent_feed_window_not_full_archive"
     },
     "beehiiv": {
       "status": "ok",
-      "last_attempt_at": "2026-12-04T11:14:09.740185+00:00",
-      "last_success_at": "2026-12-04T11:14:09.740185+00:00",
+      "last_attempt_at": "2026-12-04T19:52:49.326315+00:00",
+      "last_success_at": "2026-12-04T19:52:49.326315+00:00",
       "returned_count": 20,
       "coverage": "public_feed_window",
       "feed_url": "https://rss.beehiiv.com/feeds/o5XABkm90h.xml"
@@ -5242,7 +5242,7 @@
       "status": "blocked",
       "last_success_at": null,
       "owner_reported_uploads": 8,
-      "last_attempt_at": "2026-12-04T11:14:09.740185+00:00",
+      "last_attempt_at": "2026-12-04T19:52:49.326315+00:00",
       "error_type": "RuntimeError"
     }
   }
