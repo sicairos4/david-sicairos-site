@@ -122,6 +122,19 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3xko3mark2n",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "JUSTICE TOOK 17 YEARS. Nidal Hasan was executed by firing squad Saturday at Fort Hood, pronounced dead at 1:17 p.m. He k",
+      "caption": "JUSTICE TOOK 17 YEARS. Nidal Hasan was executed by firing squad Saturday at Fort Hood, pronounced dead at 1:17 p.m. He killed 13 and wounded 32 in 2009. First US military firing squad execution since WWII. 55 victims and family witnessed it.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-06T00:26:13.174Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3xko3mark2n",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3v6ohxazs2x",
       "platform": "bluesky",
       "kind": "conversation",
@@ -265,17 +278,17 @@
       "origin": "public_bluesky"
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n3su77wqz72i",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "A recall is not a theory in California. Orange Unified recalled two trustees in 2024. Temecula Valley recalled its board",
-      "caption": "A recall is not a theory in California. Orange Unified recalled two trustees in 2024. Temecula Valley recalled its board president in 2024. Both organized, both close, both started with people learning the process. #centralcalrecall27",
-      "account": "@davidsicairos.bsky.social",
+      "id": "youtube-joqk-lmS3QU",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "🏛️ MY PRO SE MUHSD CASE IS MOVING FORWARD IN FEDERAL COURT. #209Audit #mercedcounty #209 #history",
+      "caption": "🏛️ MY PRO SE MUHSD CASE IS MOVING FORWARD IN FEDERAL COURT.\n\nWhen you file pro se in federal court, your complaint goes through judicial review before summonses go out.\n\nThe judge signed the order on November 30, and the core of the case is moving forward.\n\nI have until December 30 to file an amended complaint to tighten the secondary claims, which means my real mailing deadline is about a week earlier.\n\nI am using the judge's roadmap and sharpening the exact facts, including the record naming Brett.\n\nThat lawsuit is only one piece of one uniform system.\n\nMy doctoral coursework, my dissertation research, my CPRA public records requests, and my 209 Audit all feed the exact same engine.\n\nThey are not scattered side projects.\n\nThey are one unified body of work that serves the public as a real resource and becomes part of my published research as a doctoral student.\n\nWhen my research is published, the live receipts, the records, and the case history will all be right there in the open.\n\nI built it on my own laptop, my own cloud, my own tools, and my own money.\n\nOver the last few weeks, I engineered a Phase Zero system out of Atwater that scaled into 18 micro brands and 44 digital touchpoints.\n\nWhen a local AI agent locked up mid week, I spent 18 straight hours moving the core engine into the cloud on Supabase, Cloudflare Workers, and GitHub so it runs automatically without babysitting.\n\nI do not think I am better than anybody.\n\nI just refuse to look away when institutions fail, and I am showing what one person can build.\n\nMore pieces of this rollout are coming all month.\n\nStick around.\n\n#209Audit #TheSovereignEducator #209Accountability #DoctorateAsAWeapon #DissertationData",
+      "account": "David Sicairos · YouTube",
       "brand": "David Sicairos",
-      "published_at": "2026-12-04T03:33:31.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n3su77wqz72i",
-      "thumbnail": null,
-      "origin": "public_bluesky"
+      "published_at": "2026-12-05T22:02:32+00:00",
+      "url": "https://www.youtube.com/watch?v=joqk-lmS3QU",
+      "thumbnail": "https://i3.ytimg.com/vi/joqk-lmS3QU/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
       "id": "youtube-YH7rF2ElggA",
@@ -458,30 +471,17 @@
       "url": "https://www.youtube.com/watch?v=93QCYeE8YdE",
       "thumbnail": "https://i2.ytimg.com/vi/93QCYeE8YdE/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-2Z6Hfjq1UQg",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Louisiana, the University, and the Record",
-      "caption": "🎓 LOUISIANA, A UNIVERSITY, AND THE RECORD. When a university story crosses state lines, the paper crosses with it, who decided, who paid, and what the record says, the audit reads the paper, watch the full breakdown on 209 Media. #Education #209Media\n\nFull breakdown in the 209connect newsletter every Tuesday: https://209connect.beehiiv.com/\nSubscribe to 209 Media on YouTube for the next short.\n---\nSubscribe for the systems read on Central Valley power: https://www.youtube.com/@sicairosdavid\nThe receipts behind this, every Tuesday: https://209connect.beehiiv.com/subscribe\nFull audit hub: https://sicairos4.github.io/david-sicairos-site/209-audit.html\nMore: IG @209media.connect · TikTok @sicairosdavid",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-02T05:57:03+00:00",
-      "url": "https://www.youtube.com/watch?v=2Z6Hfjq1UQg",
-      "thumbnail": "https://i3.ytimg.com/vi/2Z6Hfjq1UQg/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-05T18:59:15.894138+00:00",
+      "collected_at": "2026-12-06T00:58:57.979384+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-05T18:59:16.018014+00:00",
+      "collected_at": "2026-12-06T00:58:58.569227+00:00",
       "count": 15
     }
   },
