@@ -476,12 +476,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-06T08:52:15.123085+00:00",
+      "collected_at": "2026-12-06T17:53:12.601747+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-06T08:52:15.451348+00:00",
+      "collected_at": "2026-12-06T17:53:12.944205+00:00",
       "count": 15
     }
   },
