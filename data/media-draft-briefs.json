@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-05T20:56:55.258629+00:00",
+  "generated_at": "2026-12-06T02:41:15.261223+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:joqk-lmS3QU",
+      "source_url": "https://www.youtube.com/watch?v=joqk-lmS3QU",
+      "title": "🏛️ MY PRO SE MUHSD CASE IS MOVING FORWARD IN FEDERAL COURT. #209Audit #mercedcounty #209 #history",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:YH7rF2ElggA",
       "source_url": "https://www.youtube.com/watch?v=YH7rF2ElggA",
@@ -272,13 +279,6 @@
       "source_id": "youtube:rbeoPtQHYA8",
       "source_url": "https://www.youtube.com/watch?v=rbeoPtQHYA8",
       "title": "The Math Is the Story, Protein Carbs Fats",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:D4VvV7S1-pY",
-      "source_url": "https://www.youtube.com/watch?v=D4VvV7S1-pY",
-      "title": "The Paper Trail Is the Story",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
