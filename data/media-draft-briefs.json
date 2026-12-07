@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-07T02:50:51.262453+00:00",
+  "generated_at": "2026-12-07T14:08:49.908652+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
+      "source_url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
+      "title": "My Federal Case Against MUHSD Is Moving Forward",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:joqk-lmS3QU",
       "source_url": "https://www.youtube.com/watch?v=joqk-lmS3QU",
@@ -271,13 +278,6 @@
     {
       "source_id": "youtube:nGFjATI6RA0",
       "source_url": "https://www.youtube.com/watch?v=nGFjATI6RA0",
-      "title": "The Math Is the Story, Protein Carbs Fats",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:rbeoPtQHYA8",
-      "source_url": "https://www.youtube.com/watch?v=rbeoPtQHYA8",
       "title": "The Math Is the Story, Protein Carbs Fats",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
