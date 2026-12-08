@@ -122,32 +122,6 @@
       "caption_is_excerpt": true
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n446zewwok2a",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "29,000 CSU faculty voted 97% to authorize a strike. 22 campuses. February 1, 2027 is the date if no contract is reached,",
-      "caption": "29,000 CSU faculty voted 97% to authorize a strike. 22 campuses. February 1, 2027 is the date if no contract is reached, pending fact finding ending December 10. A deal could still avert it. Students and faculty deserve a funded system.",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-07T20:41:05.844Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n446zewwok2a",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n43ugwdaus2r",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Today at 2 PM the Fresno County Airport Land Use Commission takes up Item C, Data Center Prohibition TA-26-001. The City",
-      "caption": "Today at 2 PM the Fresno County Airport Land Use Commission takes up Item C, Data Center Prohibition TA-26-001. The City of Fresno proposes banning data centers citywide for 10 years, with exemptions for accessory server rooms and telecom facilities.",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-07T17:31:49.127Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n43ugwdaus2r",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
       "id": "youtube-joqk-lmS3QU",
       "platform": "youtube",
       "kind": "video",
@@ -346,12 +320,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-07T22:09:38.669699+00:00",
-      "count": 2
+      "collected_at": "2026-12-08T07:42:03.024588+00:00",
+      "count": 0
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-07T22:09:38.843999+00:00",
+      "collected_at": "2026-12-08T07:42:03.141803+00:00",
       "count": 15
     }
   },
