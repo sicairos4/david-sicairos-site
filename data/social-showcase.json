@@ -122,6 +122,45 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n46ki6fx5v25",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "UC Merced is watching. 1,516 people viewed my LinkedIn in 90 days. 27 work at UC Merced. They are reading the Merced pub",
+      "caption": "UC Merced is watching. 1,516 people viewed my LinkedIn in 90 days. 27 work at UC Merced. They are reading the Merced public school stories and the Ana Boyenga money trail. The record is being read by the people who run the institutions. This is remarkable work. 209connect.com",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-08T19:11:31.799562Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n46ki6fx5v25",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n46j7qbojk2p",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "209connect.beehiiv.com/p/my-federal...",
+      "caption": "209connect.beehiiv.com/p/my-federal...",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-08T18:48:55.959Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n46j7qbojk2p",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uwl6atgpbqehumm7b74nklox/bafkreihrknd3lcobtnepnmz6mvl5d556l6xryrdyrhtmuyj5kxjdlfpszy",
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n46iv6qpo22p",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "My Federal Case Against MUHSD Is Moving Forward",
+      "caption": "My Federal Case Against MUHSD Is Moving Forward\n209connect.beehiiv.com/p/my-federal...",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-08T18:43:02.032Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n46iv6qpo22p",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uwl6atgpbqehumm7b74nklox/bafkreihrknd3lcobtnepnmz6mvl5d556l6xryrdyrhtmuyj5kxjdlfpszy",
+      "origin": "public_bluesky"
+    },
+    {
       "id": "youtube-joqk-lmS3QU",
       "platform": "youtube",
       "kind": "video",
@@ -320,12 +359,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-08T07:42:03.024588+00:00",
-      "count": 0
+      "collected_at": "2026-12-08T19:48:44.036394+00:00",
+      "count": 3
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-08T07:42:03.141803+00:00",
+      "collected_at": "2026-12-08T19:48:44.271375+00:00",
       "count": 15
     }
   },
