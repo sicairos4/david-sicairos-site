@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-09T02:05:36.736934+00:00",
+  "generated_at": "2026-12-09T15:25:13.519629+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:m37PuaeFJa4",
+      "source_url": "https://www.youtube.com/watch?v=m37PuaeFJa4",
+      "title": "The Rollout Starts Now, The 209 Audit",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:OwJDVZv3TmE",
       "source_url": "https://www.youtube.com/watch?v=OwJDVZv3TmE",
@@ -272,13 +279,6 @@
       "source_id": "youtube:kylwZS7ScNA",
       "source_url": "https://www.youtube.com/watch?v=kylwZS7ScNA",
       "title": "The People Did Not Vote in the MCOE Race",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:AJbc6JFVtGc",
-      "source_url": "https://www.youtube.com/watch?v=AJbc6JFVtGc",
-      "title": "📍 WHERE THEY STAGE IS THE STORY",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
