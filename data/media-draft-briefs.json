@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-08T15:51:14.611739+00:00",
+  "generated_at": "2026-12-09T02:05:36.736934+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:OwJDVZv3TmE",
+      "source_url": "https://www.youtube.com/watch?v=OwJDVZv3TmE",
+      "title": "Albemarle and the Intentional Life",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:9pctBpPQSyg",
+      "source_url": "https://www.youtube.com/watch?v=9pctBpPQSyg",
+      "title": "The Xiong Flip, Read the Paper",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:1sHlM7gNCrM",
+      "source_url": "https://www.youtube.com/watch?v=1sHlM7gNCrM",
+      "title": "Veterans Day Parade, Merced County Shows Up",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:2ZkPzcAPXU0",
+      "source_url": "https://www.youtube.com/watch?v=2ZkPzcAPXU0",
+      "title": "The Valedictorian Earned the Mic",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:3KuWuMdcmgg",
+      "source_url": "https://www.youtube.com/watch?v=3KuWuMdcmgg",
+      "title": "UC Regents, Weapons, and the Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Gf9f3-LNOZo",
+      "source_url": "https://www.youtube.com/watch?v=Gf9f3-LNOZo",
+      "title": "Who Is ICE Recruiting, Read the Paper",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
       "source_url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
@@ -237,48 +279,6 @@
       "source_id": "youtube:AJbc6JFVtGc",
       "source_url": "https://www.youtube.com/watch?v=AJbc6JFVtGc",
       "title": "📍 WHERE THEY STAGE IS THE STORY",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:k1A-qjDswtg",
-      "source_url": "https://www.youtube.com/watch?v=k1A-qjDswtg",
-      "title": "Read the Count Before You Repeat It",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Kai2pnxb0C0",
-      "source_url": "https://www.youtube.com/watch?v=Kai2pnxb0C0",
-      "title": "The MCOE Race Comes Down to One Small Gap",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ifWfh8-1GnU",
-      "source_url": "https://www.youtube.com/watch?v=ifWfh8-1GnU",
-      "title": "Certification Day Will Decide the MCOE Race",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Ti6ciGmmb3s",
-      "source_url": "https://www.youtube.com/watch?v=Ti6ciGmmb3s",
-      "title": "471,151 Views in One Day, the Record Speaks",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:I3te7XbrD4E",
-      "source_url": "https://www.youtube.com/watch?v=I3te7XbrD4E",
-      "title": "Macronutrients, 4, 4, 9, Fuel the Work",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:nGFjATI6RA0",
-      "source_url": "https://www.youtube.com/watch?v=nGFjATI6RA0",
-      "title": "The Math Is the Story, Protein Carbs Fats",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
