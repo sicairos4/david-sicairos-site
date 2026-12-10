@@ -122,41 +122,15 @@
       "caption_is_excerpt": true
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4ab7s2jrs2i",
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4c3w22qnk2x",
       "platform": "bluesky",
       "kind": "conversation",
-      "title": "Sleep is math, not luck. Seven to nine hours, same bedtime, same wake time, dark room, cool air. One late night costs tw",
-      "caption": "Sleep is math, not luck. Seven to nine hours, same bedtime, same wake time, dark room, cool air. One late night costs two days of sharp thinking. Protect the sleep and the work protects itself.",
+      "title": "MISSING: Dorothy Chandler, 79, left her Fresno home Dec 2 for a walk near Hwy 180 & Hume Lake Rd. Her gray Kia Soul was ",
+      "caption": "MISSING: Dorothy Chandler, 79, left her Fresno home Dec 2 for a walk near Hwy 180 & Hume Lake Rd. Her gray Kia Soul was found empty Dec 4 by the locked Kings Canyon gate. 60 searchers, K9s & drones remain. No new clues. Near Hume Lake Dec 2-4? Call Fresno County Sheriff: 559 600 3111",
       "account": "@davidsicairos.bsky.social",
       "brand": "David Sicairos",
-      "published_at": "2026-12-09T11:31:06.166996+00:00",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4ab7s2jrs2i",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4a7apzjn52j",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "A morning walk is the cheapest system that works. Same time, same route, no phone in your hand. Ten minutes of moving be",
-      "caption": "A morning walk is the cheapest system that works. Same time, same route, no phone in your hand. Ten minutes of moving before the day starts changes the whole day. Start small and keep the streak.",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-09T10:55:50.256095+00:00",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4a7apzjn52j",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4a5cq6zvm2t",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Your water comes from a district with a board, a budget and a public meeting. The board sets the rates and approves the ",
-      "caption": "Your water comes from a district with a board, a budget and a public meeting. The board sets the rates and approves the wells. When rates rise, that is a board decision made in the open. Find your district and read its next agenda.",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-09T10:21:09.750556+00:00",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4a5cq6zvm2t",
+      "published_at": "2026-12-10T05:01:30.982Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4c3w22qnk2x",
       "thumbnail": null,
       "origin": "public_bluesky"
     },
@@ -359,12 +333,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-09T18:57:57.635427+00:00",
-      "count": 3
+      "collected_at": "2026-12-10T08:17:57.459004+00:00",
+      "count": 1
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-09T18:57:57.750496+00:00",
+      "collected_at": "2026-12-10T08:17:57.615482+00:00",
       "count": 15
     }
   },
