@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-14T02:10:00.265999+00:00",
+  "generated_at": "2026-12-14T17:56:36.220993+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:K9avP-0OuTA",
+      "source_url": "https://www.youtube.com/watch?v=K9avP-0OuTA",
+      "title": "Merced Is Getting $3.95 Million. Watch Where It Goes.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:m37PuaeFJa4",
       "source_url": "https://www.youtube.com/watch?v=m37PuaeFJa4",
@@ -272,13 +279,6 @@
       "source_id": "youtube:CPGGq71sXXI",
       "source_url": "https://www.youtube.com/watch?v=CPGGq71sXXI",
       "title": "The MCOE Numbers, Read Straight From the Paper",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:kylwZS7ScNA",
-      "source_url": "https://www.youtube.com/watch?v=kylwZS7ScNA",
-      "title": "The People Did Not Vote in the MCOE Race",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
