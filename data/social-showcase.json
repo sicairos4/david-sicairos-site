@@ -122,6 +122,45 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4m2ocibw227",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Wr",
+      "caption": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Write what was promised. Write what it costs. Write when proof is due. Which promise will you track first? #209Audit",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-14T04:05:53.000Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4m2ocibw227",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4lztkbdhi2z",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Wr",
+      "caption": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Write the date proof is due. Then ask for that proof in public. Which decision will you follow first? #209Audit",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-14T03:50:55.000Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4lztkbdhi2z",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "youtube-K9avP-0OuTA",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Merced Is Getting $3.95 Million. Watch Where It Goes.",
+      "caption": "209connect.com\nPhase two Monday. Phase one showed the record. Phase two teaches how to read it. Follow the money, read the packet, watch where it goes.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-14T15:13:28+00:00",
+      "url": "https://www.youtube.com/watch?v=K9avP-0OuTA",
+      "thumbnail": "https://i4.ytimg.com/vi/K9avP-0OuTA/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-m37PuaeFJa4",
       "platform": "youtube",
       "kind": "video",
@@ -302,57 +341,18 @@
       "url": "https://www.youtube.com/watch?v=Vvaz_1isRPE",
       "thumbnail": "https://i3.ytimg.com/vi/Vvaz_1isRPE/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-lUqaYNw_PlI",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Voluntary Departures, Read the Fine Print",
-      "caption": "📄 VOLUNTARY HAS FINE PRINT. When a departure is called voluntary, read the paper behind the word, what was offered, what was threatened, and who signed, the audit reads the paper, watch the full breakdown on 209 Media. #209Media\n\nFull breakdown in the 209connect newsletter every Tuesday: https://209connect.beehiiv.com/\nSubscribe to 209 Media on YouTube for the next short.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-03T00:46:10+00:00",
-      "url": "https://www.youtube.com/watch?v=lUqaYNw_PlI",
-      "thumbnail": "https://i1.ytimg.com/vi/lUqaYNw_PlI/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4m2ocibw227",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Wr",
-      "caption": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Write what was promised. Write what it costs. Write when proof is due. Which promise will you track first? #209Audit",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-14T04:05:53.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4m2ocibw227",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4lztkbdhi2z",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Wr",
-      "caption": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Write the date proof is due. Then ask for that proof in public. Which decision will you follow first? #209Audit",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-14T03:50:55.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4lztkbdhi2z",
-      "thumbnail": null,
-      "origin": "public_bluesky"
     }
   ],
   "collection_status": {
     "bluesky": {
-      "state": "collected",
-      "collected_at": "2026-12-14T05:40:52.994656+00:00",
-      "count": 2
+      "state": "collection_unavailable",
+      "last_attempt_at": "2026-12-14T23:31:01.653013+00:00",
+      "retained_previous_collection": true
     },
     "youtube": {
-      "state": "collection_unavailable",
-      "last_attempt_at": "2026-12-14T05:40:53.097500+00:00",
-      "retained_previous_collection": true
+      "state": "collected",
+      "collected_at": "2026-12-14T23:31:01.830985+00:00",
+      "count": 15
     }
   },
   "collection_note": "Recent public source items, not a complete account archive. No posting credentials used.",
