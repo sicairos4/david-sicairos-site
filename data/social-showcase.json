@@ -122,32 +122,6 @@
       "caption_is_excerpt": true
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4m2ocibw227",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Wr",
-      "caption": "Merced County, Sunday night is for one clear promise to yourself. Tomorrow watch one public vote all the way through. Write what was promised. Write what it costs. Write when proof is due. Which promise will you track first? #209Audit",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-14T04:05:53.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4m2ocibw227",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4lztkbdhi2z",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Wr",
-      "caption": "Sunday night, Merced County. Pick one public decision to follow this week. Write the cost. Write the promised result. Write the date proof is due. Then ask for that proof in public. Which decision will you follow first? #209Audit",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-14T03:50:55.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4lztkbdhi2z",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
       "id": "youtube-K9avP-0OuTA",
       "platform": "youtube",
       "kind": "video",
@@ -345,13 +319,13 @@
   ],
   "collection_status": {
     "bluesky": {
-      "state": "collection_unavailable",
-      "last_attempt_at": "2026-12-14T23:31:01.653013+00:00",
-      "retained_previous_collection": true
+      "state": "collected",
+      "collected_at": "2026-12-15T17:04:00.819131+00:00",
+      "count": 0
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-14T23:31:01.830985+00:00",
+      "collected_at": "2026-12-15T17:04:01.032329+00:00",
       "count": 15
     }
   },
