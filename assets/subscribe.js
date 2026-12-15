@@ -53,7 +53,7 @@
     reading.textContent = 'Explore the articles →';
     const help = document.createElement('p');
     help.className = 'subscribe-note';
-    help.append(document.createTextNode('Form not appearing? Reload this page or '));
+    help.append(document.createTextNode('Form not appearing? Reload this page, ')); const beehiiv = document.createElement('a'); beehiiv.href = 'https://209connect.beehiiv.com/subscribe'; beehiiv.textContent = 'subscribe directly on Beehiiv'; help.append(beehiiv, document.createTextNode(', or '));
     const contact = document.createElement('a');
     contact.href = new URL('support.html#newsletter', base).href;
     contact.textContent = 'contact newsletter support';
