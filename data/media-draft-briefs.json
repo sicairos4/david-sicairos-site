@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-16T07:08:59.917998+00:00",
+  "generated_at": "2026-12-16T18:18:48.976600+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:M8v5ac29UMI",
+      "source_url": "https://www.youtube.com/watch?v=M8v5ac29UMI",
+      "title": "$263,435 base. Not total pay.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:q16JmHSNzTE",
+      "source_url": "https://www.youtube.com/watch?v=q16JmHSNzTE",
+      "title": "987 votes. Governing is the test.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:K9avP-0OuTA",
       "source_url": "https://www.youtube.com/watch?v=K9avP-0OuTA",
@@ -265,20 +279,6 @@
       "source_id": "youtube:VJ-WQYY730o",
       "source_url": "https://www.youtube.com/watch?v=VJ-WQYY730o",
       "title": "Kansas Raids, Read the Paper First",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:TF9z7UoYhDE",
-      "source_url": "https://www.youtube.com/watch?v=TF9z7UoYhDE",
-      "title": "Austin Is Staging, the Paper Tells the Story",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:CPGGq71sXXI",
-      "source_url": "https://www.youtube.com/watch?v=CPGGq71sXXI",
-      "title": "The MCOE Numbers, Read Straight From the Paper",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
