@@ -320,12 +320,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-16T08:04:35.212059+00:00",
+      "collected_at": "2026-12-16T18:56:56.110359+00:00",
       "count": 0
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-16T08:04:35.536302+00:00",
+      "collected_at": "2026-12-16T18:56:56.305854+00:00",
       "count": 15
     }
   },
