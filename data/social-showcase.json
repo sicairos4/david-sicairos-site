@@ -122,6 +122,32 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "youtube-M8v5ac29UMI",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "$263,435 base. Not total pay.",
+      "caption": "Step 1 base salary: $263,435 starting January 2027. Base. Not total compensation. Benefits, retirement, health cap still need a public number. Taxpayers deserve the whole math.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-16T00:27:17+00:00",
+      "url": "https://www.youtube.com/watch?v=M8v5ac29UMI",
+      "thumbnail": "https://i2.ytimg.com/vi/M8v5ac29UMI/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-q16JmHSNzTE",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "987 votes. Governing is the test.",
+      "caption": "987 votes decided who runs Merced County schools. 33,874 to 32,887. Certified. Voting is over. Governing is the test. First receipt you want public: salary, credentials, grants, or records?",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-16T00:26:13+00:00",
+      "url": "https://www.youtube.com/watch?v=q16JmHSNzTE",
+      "thumbnail": "https://i2.ytimg.com/vi/q16JmHSNzTE/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-K9avP-0OuTA",
       "platform": "youtube",
       "kind": "video",
@@ -289,43 +315,17 @@
       "url": "https://www.youtube.com/watch?v=xoZo3Q92Ua4",
       "thumbnail": "https://i1.ytimg.com/vi/xoZo3Q92Ua4/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-pDBMYkp3-8c",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Read the Record With Me: The Form 460",
-      "caption": "One filing explains the whole election, and it was public the entire time. Boyenga for Superintendent, six filings through October 17, 2026. One firm, CrossCurrents LLC, received $52,880.73 in 33 payments, 81 cents of every dollar the campaign spent. The final filing lands January 31, 2027, and I will read it the day it does. Learn to read these before election day. 209 Audit. 209connect.com",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-04T03:43:12+00:00",
-      "url": "https://www.youtube.com/watch?v=pDBMYkp3-8c",
-      "thumbnail": "https://i1.ytimg.com/vi/pDBMYkp3-8c/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-Vvaz_1isRPE",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Mendota ICE Meeting: Farmers, School Leaders & Officials Pack City Hall",
-      "caption": "Mendota ICE meeting Oct 17: local, state, and federal leaders joined farmers and school administrators at the Mendota City Council Chambers over increased ICE enforcement activity; concerns centered on schools and the agricultural workforce.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-04T03:40:33+00:00",
-      "url": "https://www.youtube.com/watch?v=Vvaz_1isRPE",
-      "thumbnail": "https://i3.ytimg.com/vi/Vvaz_1isRPE/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-15T17:04:00.819131+00:00",
+      "collected_at": "2026-12-16T08:04:35.212059+00:00",
       "count": 0
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-15T17:04:01.032329+00:00",
+      "collected_at": "2026-12-16T08:04:35.536302+00:00",
       "count": 15
     }
   },
