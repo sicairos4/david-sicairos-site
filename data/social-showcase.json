@@ -122,6 +122,19 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/fxo23gvp2m4kw",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "70,046 registered voters did not vote in the superintendent race.",
+      "caption": "70,046 registered voters did not vote in the superintendent race.\n\nPhase one showed the record. Phase two gives the whole county a scorecard and a way back in.\n\nIf she is best, a full county test proves it.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-17T07:13:56.864Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/fxo23gvp2m4kw",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4szrtwy4k2h",
       "platform": "bluesky",
       "kind": "conversation",
@@ -146,6 +159,19 @@
       "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4sz7lbwo22n",
       "thumbnail": null,
       "origin": "public_bluesky"
+    },
+    {
+      "id": "youtube-QF9zvCCDmm4",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "81 percent to one consultant.",
+      "caption": "Receipts first. Read the contract, the vote, and the payment before the speech.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-17T01:50:21+00:00",
+      "url": "https://www.youtube.com/watch?v=QF9zvCCDmm4",
+      "thumbnail": "https://i2.ytimg.com/vi/QF9zvCCDmm4/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
       "id": "youtube-M8v5ac29UMI",
@@ -328,30 +354,17 @@
       "url": "https://www.youtube.com/watch?v=2r2jQXYEErM",
       "thumbnail": "https://i3.ytimg.com/vi/2r2jQXYEErM/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-xoZo3Q92Ua4",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "vid atwater 0828",
-      "caption": "Unlock your entrepreneurial potential with our video series on Entrepreneurship, Mindset, Marketing, Sales, Small Business, Branding, and Personal Development!\n\nJoin us as we delve into topics like:\n\nDeveloping a Growth Mindset for Success\nMastering Marketing Strategies for Small Businesses\nBuilding a Strong Brand Identity that Stands Out\nEffective Sales Techniques to Close More Deals\nAnd much more!\n\nLearn from industry experts and gain valuable insights to:\n\nOvercome challenges and achieve your business goals\nAttract more customers and boost your sales\nBuild a thriving brand that resonates with your target audience\nUnleash your full potential and achieve your personal best\n\nThousands of viewers have already benefited from our engaging content. Watch now and join the journey!",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-04T03:43:45+00:00",
-      "url": "https://www.youtube.com/watch?v=xoZo3Q92Ua4",
-      "thumbnail": "https://i1.ytimg.com/vi/xoZo3Q92Ua4/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-17T00:57:45.198395+00:00",
-      "count": 2
+      "collected_at": "2026-12-17T07:18:19.920504+00:00",
+      "count": 3
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-17T00:57:45.725620+00:00",
+      "collected_at": "2026-12-17T07:18:20.061609+00:00",
       "count": 15
     }
   },
