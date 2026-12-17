@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-17T00:34:40.649342+00:00",
+  "generated_at": "2026-12-17T06:31:57.872944+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:QF9zvCCDmm4",
+      "source_url": "https://www.youtube.com/watch?v=QF9zvCCDmm4",
+      "title": "81 percent to one consultant.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
       "source_url": "https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
@@ -272,13 +279,6 @@
       "source_id": "youtube:opSCQZhbzdU",
       "source_url": "https://www.youtube.com/watch?v=opSCQZhbzdU",
       "title": "Why the LAUSD Walkout Matters",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:v4AOKrSeV9w",
-      "source_url": "https://www.youtube.com/watch?v=v4AOKrSeV9w",
-      "title": "The Kansas Raids Deserve the Paper Trail",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
