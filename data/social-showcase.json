@@ -122,6 +122,32 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4szrtwy4k2h",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Central Valley records clarification (v1): When I write “illegally fired” about my Sept. 18, 2025 MUHSD separation, that",
+      "caption": "Central Valley records clarification (v1): When I write “illegally fired” about my Sept. 18, 2025 MUHSD separation, that is my allegation and legal position — not a court ruling. The records to check are the notice, board action, and minutes. #209Audit #Merced",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-16T22:38:38.418Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4szrtwy4k2h",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n4sz7lbwo22n",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Central Valley check-in: What local story deserves more attention right now — a public meeting, a record that should be ",
+      "caption": "Central Valley check-in: What local story deserves more attention right now — a public meeting, a record that should be public, or a neighbor doing important work? 209 Media Connect is listening. Reply here or send a tip via 209connect.com. Follow along: 209mediaconnect.substack.com",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-16T22:28:25.359Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n4sz7lbwo22n",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "youtube-M8v5ac29UMI",
       "platform": "youtube",
       "kind": "video",
@@ -320,12 +346,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-16T18:56:56.110359+00:00",
-      "count": 0
+      "collected_at": "2026-12-17T00:57:45.198395+00:00",
+      "count": 2
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-16T18:56:56.305854+00:00",
+      "collected_at": "2026-12-17T00:57:45.725620+00:00",
       "count": 15
     }
   },
