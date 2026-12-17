@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-17T06:31:57.872944+00:00",
+  "generated_at": "2026-12-17T13:42:12.599112+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:YwvJjw2EZ_Q",
+      "source_url": "https://www.youtube.com/watch?v=YwvJjw2EZ_Q",
+      "title": "Form 700 first. Two business days.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:QF9zvCCDmm4",
       "source_url": "https://www.youtube.com/watch?v=QF9zvCCDmm4",
@@ -272,13 +279,6 @@
       "source_id": "youtube:dLhd1gd4q8w",
       "source_url": "https://www.youtube.com/watch?v=dLhd1gd4q8w",
       "title": "🇺🇸Please donate. I was fired after nine years as a Counselor and substitute teacher. #1stamendment",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:opSCQZhbzdU",
-      "source_url": "https://www.youtube.com/watch?v=opSCQZhbzdU",
-      "title": "Why the LAUSD Walkout Matters",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
