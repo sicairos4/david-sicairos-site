@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-18T16:31:24.126365+00:00",
+  "generated_at": "2026-12-18T20:46:45.070080+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:eURC8TSW9VM",
+      "source_url": "https://www.youtube.com/watch?v=eURC8TSW9VM",
+      "title": "Freeze The Prediction | Game Theory Scored",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:EWDNt3tYI_I",
+      "source_url": "https://www.youtube.com/watch?v=EWDNt3tYI_I",
+      "title": "Prediction Versus Actual: How a Newsroom Learns",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:L_oH9mlO86I",
+      "source_url": "https://www.youtube.com/watch?v=L_oH9mlO86I",
+      "title": "Two Clocks | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:8fMORd1C9EI",
+      "source_url": "https://www.youtube.com/watch?v=8fMORd1C9EI",
+      "title": "Source In Comment | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:mI3E9e_B258",
+      "source_url": "https://www.youtube.com/watch?v=mI3E9e_B258",
+      "title": "Hosts Open Doors | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:8YxKO0r4_lw",
+      "source_url": "https://www.youtube.com/watch?v=8YxKO0r4_lw",
+      "title": "Name The Actor | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:gZsck21I7Ps",
       "source_url": "https://www.youtube.com/watch?v=gZsck21I7Ps",
@@ -237,48 +279,6 @@
       "source_id": "youtube:2r2jQXYEErM",
       "source_url": "https://www.youtube.com/watch?v=2r2jQXYEErM",
       "title": "A Recall Starts With 100 Names",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:xoZo3Q92Ua4",
-      "source_url": "https://www.youtube.com/watch?v=xoZo3Q92Ua4",
-      "title": "vid atwater 0828",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:pDBMYkp3-8c",
-      "source_url": "https://www.youtube.com/watch?v=pDBMYkp3-8c",
-      "title": "Read the Record With Me: The Form 460",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Vvaz_1isRPE",
-      "source_url": "https://www.youtube.com/watch?v=Vvaz_1isRPE",
-      "title": "Mendota ICE Meeting: Farmers, School Leaders & Officials Pack City Hall",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:lUqaYNw_PlI",
-      "source_url": "https://www.youtube.com/watch?v=lUqaYNw_PlI",
-      "title": "Voluntary Departures, Read the Fine Print",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:XAR378e6aTY",
-      "source_url": "https://www.youtube.com/watch?v=XAR378e6aTY",
-      "title": "Who Is ICE Recruiting, Read the Paper",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:T0BiNeE4eZw",
-      "source_url": "https://www.youtube.com/watch?v=T0BiNeE4eZw",
-      "title": "A Commutation Is a Record Too",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
