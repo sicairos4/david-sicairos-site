@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-18T09:59:43.554483+00:00",
+  "generated_at": "2026-12-18T16:31:24.126365+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:gZsck21I7Ps",
+      "source_url": "https://www.youtube.com/watch?v=gZsck21I7Ps",
+      "title": "Respected Neutrals | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Y9KvRWmlgrE",
+      "source_url": "https://www.youtube.com/watch?v=Y9KvRWmlgrE",
+      "title": "Consent Calendar | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Az5GmYxHVLA",
+      "source_url": "https://www.youtube.com/watch?v=Az5GmYxHVLA",
+      "title": "Who Benefits | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:tTmMpfzr7Hs",
+      "source_url": "https://www.youtube.com/watch?v=tTmMpfzr7Hs",
+      "title": "California scores rose. Most students still miss proficiency. | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:rodyMDsMcPo",
+      "source_url": "https://www.youtube.com/watch?v=rodyMDsMcPo",
+      "title": "Sixty eight votes can decide whether roofs get fixed. | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:8KKFu7MsL44",
+      "source_url": "https://www.youtube.com/watch?v=8KKFu7MsL44",
+      "title": "987 Votes Decided It | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:nn8qQ63QJTc",
+      "source_url": "https://www.youtube.com/watch?v=nn8qQ63QJTc",
+      "title": "Two Business Days | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:9grkDa9vNiw",
+      "source_url": "https://www.youtube.com/watch?v=9grkDa9vNiw",
+      "title": "Jose To Alberto | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:2R1gK0oGeJI",
+      "source_url": "https://www.youtube.com/watch?v=2R1gK0oGeJI",
+      "title": "Hosts First | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:HnalyCQpPJk",
+      "source_url": "https://www.youtube.com/watch?v=HnalyCQpPJk",
+      "title": "987 votes is a mandate to listen, not a blank check. | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:OJa1Ce7zWRs",
+      "source_url": "https://www.youtube.com/watch?v=OJa1Ce7zWRs",
+      "title": "72 Hours | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:fpCjnpfSp5Y",
       "source_url": "https://www.youtube.com/watch?v=fpCjnpfSp5Y",
@@ -202,83 +279,6 @@
       "source_id": "youtube:T0BiNeE4eZw",
       "source_url": "https://www.youtube.com/watch?v=T0BiNeE4eZw",
       "title": "A Commutation Is a Record Too",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:_VtmOhrGGZc",
-      "source_url": "https://www.youtube.com/watch?v=_VtmOhrGGZc",
-      "title": "California Added Jobs, Who Got Hired",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:s3pHlC0TCVA",
-      "source_url": "https://www.youtube.com/watch?v=s3pHlC0TCVA",
-      "title": "A Jet Bridge Is Not a Courtroom",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:82hGWBWIOF4",
-      "source_url": "https://www.youtube.com/watch?v=82hGWBWIOF4",
-      "title": "Castle Garcia, the Record Comes First",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:WtYBpuiKOVs",
-      "source_url": "https://www.youtube.com/watch?v=WtYBpuiKOVs",
-      "title": "Portland, Read the Paper First",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:93QCYeE8YdE",
-      "source_url": "https://www.youtube.com/watch?v=93QCYeE8YdE",
-      "title": "Louisiana, the University, and the Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:2Z6Hfjq1UQg",
-      "source_url": "https://www.youtube.com/watch?v=2Z6Hfjq1UQg",
-      "title": "Louisiana, the University, and the Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ZZeum2yRRAI",
-      "source_url": "https://www.youtube.com/watch?v=ZZeum2yRRAI",
-      "title": "An ICE Stop at a Car Window",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:TPsLdj2hy7k",
-      "source_url": "https://www.youtube.com/watch?v=TPsLdj2hy7k",
-      "title": "Iran War Funding, Follow the Money",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:H80_ehffvH4",
-      "source_url": "https://www.youtube.com/watch?v=H80_ehffvH4",
-      "title": "CalPERS Bonuses, Whose Money Is It",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:IpIIpkmlO0E",
-      "source_url": "https://www.youtube.com/watch?v=IpIIpkmlO0E",
-      "title": "The DMV, ICE, and the Paper Trail",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:YRftIl3OHTM",
-      "source_url": "https://www.youtube.com/watch?v=YRftIl3OHTM",
-      "title": "The Train Story, Read the Paper",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
