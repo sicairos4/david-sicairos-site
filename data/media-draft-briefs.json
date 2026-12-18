@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-18T02:40:17.232688+00:00",
+  "generated_at": "2026-12-18T09:59:43.554483+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:fpCjnpfSp5Y",
+      "source_url": "https://www.youtube.com/watch?v=fpCjnpfSp5Y",
+      "title": "65.7 Percent | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:iWJUnE4dsck",
+      "source_url": "https://www.youtube.com/watch?v=iWJUnE4dsck",
+      "title": "45 Percent | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:TTYYhMj2Aek",
+      "source_url": "https://www.youtube.com/watch?v=TTYYhMj2Aek",
+      "title": "The records clock changes on January 1, 2027. | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:V-DchVLvW1o",
+      "source_url": "https://www.youtube.com/watch?v=V-DchVLvW1o",
+      "title": "A new name now holds the county education chair. | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:VcFsuS_MZAM",
+      "source_url": "https://www.youtube.com/watch?v=VcFsuS_MZAM",
+      "title": "1.48 Points | 209 Record",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:YwvJjw2EZ_Q",
       "source_url": "https://www.youtube.com/watch?v=YwvJjw2EZ_Q",
@@ -244,41 +279,6 @@
       "source_id": "youtube:YRftIl3OHTM",
       "source_url": "https://www.youtube.com/watch?v=YRftIl3OHTM",
       "title": "The Train Story, Read the Paper",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:m5tSOxnlE6s",
-      "source_url": "https://www.youtube.com/watch?v=m5tSOxnlE6s",
-      "title": "Why the LAUSD Walkout Matters",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:eHntBOhJRhc",
-      "source_url": "https://www.youtube.com/watch?v=eHntBOhJRhc",
-      "title": "After the SoCal Quake, Check the Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:qtYba9VxKpc",
-      "source_url": "https://www.youtube.com/watch?v=qtYba9VxKpc",
-      "title": "Title IX in LAUSD, Read the Rule",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-answer-came-back-today",
-      "source_url": "https://209connect.beehiiv.com/p/the-answer-came-back-today",
-      "title": "The Answer Came Back Today",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:dLhd1gd4q8w",
-      "source_url": "https://www.youtube.com/watch?v=dLhd1gd4q8w",
-      "title": "🇺🇸Please donate. I was fired after nine years as a Counselor and substitute teacher. #1stamendment",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
