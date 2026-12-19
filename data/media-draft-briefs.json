@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-19T00:52:06.660600+00:00",
+  "generated_at": "2026-12-19T06:53:57.911155+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
+      "source_url": "https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
+      "title": "The board knows. Peterson knows the board knows.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:8smZZJuf0fs",
       "source_url": "https://www.youtube.com/watch?v=8smZZJuf0fs",
@@ -272,13 +279,6 @@
       "source_id": "youtube:Gf9f3-LNOZo",
       "source_url": "https://www.youtube.com/watch?v=Gf9f3-LNOZo",
       "title": "Who Is ICE Recruiting, Read the Paper",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
-      "source_url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
-      "title": "My Federal Case Against MUHSD Is Moving Forward",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
