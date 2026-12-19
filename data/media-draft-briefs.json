@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-18T20:46:45.070080+00:00",
+  "generated_at": "2026-12-19T00:52:06.660600+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:8smZZJuf0fs",
+      "source_url": "https://www.youtube.com/watch?v=8smZZJuf0fs",
+      "title": "Chip: When a Lawsuit Starts Moving Like a Game",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:rW2QntkczU8",
+      "source_url": "https://www.youtube.com/watch?v=rW2QntkczU8",
+      "title": "11 Emails for Bare Minimum Court Support",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Vk15ZNvJ3fo",
+      "source_url": "https://www.youtube.com/watch?v=Vk15ZNvJ3fo",
+      "title": "The Room Was Half Empty | The Smaller Half",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:WFHb6vvxEFs",
+      "source_url": "https://www.youtube.com/watch?v=WFHb6vvxEFs",
+      "title": "Pick The Bill To Score | Becerra First 100 Days",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:eURC8TSW9VM",
       "source_url": "https://www.youtube.com/watch?v=eURC8TSW9VM",
@@ -251,34 +279,6 @@
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
       "source_url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
       "title": "My Federal Case Against MUHSD Is Moving Forward",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:joqk-lmS3QU",
-      "source_url": "https://www.youtube.com/watch?v=joqk-lmS3QU",
-      "title": "🏛️ MY PRO SE MUHSD CASE IS MOVING FORWARD IN FEDERAL COURT. #209Audit #mercedcounty #209 #history",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:YH7rF2ElggA",
-      "source_url": "https://www.youtube.com/watch?v=YH7rF2ElggA",
-      "title": "Today's Fight",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:aDyiRNB0ItM",
-      "source_url": "https://www.youtube.com/watch?v=aDyiRNB0ItM",
-      "title": "vid prop1 youtube 0458o18",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:2r2jQXYEErM",
-      "source_url": "https://www.youtube.com/watch?v=2r2jQXYEErM",
-      "title": "A Recall Starts With 100 Names",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
