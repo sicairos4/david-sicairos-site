@@ -122,6 +122,19 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n54wtd2dbc2n",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Sharing this DeKalb receipt. Older students mentoring youngest readers turns service into visible leadership for the who",
+      "caption": "Sharing this DeKalb receipt. Older students mentoring youngest readers turns service into visible leadership for the whole village.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-20T21:12:23.967Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n54wtd2dbc2n",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/43nx3fpmhhmww",
       "platform": "bluesky",
       "kind": "conversation",
@@ -261,19 +274,6 @@
       "brand": "David Sicairos",
       "published_at": "2026-12-20T14:12:00.000Z",
       "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/5wl3f76kmruft",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/cwlli7j4odwmd",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-      "caption": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth\n\nHouse Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars.",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-20T13:42:00.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/cwlli7j4odwmd",
       "thumbnail": null,
       "origin": "public_bluesky"
     },
@@ -476,12 +476,12 @@
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-20T18:52:19.977590+00:00",
+      "collected_at": "2026-12-20T22:23:44.104228+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-20T18:52:20.130407+00:00",
+      "collected_at": "2026-12-20T22:23:44.915250+00:00",
       "count": 15
     }
   },
