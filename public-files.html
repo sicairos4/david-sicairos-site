@@ -29,6 +29,8 @@ input:focus,select:focus{outline:2px solid var(--cyan)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .card h3{margin:0;font-size:18px;line-height:1.3}
 .thumb{width:100%;height:190px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#0e1013}
+.thumb.natural{width:auto;max-width:100%;height:auto;max-height:160px;object-fit:contain;align-self:center;padding:10px;background:#fff}
+.thumb-missing{min-height:96px;display:grid;place-items:center;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:16px;background:#0e1013}
 .meta{color:var(--cyan);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 .desc{color:var(--muted);font-size:14px;flex:1}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
@@ -64,7 +66,8 @@ const KEY='sb_publishable_4p80QT7444VeKUlp4ncNvg_OFa9ptaN';
 const $=id=>document.getElementById(id);let rows=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch{return null}};
-const thumb=u=>{const s=String(u||'');const m=s.match(/drive\.google\.com\/file\/d\/([\w-]+)/);if(m)return 'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w800';const r=s.match(/^(https:\/\/[^/]+)\/cpra\/(CPRA_[A-Z]+_\d+)_/);return r?r[1]+'/cpra/thumbs/'+r[2]+'.jpg':null};
+const PUBLIC18_URLS={"d6284adf-79aa-4330-ab76-bb79995cabde":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_01_City-of-Merced-Public-Records-Request-PRR-2026-622-Processing-Log.pdf","4381173f-ee68-453c-8888-1daf0e4f285f":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_02_Statement-of-Economic-Interests-Form-700-Scott-McBride-2025.pdf","1fc8d9f8-855c-4014-8575-db5ffe40b657":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_03_Statement-of-Economic-Interests-Form-700-Scott-McBride-2024.pdf","4bddfbf6-d146-43d3-bed3-f19ed9e08b13":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_04_Statement-of-Economic-Interests-Form-700-Scott-McBride-2023.pdf","afb22624-21ad-4cce-89b7-87336ef3f607":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_05_FPPC-Form-801-Payment-to-Agency-Badgley.pdf","fa75380d-c8cc-455c-b5f0-b5fb97a78609":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_06_FPPC-Form-801-Payment-to-Agency-VFW-Post-4327.pdf","fc45fff7-da79-4148-896c-a637813f343a":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_07_FPPC-Form-801-Payment-to-Agency-Girl-Scouts-Heart-of-Central-CA.pdf","7befca60-c351-4bc4-8860-308362ee8034":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_08_FPPC-Form-801-Payment-to-Agency-Anonymous.pdf","a4bf173e-2079-420f-a07e-622603a3988c":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_09_FPPC-Form-801-Payment-to-Agency-Tom-and-Esmeralda-Martinez.pdf","b1e73959-fc5e-4b52-b6c2-13d68b717b1f":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_10_FPPC-Form-801-Payment-to-Agency-Monika-Modest.pdf","1820317b-701e-4cb9-a2e5-d248e6af86f6":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_11_Atwater-Merced-Veterinary-Property-Management-LLC-acquisition-and-leas.pdf","868a9397-04a7-4bbb-801e-739dcbbeb3d5":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_12_Caltrans-and-Merced-County-AME-cooperative-agreement-routing-sheet-pag.pdf","a3a0ac93-a596-4af5-823b-2f049d7a9ebe":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_13_DPW-file-274-189-Brad-Kessler-Welding-service-agreement.pdf","f8b22c9a-2397-4ec3-8415-c7008c72a20b":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_14_Ferrari-and-Digiovanni-trustees-AME-acquisition-agenda-page-one-excerp.pdf","d9433059-8af4-44e6-a461-81cd658acdf6":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_15_Lincoln-White-Crane-LTD-PG-E-electric-line-easement-DPW-300-1033.pdf","5905460a-88bc-4653-9d9e-4f09842e0147":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_16_MCAG-and-Merced-County-Atwater-Merced-Expressway-reimbursement-agreeme.pdf","86d83644-d484-4f9e-81cb-56878534c1dd":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_17_Noah-and-Lorna-Williams-AME-acquisition-packet-alternate-scan.pdf","ca9f8317-04f8-48c8-8f8c-db165f0d572e":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_18_Noah-and-Lorna-Williams-AME-acquisition-packet-DPW-300-989.pdf"};
+const thumb=u=>{const s=String(u||'');const r=s.match(/^(https:\/\/[^/]+)\/cpra\/((?:CPRA_[A-Z]+|PUBLIC18)_\d+)_/);return r?r[1]+'/cpra/thumbs/'+r[2]+'.jpg':null};
 // PERSON_DERIVATION_START
 // No person field exists in the API or snapshot. Derive it only for
 // Form 700 / Form 801 papers, where the title names the filer or donor.
@@ -163,7 +166,7 @@ function render(){
  $('count').innerHTML='Showing <b>'+out.length+'</b> of <b>'+rows.length+'</b> papers'+(active.length?': '+esc(active.join(', '))+'.':'. Click Form 700, then click a person to see only their papers.');
  renderChips();syncUrl();
  $('grid').innerHTML=out.length?out.map(r=>`<article class="card">
-  ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="First page preview: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onerror="this.remove()">`:''}
+  ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="${r.document_type==='Image attachment'?'Image attachment preview':'First page preview'}: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onload="if(this.naturalWidth<420||this.naturalHeight<260)this.classList.add('natural')" onerror="this.outerHTML='<div class=&quot;thumb-missing&quot;>Preview unavailable. Open document to read the paper.</div>'">`:'<div class="thumb-missing">Preview unavailable. Open document to read the paper.</div>'}
   <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')}</div>
   ${derivePerson(r)?`<div class="desc">Person on this paper: <button type="button" class="person-link" data-person="${esc(derivePerson(r))}">${esc(derivePerson(r))}</button></div>`:''}
   <h3>${esc(r.title)}</h3>
@@ -179,7 +182,7 @@ async function load(){
  try{
   const r=await fetch(API,{headers:{apikey:KEY,Accept:'application/json','Accept-Profile':'public'},credentials:'omit'});
   if(!r.ok)throw Error(r.status);
-  rows=await r.json();
+  rows=await r.json();rows.forEach(r=>{if(PUBLIC18_URLS[r.id]){if(!r.source_url)r.source_url=r.public_document_url;r.public_document_url=PUBLIC18_URLS[r.id]}});
  }catch(e){
   const r=await fetch('data/public-files-snapshot.json');const s=await r.json();rows=s.documents||[];
  }
