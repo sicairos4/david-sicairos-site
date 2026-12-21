@@ -1,8 +1,10 @@
 {
   "generated": "2026-12-21",
-  "public_papers_total": 18,
-  "held_papers_total": 88,
-  "held_unattributed": 6,
+  "public_papers_total": 106,
+  "public_papers_on_cards": 100,
+  "public_unattributed": 6,
+  "held_papers_total": 0,
+  "held_unattributed": 0,
   "entities": [
     {
       "slug": "merced-union-high-school-district-muhsd",
@@ -11,13 +13,14 @@
       "type": "School district",
       "place": "Merced",
       "status": "Records rolling, no final on 7 requests",
-      "public_papers": 0,
-      "held_papers": 9,
+      "public_papers": 9,
+      "held_papers": 0,
       "open_requests": "7 rolling of 9 dated",
       "next_clock": "Dec 21, 2026 disclosure promised; Jan 19, 2027 more records",
       "last_verified": "2026-12-21",
-      "note": "Verified complete: 0. Federal case lane is separate, file deadline Dec 28, 2026.",
-      "directory_link": ""
+      "note": "Verified complete: 0. Federal case lane is separate, file deadline Dec 28, 2026. Agency-redacted public records released Dec 21, 2026 on David authorization: 9 papers.",
+      "agency": "MUHSD",
+      "directory_link": "/public-files.html?agency=MUHSD"
     },
     {
       "slug": "merced-county-office-of-education-mcoe",
@@ -26,13 +29,14 @@
       "type": "County office of education",
       "place": "Merced County",
       "status": "Denials, rolling production, and silence on N1-N4",
-      "public_papers": 0,
-      "held_papers": 12,
+      "public_papers": 12,
+      "held_papers": 0,
       "open_requests": "11 ledgered + 2 sent Dec 19",
       "next_clock": "Jan 6, 2027 clarification; Jan 28 / Feb 2 / Feb 9, 2027 rolling",
       "last_verified": "2026-12-21",
-      "note": "N1-N4 determination overdue since nominal Dec 11, 2026. No exemption log produced.",
-      "directory_link": ""
+      "note": "N1-N4 determination overdue since nominal Dec 11, 2026. No exemption log produced. Agency-redacted public records released Dec 21, 2026 on David authorization: 12 papers.",
+      "agency": "MCOE",
+      "directory_link": "/public-files.html?agency=MCOE"
     },
     {
       "slug": "merced-community-college-district-mccd-merced-college",
@@ -41,13 +45,14 @@
       "type": "Community college district",
       "place": "Merced",
       "status": "Rolling production, not silent",
-      "public_papers": 0,
-      "held_papers": 5,
+      "public_papers": 5,
+      "held_papers": 0,
       "open_requests": "2 requests",
       "next_clock": "Jan 4, 2027 next batch",
       "last_verified": "2026-12-21",
-      "note": "Disclosure #1 received Nov 30, 2026, reading owed.",
-      "directory_link": ""
+      "note": "Disclosure #1 received Nov 30, 2026, reading owed. Agency-redacted public records released Dec 21, 2026 on David authorization: 5 papers.",
+      "agency": "MCCD",
+      "directory_link": "/public-files.html?agency=MCCD"
     },
     {
       "slug": "atwater-elementary-school-district-aesd",
@@ -56,13 +61,14 @@
       "type": "School district",
       "place": "Atwater",
       "status": "Large productions received, reading and mapping owed",
-      "public_papers": 0,
-      "held_papers": 2,
+      "public_papers": 2,
+      "held_papers": 0,
       "open_requests": "4 requests",
       "next_clock": "Dec 30, 2026 remaining documents; Jan 6, 2027 clarification",
       "last_verified": "2026-12-21",
-      "note": "6,132 pages readable indexed plus Batch 3. Verified complete: 0.",
-      "directory_link": ""
+      "note": "6,132 pages readable indexed plus Batch 3. Verified complete: 0. Agency-redacted public records released Dec 21, 2026 on David authorization: 2 papers.",
+      "agency": "AESD",
+      "directory_link": "/public-files.html?agency=AESD"
     },
     {
       "slug": "delhi-unified-school-district",
@@ -71,13 +77,14 @@
       "type": "School district",
       "place": "Delhi",
       "status": "Clarification live, search declaration owed",
-      "public_papers": 0,
-      "held_papers": 2,
+      "public_papers": 2,
+      "held_papers": 0,
       "open_requests": "2 requests + supplement",
       "next_clock": "Waiting reply",
       "last_verified": "2026-12-21",
-      "note": "Allegations are not proved; declaration or written refusal is the test.",
-      "directory_link": ""
+      "note": "Allegations are not proved; declaration or written refusal is the test. Agency-redacted public records released Dec 21, 2026 on David authorization: 2 papers.",
+      "agency": "Delhi USD",
+      "directory_link": "/public-files.html?agency=Delhi%20USD"
     },
     {
       "slug": "livingston-union-school-district",
@@ -86,13 +93,14 @@
       "type": "School district",
       "place": "Livingston",
       "status": "Closed on its face per Oct 7, 2026 letter",
-      "public_papers": 0,
-      "held_papers": 3,
+      "public_papers": 3,
+      "held_papers": 0,
       "open_requests": "0 open per letter",
       "next_clock": "None",
       "last_verified": "2026-12-21",
-      "note": "Element 4 production reading still owed before closure is verified.",
-      "directory_link": ""
+      "note": "Element 4 production reading still owed before closure is verified. Agency-redacted public records released Dec 21, 2026 on David authorization: 3 papers.",
+      "agency": "Livingston USD",
+      "directory_link": "/public-files.html?agency=Livingston%20USD"
     },
     {
       "slug": "uc-merced",
@@ -107,6 +115,7 @@
       "next_clock": "Dec 31, 2026 estimate unverified",
       "last_verified": "2026-12-21",
       "note": "Verify in portal before treating any date as fact.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -116,13 +125,14 @@
       "type": "City government",
       "place": "Merced",
       "status": "Portal requests completed on their face, contents unverified",
-      "public_papers": 10,
-      "held_papers": 9,
+      "public_papers": 19,
+      "held_papers": 0,
       "open_requests": "4 portal requests (PRR-2025-843, 2026-499/501/622)",
       "next_clock": "Portal export and item map owed",
       "last_verified": "2026-12-21",
-      "note": "10 reviewed papers are public now. 9 more held for review, count only.",
-      "directory_link": "/public-files.html?agency=City of Merced"
+      "note": "Agency-redacted public records released Dec 21, 2026 on David authorization: 19 papers total, 10 previously public plus 9 released Dec 21, 2026.",
+      "agency": "City of Merced",
+      "directory_link": "/public-files.html?agency=City%20of%20Merced"
     },
     {
       "slug": "city-of-atwater",
@@ -131,13 +141,14 @@
       "type": "City government",
       "place": "Atwater",
       "status": "Rolling, expiring links, item map owed",
-      "public_papers": 0,
-      "held_papers": 9,
+      "public_papers": 9,
+      "held_papers": 0,
       "open_requests": "Request 2026-76 + Oct 30 items",
       "next_clock": "Waiting reply to Dec 19 update",
       "last_verified": "2026-12-21",
-      "note": "Non-expiring delivery requested.",
-      "directory_link": ""
+      "note": "Non-expiring delivery requested. Agency-redacted public records released Dec 21, 2026 on David authorization: 9 papers.",
+      "agency": "City of Atwater",
+      "directory_link": "/public-files.html?agency=City%20of%20Atwater"
     },
     {
       "slug": "city-of-sonora",
@@ -146,13 +157,14 @@
       "type": "City government",
       "place": "Sonora",
       "status": "Closure disputed, answer requested",
-      "public_papers": 0,
-      "held_papers": 11,
+      "public_papers": 11,
+      "held_papers": 0,
       "open_requests": "3 CPRA tracks",
       "next_clock": "Dec 23, 2026, 5:00 PM answer requested",
       "last_verified": "2026-12-21",
-      "note": "Per-category withholding basis still owed.",
-      "directory_link": ""
+      "note": "Per-category withholding basis still owed. Agency-redacted public records released Dec 21, 2026 on David authorization: 11 papers.",
+      "agency": "City of Sonora",
+      "directory_link": "/public-files.html?agency=City%20of%20Sonora"
     },
     {
       "slug": "sonora-police-department",
@@ -167,6 +179,7 @@
       "next_clock": "Waiting reply",
       "last_verified": "2026-12-21",
       "note": "Separate lane from City of Sonora CPRA.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -176,13 +189,14 @@
       "type": "County government",
       "place": "Merced County",
       "status": "Numbered requests rolling, ledger reconciliation owed",
-      "public_papers": 8,
-      "held_papers": 2,
+      "public_papers": 10,
+      "held_papers": 0,
       "open_requests": "Multiple numbered requests",
       "next_clock": "Verify per portal; Nov 24 production not found",
       "last_verified": "2026-12-21",
-      "note": "8 reviewed papers are public now. 2 more held for review, count only.",
-      "directory_link": "/public-files.html?agency=County of Merced"
+      "note": "Agency-redacted public records released Dec 21, 2026 on David authorization: 10 papers total, 8 previously public plus 2 released Dec 21, 2026.",
+      "agency": "County of Merced",
+      "directory_link": "/public-files.html?agency=County%20of%20Merced"
     },
     {
       "slug": "merced-county-registrar-of-voters",
@@ -197,6 +211,7 @@
       "next_clock": "No clock",
       "last_verified": "2026-12-21",
       "note": "Recall readiness is lawful, calm, paper wet-ink, explicit opt-in only.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -212,6 +227,7 @@
       "next_clock": "Reading owed",
       "last_verified": "2026-12-21",
       "note": "Feb 27 request answered May 21, late on its face.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -221,13 +237,14 @@
       "type": "Housing authority",
       "place": "Merced County",
       "status": "Rolling replies, substance unread",
-      "public_papers": 0,
-      "held_papers": 3,
+      "public_papers": 3,
+      "held_papers": 0,
       "open_requests": "1 disclosure demand",
       "next_clock": "Ledger clarification owed",
       "last_verified": "2026-12-21",
-      "note": "",
-      "directory_link": ""
+      "note": "Agency-redacted public records released Dec 21, 2026 on David authorization: 3 papers.",
+      "agency": "Merced PHA",
+      "directory_link": "/public-files.html?agency=Merced%20PHA"
     },
     {
       "slug": "county-board-of-education-city-joint-powers-financing-authority-jpfa",
@@ -242,6 +259,7 @@
       "next_clock": "Verify agenda, video, outcome",
       "last_verified": "2026-12-21",
       "note": "Formed Dec 2026. No outcome claimed until verified.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -257,6 +275,7 @@
       "next_clock": "Waiting replies",
       "last_verified": "2026-12-21",
       "note": "Separate board from Merced entities.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -272,6 +291,7 @@
       "next_clock": "Waiting reply",
       "last_verified": "2026-12-21",
       "note": "Answer in writing by Sheriff or named designee.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -287,6 +307,7 @@
       "next_clock": "Waiting reply",
       "last_verified": "2026-12-21",
       "note": "",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -296,13 +317,14 @@
       "type": "State law enforcement",
       "place": "California",
       "status": "Complaints submitted, control number owed",
-      "public_papers": 0,
-      "held_papers": 15,
+      "public_papers": 15,
+      "held_papers": 0,
       "open_requests": "2 complaint lanes",
       "next_clock": "Control number + owner owed",
       "last_verified": "2026-12-21",
-      "note": "15 papers held for review, count only.",
-      "directory_link": ""
+      "note": "Agency-redacted public records released Dec 21, 2026 on David authorization: 15 papers.",
+      "agency": "CHP",
+      "directory_link": "/public-files.html?agency=CHP"
     },
     {
       "slug": "california-department-of-justice",
@@ -317,6 +339,7 @@
       "next_clock": "David approval before submitting route-around",
       "last_verified": "2026-12-21",
       "note": "Auto-reply said mailbox does not accept constituent complaints. Not accepted.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -332,6 +355,7 @@
       "next_clock": "Clock to Sep 18, 2028 per packet",
       "last_verified": "2026-12-21",
       "note": "Intake versus immediate right-to-sue is David's choice.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -347,6 +371,7 @@
       "next_clock": "Signed PDFs and exhibits owed",
       "last_verified": "2026-12-21",
       "note": "ADA email route drafted.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -362,6 +387,7 @@
       "next_clock": "Status and fee check owed",
       "last_verified": "2026-12-21",
       "note": "Email complaints do not count as government claims automatically.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -377,6 +403,7 @@
       "next_clock": "Screen decision owed",
       "last_verified": "2026-12-21",
       "note": "",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -392,6 +419,7 @@
       "next_clock": "Written receipt + determination date owed",
       "last_verified": "2026-12-21",
       "note": "Administrative supports only, not case merits.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -407,6 +435,7 @@
       "next_clock": "Follow-up packet needs David approval",
       "last_verified": "2026-12-21",
       "note": "Reply said it does not decide cases; refer/assist/monitor/decline still unanswered.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -422,6 +451,7 @@
       "next_clock": "Wait; supplement only if asked",
       "last_verified": "2026-12-21",
       "note": "May investigate, refer, or decline. No deadline given.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -437,6 +467,7 @@
       "next_clock": "Verify later acts and tolling",
       "last_verified": "2026-12-21",
       "note": "Do not substitute for CRD or court lanes.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -452,6 +483,7 @@
       "next_clock": "Acknowledgment owed",
       "last_verified": "2026-12-21",
       "note": "Confidential process. Do not resubmit.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -467,6 +499,7 @@
       "next_clock": "Acknowledgment owed",
       "last_verified": "2026-12-21",
       "note": "Confidential process.",
+      "agency": "",
       "directory_link": ""
     },
     {
@@ -482,6 +515,7 @@
       "next_clock": "Correct state law and custodian verify first",
       "last_verified": "2026-12-21",
       "note": "Kept on the board so nothing is hidden; no clock runs.",
+      "agency": "",
       "directory_link": ""
     }
   ]
