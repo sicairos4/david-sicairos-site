@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-20T22:44:42.462118+00:00",
+  "generated_at": "2026-12-21T02:34:17.416136+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:uDkhJn2CW6E",
+      "source_url": "https://www.youtube.com/watch?v=uDkhJn2CW6E",
+      "title": "Seven Submitted Five To Go",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:zD85VF-RSCU",
+      "source_url": "https://www.youtube.com/watch?v=zD85VF-RSCU",
+      "title": "Two Day Receipt Clock",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:LyOz15ZvIhM",
+      "source_url": "https://www.youtube.com/watch?v=LyOz15ZvIhM",
+      "title": "Where Campaign Money Went",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:_I4A8g9qBQk",
+      "source_url": "https://www.youtube.com/watch?v=_I4A8g9qBQk",
+      "title": "987 Votes Decided County",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
       "source_url": "https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
@@ -251,34 +279,6 @@
       "source_id": "youtube:9pctBpPQSyg",
       "source_url": "https://www.youtube.com/watch?v=9pctBpPQSyg",
       "title": "The Xiong Flip, Read the Paper",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:1sHlM7gNCrM",
-      "source_url": "https://www.youtube.com/watch?v=1sHlM7gNCrM",
-      "title": "Veterans Day Parade, Merced County Shows Up",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:2ZkPzcAPXU0",
-      "source_url": "https://www.youtube.com/watch?v=2ZkPzcAPXU0",
-      "title": "The Valedictorian Earned the Mic",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:3KuWuMdcmgg",
-      "source_url": "https://www.youtube.com/watch?v=3KuWuMdcmgg",
-      "title": "UC Regents, Weapons, and the Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Gf9f3-LNOZo",
-      "source_url": "https://www.youtube.com/watch?v=Gf9f3-LNOZo",
-      "title": "Who Is ICE Recruiting, Read the Paper",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
