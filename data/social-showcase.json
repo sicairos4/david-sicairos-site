@@ -278,6 +278,45 @@
       "origin": "public_bluesky"
     },
     {
+      "id": "youtube-zD85VF-RSCU",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Two Day Receipt Clock",
+      "caption": "Form 700: second business day. Records: 10 plus 14. AI-generated voice. Source in first comment.\n\n#209Audit #Form700 #PublicRecords #California #ReceiptClock",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-21T00:47:40+00:00",
+      "url": "https://www.youtube.com/watch?v=zD85VF-RSCU",
+      "thumbnail": "https://i3.ytimg.com/vi/zD85VF-RSCU/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-LyOz15ZvIhM",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Where Campaign Money Went",
+      "caption": "33 payments. $52,880.73. About 81% documented. Not manipulation. AI-generated voice. Source in first comment.\n\n#209Audit #MercedCounty #CampaignFinance #CrossCurrents #ReceiptsDecide",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-21T00:42:14+00:00",
+      "url": "https://www.youtube.com/watch?v=LyOz15ZvIhM",
+      "thumbnail": "https://i1.ytimg.com/vi/LyOz15ZvIhM/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-_I4A8g9qBQk",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "987 Votes Decided County",
+      "caption": "987 votes. 1.48 points. 70,046 did not vote for superintendent. First-100 scorecard. AI-generated voice. Source in first comment.\n\n#209Audit #MercedCounty #MCOE #First100Days #ReceiptsDecide",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-21T00:36:20+00:00",
+      "url": "https://www.youtube.com/watch?v=_I4A8g9qBQk",
+      "thumbnail": "https://i4.ytimg.com/vi/_I4A8g9qBQk/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-8smZZJuf0fs",
       "platform": "youtube",
       "kind": "video",
@@ -432,56 +471,17 @@
       "url": "https://www.youtube.com/watch?v=Y9KvRWmlgrE",
       "thumbnail": "https://i2.ytimg.com/vi/Y9KvRWmlgrE/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-Az5GmYxHVLA",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Who Benefits | 209 Record",
-      "caption": "Who benefits, who decided, who was told, who pays later. Four questions that fit any contract, appointment, or land deal.\n\nAnswers in documents mean governance. Answers in adjectives mean marketing. Families deserve the document version, in public, before the vote.\n\nWhich question gets dodged most?\n\n#MercedCounty #PublicRecords #Education #Transparency #209Connect",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-18T15:27:33+00:00",
-      "url": "https://www.youtube.com/watch?v=Az5GmYxHVLA",
-      "thumbnail": "https://i2.ytimg.com/vi/Az5GmYxHVLA/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-tTmMpfzr7Hs",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "California scores rose. Most students still miss proficiency. | 209 Record",
-      "caption": "California scores rose. Most students still miss proficiency.\n\nNotice what changed, and what did not. In 2025-26, California students scoring proficient or advanced reached 49.3 percent in English language arts, 38.4 percent in mathematics, and 36.0 percent in science, with graduation at 87.9 percent.\n\nProgress and urgency can both be true. Celebrate the climb and publish the distance left, district by district.\n\nThe fair pushback: State averages can hide local gaps. Merced County families need county and campus cuts of the same data.\n\nWhich subject should Merced County put on a public scorecard first?",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-18T14:52:25+00:00",
-      "url": "https://www.youtube.com/watch?v=tTmMpfzr7Hs",
-      "thumbnail": "https://i1.ytimg.com/vi/tTmMpfzr7Hs/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-rodyMDsMcPo",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Sixty eight votes can decide whether roofs get fixed. | 209 Record",
-      "caption": "Sixty eight votes can decide whether roofs get fixed.\n\nChoice quiz, no trick answer. A 59.1 million dollar bond for Atwater and Buhach Colony high schools fell 68 votes short of passing in the certified Merced County results.\n\nFamilies still need the same answer either way: which projects were first, what each one costs, and what happens now without the bond money.\n\nThe fair pushback: Bond opponents can fairly say taxpayers already carry enough and districts must prioritize inside current budgets.\n\nWhat repair should Atwater families see priced first, in plain dollars?",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-18T14:37:28+00:00",
-      "url": "https://www.youtube.com/watch?v=rodyMDsMcPo",
-      "thumbnail": "https://i3.ytimg.com/vi/rodyMDsMcPo/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-20T22:23:44.104228+00:00",
+      "collected_at": "2026-12-21T01:34:31.873648+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-20T22:23:44.915250+00:00",
+      "collected_at": "2026-12-21T01:34:31.955434+00:00",
       "count": 15
     }
   },
