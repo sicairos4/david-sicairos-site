@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Public Files Database | 209 Audit</title>
-<meta name="description" content="Search reviewed public documents from 209 Audit. Open the source. Follow the context.">
+<title>Public Records Library by David Sicairos | 209. Media Connect</title>
+<meta name="description" content="Search agency public records collected and published by David Sicairos for 209. Media Connect. Open the paper and follow the source.">
 <style>
 :root{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#e0115f;--cyan:#22d3ee}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
@@ -31,10 +31,10 @@ details{color:var(--muted);font-size:13px;word-break:break-all}
 footer{margin-top:36px;color:var(--muted);font-size:14px}
 </style></head>
 <body><main class="wrap">
-<div class="brand">209<b>.</b></div>
-<p class="kicker">209 AUDIT / PUBLIC FILES</p>
-<h1>Public Files Database</h1>
-<p class="sub">Find a document. Open the source. Follow the context. Only published, redaction-reviewed documents appear here. Private originals and working files stay separate. Search covers indexed metadata, not full PDF text.</p>
+<div class="brand">209<b>.</b> <span style="font-size:16px;letter-spacing:.08em">MEDIA CONNECT</span></div>
+<p class="kicker">DAVID SICAIROS / PUBLIC RECORDS LIBRARY</p>
+<h1>The papers, in plain words</h1>
+<p class="sub">I asked agencies for these records, received the public copies, and built this library so residents can read the paper themselves. Find a document. Open the source. Follow the context. Search covers indexed metadata, not full PDF text.</p>
 <div class="controls">
 <label>Search<input id="q" type="search" placeholder="Agency, topic, title, keyword"></label>
 <label>Agency<select id="agency"><option value="">All agencies</option></select></label>
@@ -43,7 +43,8 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
 </div>
 <p class="count" id="count" role="status">Loading papers…</p>
 <div class="grid" id="grid"></div>
-<footer>Coverage is incomplete. No result does not prove a record does not exist. <a href="research.html" style="color:var(--cyan)">How documents and context fit together</a> · <a href="index-tracker/" style="color:var(--cyan)">Master Tracker</a> · <a href="cpra-playbook/" style="color:var(--cyan)">CPRA Playbook</a></footer>
+<footer>
+<p><b>Built and maintained by David Sicairos.</b> 209. Media Connect public records library for Merced County, the 209, and neighboring agency records.</p>Coverage is incomplete. No result does not prove a record does not exist. <a href="research.html" style="color:var(--cyan)">How documents and context fit together</a> · <a href="index-tracker/" style="color:var(--cyan)">Master Tracker</a> · <a href="cpra-playbook/" style="color:var(--cyan)">CPRA Playbook</a></footer>
 </main>
 <script>
 const API='https://uwidjnnhdgtrpsymuhwp.supabase.co/rest/v1/pf_documents?select=id,title,description,agency,document_type,document_date,keywords,source_url,public_document_url,sha256,retrieved_at&review_status=eq.published&redaction_reviewed=eq.true&order=document_date.desc.nullslast,title.asc&limit=1000';
@@ -56,7 +57,7 @@ function fill(id,vals){const s=$(id);[...new Set(vals.filter(Boolean))].sort().f
 function render(){
  const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,yr=$('year').value;
  const out=rows.filter(r=>(!ag||r.agency===ag)&&(!ty||r.document_type===ty)&&(!yr||String(r.document_date||'').startsWith(yr))&&(!term||[r.title,r.description,r.agency,r.document_type,r.document_date,...(r.keywords||[])].join(' ').toLowerCase().includes(term)));
- $('count').innerHTML='<b>'+out.length+'</b> of <b>'+rows.length+'</b> reviewed public documents';
+ $('count').innerHTML='<b>'+out.length+'</b> of <b>'+rows.length+'</b> public documents';
  $('grid').innerHTML=out.length?out.map(r=>`<article class="card">
   ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="First page preview: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onerror="this.remove()">`:''}
   <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')}</div>
@@ -67,11 +68,11 @@ function render(){
   ${safe(r.source_url)?`<a href="${safe(r.source_url)}" rel="noopener">Official source</a>`:''}
   ${r.agency?`<a href="index-tracker/?q=${encodeURIComponent(r.agency)}">Agency context</a>`:''}</div>
   <details><summary>Source details</summary>Document ID: ${esc(r.id)}<br>SHA-256: ${esc(r.sha256||'not recorded')}</details>
- </article>`).join(''):'<div class="empty">No published documents match. Try a broader term.</div>';
+ </article>`).join(''):'<div class="empty">No public documents match. Try a broader term.</div>';
 }
 async function load(){
  try{
-  const r=await fetch(API,{headers:{apikey:KEY,Accept:'application/json'},credentials:'omit'});
+  const r=await fetch(API,{headers:{apikey:KEY,Accept:'application/json','Accept-Profile':'public'},credentials:'omit'});
   if(!r.ok)throw Error(r.status);
   rows=await r.json();
  }catch(e){
