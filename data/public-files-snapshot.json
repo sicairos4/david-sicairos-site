@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-12-21T13:40:12.937452+00:00",
+  "source": "pf_documents published+redaction_reviewed",
+  "count": 18,
+  "documents": [
+    {
+      "id": "d6284adf-79aa-4330-ab76-bb79995cabde",
+      "title": "City of Merced Public Records Request PRR 2026 622 Processing Log",
+      "description": "JustFOIA processing log showing departmental workflow across IT, Finance, and Planning concerning public records, municipal property records, and interagency vetting. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Disclosure Packet",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "JustFOIA",
+        "PRR 2026 622",
+        "Jennifer Parsley",
+        "City of Merced",
+        "Planning",
+        "Finance",
+        "IT"
+      ],
+      "source_url": "https://drive.google.com/file/d/1SZwc3M2m6aY2ofck91XlALKVdkyF1x_K/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1vislg3bOaVyQ7i0Q1FppmJNTCYD4gSbD/view?usp=drivesdk",
+      "sha256": "947c026894ed2ecbff01221a5d353e5374ecdf9d672662515847a8901ef865e2",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "4381173f-ee68-453c-8888-1daf0e4f285f",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2025)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2025-03-28",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1mqsRpMcW0WzyP_C8dpDeJbAwKwsOGb4O/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1Lk_BDUP61fmKi-6Thh5IBOgub2Lp8PHz/view?usp=drivesdk",
+      "sha256": "0b42b0d03d5872d3def2ccc1267d893698e76f2e7d41e80bc868a748796f4840",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "1fc8d9f8-855c-4014-8575-db5ffe40b657",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2024)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2024-04-02",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1XfP50OrD0jROuxBCkO_D2_gsSx11sAlJ/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/19DB9Lre4seLpqBby4nx6uVxyAfDQm8X9/view?usp=drivesdk",
+      "sha256": "2209d7a734ab2b1184b97533c14c2aa896eeb669bdce0d932bd330e50fc28097",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "4bddfbf6-d146-43d3-bed3-f19ed9e08b13",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2023)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2023-04-03",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1RatZVVt9Vvd8_oB-vItozsYWD10_IkKW/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ObYAqX2NocYWMa-at5kqSHRGx5T6qJ7T/view?usp=drivesdk",
+      "sha256": "2f27c2ed148607280b676fde8b53c15c0cedfcc5beec8442a0cc33128a9cdc72",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "afb22624-21ad-4cce-89b7-87336ef3f607",
+      "title": "FPPC Form 801 Payment to Agency (Badgley)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-09-30",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
+      "sha256": "f9fd996dff4141c5ec1505afa8fdca1476a833e751bc74f8279a1bad9675787e",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "fa75380d-c8cc-455c-b5f0-b5fb97a78609",
+      "title": "FPPC Form 801 Payment to Agency (VFW Post 4327)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-09-20",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1I9ZbZRPv0izhG0G63w38fBiiC0w9Q6XU/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1NcHAzY26qmt1XDAn_IFFzzJrDo6BuiHX/view?usp=drivesdk",
+      "sha256": "13a3c1b6a669b3a0a106cfd19076fdb19030d3faaf79550a87bb4f2ec782cf52",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "fc45fff7-da79-4148-896c-a637813f343a",
+      "title": "FPPC Form 801 Payment to Agency (Girl Scouts Heart of Central CA)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-07-23",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
+      "sha256": "392434f8a858227e9a5d9fbe9a4d0d584e005bcae13c16a295370c3e1905deaf",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "7befca60-c351-4bc4-8860-308362ee8034",
+      "title": "FPPC Form 801 Payment to Agency (Anonymous)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-06-11",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1mt2l6MnrnxvEcso3jOQHxf4S5etD7hr_/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1-hbLQ3cORUvG5QrC2VCz9UIJmd0DMf_M/view?usp=drivesdk",
+      "sha256": "ab91d31f2189169fd113b2656aa665ae5b151bd88c905ab24d721a9ef343bc8e",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "a4bf173e-2079-420f-a07e-622603a3988c",
+      "title": "FPPC Form 801 Payment to Agency (Tom and Esmeralda Martinez)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-06-04",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1fW-VwtFFWvMJoruxDpitUrow25gbE_VV/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ir_3X5HPeabmD6Xxd0gfWB15_L5x9LoZ/view?usp=drivesdk",
+      "sha256": "a51a0b16b1e08ebd6f0dd077557860d5a21b35178208b9feb3c47c7df88fbf96",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "b1e73959-fc5e-4b52-b6c2-13d68b717b1f",
+      "title": "FPPC Form 801 Payment to Agency (Monika Modest)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-02-25",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1hIW0SSY3N2SsJVvGOYe6KgT5MAt8UyTy/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1wohD1QfIdLnX7HZORaL1dt90L8naFzO6/view?usp=drivesdk",
+      "sha256": "f8569f0a3d4cc54d00c4b6c5f16ab3dc95cb294d343a0ac3299e7b250b21eabf",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "1820317b-701e-4cb9-a2e5-d248e6af86f6",
+      "title": "Atwater-Merced Veterinary Property Management LLC \u2014 acquisition and leaseback",
+      "description": "Previously reviewed representation identifies APN 005-120-012 and contracts 2013043 and 2013044. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-999",
+        "005-120-012",
+        "Atwater-Merced Veterinary Property Management LLC",
+        "Atwater-Merced Veterinary Clinic"
+      ],
+      "source_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
+      "public_document_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
+      "sha256": "fbfd0852966a8e385924f1c6c6b136eac1f1c730235bf5bc29e45f8f05d9089c",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "868a9397-04a7-4bbb-801e-739dcbbeb3d5",
+      "title": "Caltrans and Merced County \u2014 AME cooperative agreement routing sheet, page-one excerpt",
+      "description": "One-page excerpt only; not the complete cooperative agreement. Previously reviewed representation identifies contract 2011034 and District Agreement 10-362. No parcel number assigned. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Contract routing sheet excerpt",
+      "document_date": null,
+      "keywords": [
+        "300-913",
+        "2011034",
+        "10-362",
+        "California Department of Transportation",
+        "excerpt"
+      ],
+      "source_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
+      "public_document_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
+      "sha256": "34d479cde151f4a8e662831d9baf6cb241d9e05f89444980a6b7fb6f63910e90",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "a3a0ac93-a596-4af5-823b-2f049d7a9ebe",
+      "title": "DPW file 274-189 \u2014 Brad Kessler Welding service agreement",
+      "description": "County of Merced DPW service-agreement packet identified in the previously reviewed Drive representation as general contracting and electrical maintenance by Brad Kessler Welding. Uploaded original: 274-189.Brad Kessler.pdf; 17 pages; 921116 bytes. SHA256 computed directly from the uploaded bytes. The PDF has no extractable text in pypdf. Independent full visual review was not completed. The associated Drive copy has not been compared byte-for-byte. retrieved_at records intake of this uploaded copy, not the historical agency retrieval date. Document date is unassigned; this is not cataloged as a parcel acquisition. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Service agreement packet",
+      "document_date": null,
+      "keywords": [
+        "274-189",
+        "Brad Kessler Welding",
+        "Department of Public Works",
+        "general contracting",
+        "electrical maintenance"
+      ],
+      "source_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
+      "public_document_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
+      "sha256": "5e1eb3844dcf0a0e8744a29bb5003ac6f7e0b00d26626335ae42693e8779213e",
+      "retrieved_at": "2026-10-30 15:25:04.43318+00"
+    },
+    {
+      "id": "f8b22c9a-2397-4ec3-8415-c7008c72a20b",
+      "title": "Ferrari and Digiovanni trustees \u2014 AME acquisition agenda, page-one excerpt",
+      "description": "One-page excerpt only; not the complete acquisition packet. Previously reviewed representation identifies contract 2013-004 and resolutions 2013-06 through 2013-09. No APN established from this excerpt. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Board agenda excerpt",
+      "document_date": null,
+      "keywords": [
+        "300-980",
+        "2013-004",
+        "Ferrari",
+        "Digiovanni",
+        "Atwater-Merced Expressway",
+        "excerpt"
+      ],
+      "source_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
+      "public_document_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
+      "sha256": "ac825e9e32f59c175bdeb4f4b62b2f37fcdcddce53d83910bd5af5e5c3df8dff",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "d9433059-8af4-44e6-a461-81cd658acdf6",
+      "title": "Lincoln White Crane LTD \u2014 PG&E electric-line easement, DPW 300-1033",
+      "description": "Previously reviewed Drive representation identifies APN 207-160-006 and contract 2013228. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Easement acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-1033",
+        "207-160-006",
+        "Lincoln White Crane LTD",
+        "Pacific Gas and Electric Company",
+        "2013228"
+      ],
+      "source_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
+      "public_document_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
+      "sha256": "f14564c78ef237d24c4cebf1c0391051a0e6d86ff725bcf3066cac15527065ea",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "5905460a-88bc-4653-9d9e-4f09842e0147",
+      "title": "MCAG and Merced County \u2014 Atwater-Merced Expressway reimbursement agreement and amendment",
+      "description": "Original agreement dated March 22, 2011 and amended agreement dated December 4, 2012 in the previously reviewed representation. Not a single-parcel acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Interagency agreement packet",
+      "document_date": null,
+      "keywords": [
+        "300-912",
+        "2011035",
+        "Merced County Association of Governments",
+        "Atwater-Merced Expressway"
+      ],
+      "source_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
+      "public_document_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
+      "sha256": "9c2ac75f18873873fd8421f3fa17a6f36a76b2b3dbba876d039b8b9d84a2c9f3",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "86d83644-d484-4f9e-81cb-56878534c1dd",
+      "title": "Noah and Lorna Williams \u2014 AME acquisition packet, alternate scan",
+      "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Alternate scan of 300-989.pdf, not a second acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-989",
+        "005-120-041",
+        "Noah Williams",
+        "Lorna Williams",
+        "alternate scan"
+      ],
+      "source_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
+      "public_document_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
+      "sha256": "8bc2b63d659ca933716f24241ffd70b081bdb313a405200b167728bb0f8ff68a",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "ca9f8317-04f8-48c8-8f8c-db165f0d572e",
+      "title": "Noah and Lorna Williams \u2014 AME acquisition packet, DPW 300-989",
+      "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Related alternate scan: 300-989.tif.pdf; do not count the acquisition twice. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-989",
+        "005-120-041",
+        "Noah Williams",
+        "Lorna Williams",
+        "2013016"
+      ],
+      "source_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
+      "public_document_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
+      "sha256": "3ed652e76ced7ab824992f027f820f8eba4bc0b4c87e4a0da0c0804e21e6e923",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    }
+  ],
+  "sha256": "dd3d8d6ebe8da774d6e1ef1ea9d5fc72318df945fe7faa86dc63aab8c2d25817"
+}
