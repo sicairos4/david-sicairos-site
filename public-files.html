@@ -35,6 +35,7 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
 <p class="kicker">DAVID SICAIROS / PUBLIC RECORDS LIBRARY</p>
 <h1>The papers, in plain words</h1>
 <p class="sub">I asked agencies for these records, received the public copies, and built this library so residents can read the paper themselves. Find a document. Open the source. Follow the context. Search covers indexed metadata, not full PDF text.</p>
+<p><a href="/entities.html" style="color:var(--cyan);font-weight:700">Every entity on the record</a></p>
 <div class="controls">
 <label>Search<input id="q" type="search" placeholder="Agency, topic, title, keyword"></label>
 <label>Agency<select id="agency"><option value="">All agencies</option></select></label>
@@ -79,6 +80,7 @@ async function load(){
   const r=await fetch('data/public-files-snapshot.json');const s=await r.json();rows=s.documents||[];
  }
  fill('agency',rows.map(r=>r.agency));fill('type',rows.map(r=>r.document_type));
+ const params=new URLSearchParams(location.search);const wantAgency=params.get('agency');if(wantAgency&&[...$('agency').options].some(o=>o.value===wantAgency))$('agency').value=wantAgency;const wantQ=params.get('q');if(wantQ)$('q').value=wantQ;
  fill('year',rows.map(r=>String(r.document_date||'').slice(0,4)));
  render();
 }
