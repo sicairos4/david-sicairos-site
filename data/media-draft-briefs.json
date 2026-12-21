@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-21T09:34:39.710610+00:00",
+  "generated_at": "2026-12-21T19:24:20.603307+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
+      "source_url": "https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
+      "title": "Frustrations are unsolved problems. Silence answers too.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:uDkhJn2CW6E",
       "source_url": "https://www.youtube.com/watch?v=uDkhJn2CW6E",
@@ -272,13 +279,6 @@
       "source_id": "youtube:OwJDVZv3TmE",
       "source_url": "https://www.youtube.com/watch?v=OwJDVZv3TmE",
       "title": "Albemarle and the Intentional Life",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:9pctBpPQSyg",
-      "source_url": "https://www.youtube.com/watch?v=9pctBpPQSyg",
-      "title": "The Xiong Flip, Read the Paper",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
