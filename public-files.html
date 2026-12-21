@@ -52,7 +52,7 @@ const KEY='sb_publishable_4p80QT7444VeKUlp4ncNvg_OFa9ptaN';
 const $=id=>document.getElementById(id);let rows=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch{return null}};
-const thumb=u=>{const m=String(u||'').match(/drive\.google\.com\/file\/d\/([\w-]+)/);return m?'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w800':null};
+const thumb=u=>{const s=String(u||'');const m=s.match(/drive\.google\.com\/file\/d\/([\w-]+)/);if(m)return 'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w800';const r=s.match(/^(https:\/\/[^/]+)\/cpra\/(CPRA_[A-Z]+_\d+)_/);return r?r[1]+'/cpra/thumbs/'+r[2]+'.jpg':null};
 function fill(id,vals){const s=$(id);[...new Set(vals.filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;s.append(o)})}
 function render(){
  const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,yr=$('year').value;
