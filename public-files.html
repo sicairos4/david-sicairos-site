@@ -11,8 +11,16 @@
 h1{font:700 clamp(34px,6vw,58px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:18px 0 8px}
 .kicker{color:var(--cyan);font-weight:700;letter-spacing:.14em;font-size:13px}
 .sub{color:var(--muted);max-width:70ch}
-.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:22px 0 8px}
-@media(max-width:760px){.controls{grid-template-columns:1fr 1fr}}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:10px;margin:22px 0 8px}
+@media(max-width:900px){.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:1/-1}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+.chips .chips-label{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:2px}
+.chip{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--cyan)}
+.chip[aria-pressed="true"]{background:var(--ruby);border-color:var(--ruby);font-weight:700}
+.chip .n{color:var(--cyan);font-weight:700}
+.chip[aria-pressed="true"] .n{color:#fff}
+.person-link{background:none;border:0;padding:0;color:var(--cyan);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 label{font-size:13px;color:var(--muted);display:grid;gap:6px}
 input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:16px;width:100%}
 input:focus,select:focus{outline:2px solid var(--cyan)}
@@ -40,8 +48,11 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
 <label>Search<input id="q" type="search" placeholder="Agency, topic, title, keyword"></label>
 <label>Agency<select id="agency"><option value="">All agencies</option></select></label>
 <label>Type<select id="type"><option value="">All types</option></select></label>
+<label>Person or donor<select id="person"><option value="">All people</option></select></label>
 <label>Year<select id="year"><option value="">All years</option></select></label>
 </div>
+<div class="chips" id="typeChips" aria-label="Quick paper type filters"></div>
+<div class="chips" id="peopleChips" aria-label="People on these papers"></div>
 <p class="count" id="count" role="status">Loading papers…</p>
 <div class="grid" id="grid"></div>
 <footer>
@@ -54,14 +65,107 @@ const $=id=>document.getElementById(id);let rows=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch{return null}};
 const thumb=u=>{const s=String(u||'');const m=s.match(/drive\.google\.com\/file\/d\/([\w-]+)/);if(m)return 'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w800';const r=s.match(/^(https:\/\/[^/]+)\/cpra\/(CPRA_[A-Z]+_\d+)_/);return r?r[1]+'/cpra/thumbs/'+r[2]+'.jpg':null};
+// PERSON_DERIVATION_START
+// No person field exists in the API or snapshot. Derive it only for
+// Form 700 / Form 801 papers, where the title names the filer or donor.
+// Anything else gets no person, rather than a guessed name.
+const PERSON_ALIASES={
+ 'mcbride':'Scott McBride','scott mcbride':'Scott McBride',
+ 'anonymos':'Anonymous','anonymous':'Anonymous',
+ 'vfw post no. 4327':'VFW Post 4327','vfw post 4327':'VFW Post 4327',
+ 'girl scouts heart of clenral ca troop 3003':'Girl Scouts Heart of Central CA',
+ 'girl scouts heart of central ca':'Girl Scouts Heart of Central CA',
+ 'girl scouts heart of central ca troop 3003':'Girl Scouts Heart of Central CA'
+};
+const KNOWN_PEOPLE=['Scott McBride','McBride','Clays','Duryee','Ferreira','Gilmore','Troxell','Badgley','Monika Modest','Tom and Esmeralda Martinez','Anonymous','VFW Post 4327','Girl Scouts Heart of Central CA'];
+function cleanPersonName(raw){
+ let name=String(raw||'').replace(/\.pdf$/i,'').replace(/[_ ]*redacted$/i,'').replace(/_/g,' ')
+  .replace(/\s+(?:19|20)\d{2}$/,'').replace(/\s+/g,' ').trim().replace(/[.\s]+$/,'');
+ if(!name||name.length<2||/^\d+$/.test(name))return null;
+ return PERSON_ALIASES[name.toLowerCase()]||name;
+}
+function derivePerson(r){
+ if(!r||!/^Form (?:700|801)$/.test(String(r.document_type||'')))return null;
+ const title=String(r.title||'').trim();
+ let m=title.match(/\(([^()]+)\)\s*$/); // "... Form 700 (Scott McBride, 2025)"
+ if(m)return cleanPersonName(m[1].replace(/,\s*(?:19|20)\d{2}$/,''));
+ m=title.match(/Form (?:700|801)\s*[-_]\s*(.+)$/i); // "Form 700 - McBride 2023", "Form 700_Clays"
+ if(m)return cleanPersonName(m[1]);
+ const hay=[title,r.description||'',...(r.keywords||[])].join(' ').toLowerCase();
+ const hit=KNOWN_PEOPLE.find(n=>hay.includes(n.toLowerCase()));
+ return hit?cleanPersonName(hit):null;
+}
+function personMatches(r,want){
+ if(!want)return true;
+ const person=derivePerson(r);
+ return !!person&&person.toLowerCase().includes(String(want).trim().toLowerCase());
+}
+function peopleCounts(list){
+ const counts=new Map();
+ list.forEach(r=>{const person=derivePerson(r);if(person)counts.set(person,(counts.get(person)||0)+1)});
+ return [...counts.entries()].map(([name,count])=>({name,count}))
+  .sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
+}
+// PERSON_DERIVATION_END
 function fill(id,vals){const s=$(id);[...new Set(vals.filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;s.append(o)})}
+function fillPeople(){
+ const sel=$('person'),keep=sel.value;
+ sel.innerHTML='<option value="">All people</option>';
+ peopleCounts(rows).forEach(({name,count})=>{
+  const o=document.createElement('option');o.value=name;o.textContent=name+' ('+count+')';sel.append(o);
+ });
+ if(keep&&[...sel.options].some(o=>o.value===keep))sel.value=keep;
+}
+function setSelectFromParam(id,want,allowUnknown){
+ if(!want)return;
+ const sel=$(id),opts=[...sel.options].filter(o=>o.value);
+ const exact=opts.find(o=>o.value===want)||opts.find(o=>o.value.toLowerCase()===want.toLowerCase());
+ const partial=opts.filter(o=>o.value.toLowerCase().includes(want.toLowerCase()));
+ const hit=exact||(partial.length===1?partial[0]:null);
+ if(hit){sel.value=hit.value;return}
+ if(allowUnknown){const o=document.createElement('option');o.value=o.textContent=want;sel.append(o);sel.value=want}
+}
+function chipHtml(label,value,count,active,kind){
+ return '<button type="button" class="chip" data-kind="'+kind+'" data-value="'+esc(value)+'" aria-pressed="'+!!active+'">'
+  +esc(label)+(count==null?'':' <span class="n">'+count+'</span>')+'</button>';
+}
+function renderChips(){
+ const ty=$('type').value,pe=$('person').value;
+ const typeCount=t=>rows.filter(r=>r.document_type===t).length;
+ const typeChips=[chipHtml('All papers','',rows.length,!ty&&!pe,'all')];
+ ['Form 700','Form 801','Determination response'].forEach(t=>{
+  if(typeCount(t))typeChips.push(chipHtml(t,t,typeCount(t),ty===t,'type'));
+ });
+ $('typeChips').innerHTML='<span class="chips-label">Start here</span>'+typeChips.join('');
+ const scoped=(ty==='Form 700'||ty==='Form 801')?rows.filter(r=>r.document_type===ty):(ty?[]:rows);
+ const people=peopleCounts(scoped);
+ $('peopleChips').innerHTML=people.length
+  ?'<span class="chips-label">'+(ty==='Form 700'||ty==='Form 801'?'People on '+esc(ty)+' papers':'People on Form 700 and 801 papers')+'</span>'
+   +people.map(({name,count})=>chipHtml(name,name,count,pe.toLowerCase()===name.toLowerCase(),'person')).join('')
+  :'';
+}
+function syncUrl(){
+ try{
+  const params=new URLSearchParams();
+  [['q',$('q').value.trim()],['agency',$('agency').value],['type',$('type').value],['person',$('person').value],['year',$('year').value]]
+   .forEach(([k,v])=>{if(v)params.set(k,v)});
+  history.replaceState(null,'',location.pathname+(params.toString()?'?'+params.toString():''));
+ }catch(e){}
+}
+function clearFilters(){
+ ['q','agency','type','person','year'].forEach(id=>{$(id).value=''});
+ render();
+}
 function render(){
- const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,yr=$('year').value;
- const out=rows.filter(r=>(!ag||r.agency===ag)&&(!ty||r.document_type===ty)&&(!yr||String(r.document_date||'').startsWith(yr))&&(!term||[r.title,r.description,r.agency,r.document_type,r.document_date,...(r.keywords||[])].join(' ').toLowerCase().includes(term)));
- $('count').innerHTML='<b>'+out.length+'</b> of <b>'+rows.length+'</b> public documents';
+ const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,pe=$('person').value,yr=$('year').value;
+ const out=rows.filter(r=>(!ag||r.agency===ag)&&(!ty||r.document_type===ty)&&personMatches(r,pe)&&(!yr||String(r.document_date||'').startsWith(yr))&&(!term||[r.title,r.description,r.agency,r.document_type,r.document_date,derivePerson(r)||'',...(r.keywords||[])].join(' ').toLowerCase().includes(term)));
+ const active=[ty?'type is '+ty:'',pe?'person is '+pe:'',ag?'agency is '+ag:'',yr?'year is '+yr:'',term?'search is "'+$('q').value.trim()+'"':''].filter(Boolean);
+ $('count').innerHTML='Showing <b>'+out.length+'</b> of <b>'+rows.length+'</b> papers'+(active.length?': '+esc(active.join(', '))+'.':'. Click Form 700, then click a person to see only their papers.');
+ renderChips();syncUrl();
  $('grid').innerHTML=out.length?out.map(r=>`<article class="card">
   ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="First page preview: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onerror="this.remove()">`:''}
   <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')}</div>
+  ${derivePerson(r)?`<div class="desc">Person on this paper: <button type="button" class="person-link" data-person="${esc(derivePerson(r))}">${esc(derivePerson(r))}</button></div>`:''}
   <h3>${esc(r.title)}</h3>
   <div class="desc">${esc(r.description||'')}</div>
   <div class="desc">${r.document_date?'Document date: '+esc(r.document_date):'Document date not recorded'}</div>
@@ -80,10 +184,29 @@ async function load(){
   const r=await fetch('data/public-files-snapshot.json');const s=await r.json();rows=s.documents||[];
  }
  fill('agency',rows.map(r=>r.agency));fill('type',rows.map(r=>r.document_type));
- const params=new URLSearchParams(location.search);const wantAgency=params.get('agency');if(wantAgency&&[...$('agency').options].some(o=>o.value===wantAgency))$('agency').value=wantAgency;const wantQ=params.get('q');if(wantQ)$('q').value=wantQ;
- fill('year',rows.map(r=>String(r.document_date||'').slice(0,4)));
+ fill('year',rows.map(r=>String(r.document_date||'').slice(0,4)));fillPeople();
+ const params=new URLSearchParams(location.search);
+ setSelectFromParam('agency',params.get('agency'),false);
+ setSelectFromParam('type',params.get('type'),true);
+ setSelectFromParam('person',params.get('person'),true);
+ setSelectFromParam('year',params.get('year'),false);
+ const wantQ=params.get('q');if(wantQ)$('q').value=wantQ;
  render();
 }
-['q','agency','type','year'].forEach(id=>$(id).addEventListener('input',render));
+['q','agency','type','person','year'].forEach(id=>$(id).addEventListener('input',render));
+document.addEventListener('click',e=>{
+ const chip=e.target.closest('.chip');
+ if(chip){
+  if(chip.dataset.kind==='all')clearFilters();
+  else if(chip.dataset.kind==='type'){$('type').value=$('type').value===chip.dataset.value?'':chip.dataset.value;
+   if($('type').value&&$('person').value&&!rows.some(r=>r.document_type===$('type').value&&personMatches(r,$('person').value)))$('person').value='';render()}
+  else if(chip.dataset.kind==='person'){$('person').value=$('person').value.toLowerCase()===chip.dataset.value.toLowerCase()?'':chip.dataset.value;
+   if($('type').value&&$('person').value&&!rows.some(r=>r.document_type===$('type').value&&personMatches(r,$('person').value)))$('type').value='';render()}
+  return;
+ }
+ const personBtn=e.target.closest('[data-person]');
+ if(personBtn){$('person').value=personBtn.dataset.person;render();$('count').scrollIntoView({behavior:'smooth',block:'center'});return}
+ if(e.target.closest('[data-clear]'))clearFilters();
+});
 load();
 </script></body></html>

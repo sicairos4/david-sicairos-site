@@ -1,350 +1,1974 @@
 {
- "generated_at": "2026-12-21T06:57:45-08:00",
- "count": 18,
- "documents": [
-  {
-   "id": "d6284adf-79aa-4330-ab76-bb79995cabde",
-   "title": "City of Merced Public Records Request PRR 2026 622 Processing Log",
-   "description": "JustFOIA processing log showing departmental workflow across IT, Finance, and Planning concerning public records, municipal property records, and interagency vetting. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Disclosure Packet",
-   "document_date": "2026-09-24",
-   "keywords": [
-    "JustFOIA",
-    "PRR 2026 622",
-    "Jennifer Parsley",
-    "City of Merced",
-    "Planning",
-    "Finance",
-    "IT"
-   ],
-   "source_url": "https://drive.google.com/file/d/1SZwc3M2m6aY2ofck91XlALKVdkyF1x_K/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1vislg3bOaVyQ7i0Q1FppmJNTCYD4gSbD/view?usp=drivesdk",
-   "sha256": "947c026894ed2ecbff01221a5d353e5374ecdf9d672662515847a8901ef865e2",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "4381173f-ee68-453c-8888-1daf0e4f285f",
-   "title": "Statement of Economic Interests Form 700 (Scott McBride, 2025)",
-   "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 700",
-   "document_date": "2025-03-28",
-   "keywords": [
-    "Scott McBride",
-    "Form 700",
-    "Economic Interests",
-    "City of Merced",
-    "Development Services"
-   ],
-   "source_url": "https://drive.google.com/file/d/1mqsRpMcW0WzyP_C8dpDeJbAwKwsOGb4O/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1Lk_BDUP61fmKi-6Thh5IBOgub2Lp8PHz/view?usp=drivesdk",
-   "sha256": "0b42b0d03d5872d3def2ccc1267d893698e76f2e7d41e80bc868a748796f4840",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "1fc8d9f8-855c-4014-8575-db5ffe40b657",
-   "title": "Statement of Economic Interests Form 700 (Scott McBride, 2024)",
-   "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 700",
-   "document_date": "2024-04-02",
-   "keywords": [
-    "Scott McBride",
-    "Form 700",
-    "Economic Interests",
-    "City of Merced",
-    "Development Services"
-   ],
-   "source_url": "https://drive.google.com/file/d/1XfP50OrD0jROuxBCkO_D2_gsSx11sAlJ/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/19DB9Lre4seLpqBby4nx6uVxyAfDQm8X9/view?usp=drivesdk",
-   "sha256": "2209d7a734ab2b1184b97533c14c2aa896eeb669bdce0d932bd330e50fc28097",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "4bddfbf6-d146-43d3-bed3-f19ed9e08b13",
-   "title": "Statement of Economic Interests Form 700 (Scott McBride, 2023)",
-   "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 700",
-   "document_date": "2023-04-03",
-   "keywords": [
-    "Scott McBride",
-    "Form 700",
-    "Economic Interests",
-    "City of Merced",
-    "Development Services"
-   ],
-   "source_url": "https://drive.google.com/file/d/1RatZVVt9Vvd8_oB-vItozsYWD10_IkKW/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1ObYAqX2NocYWMa-at5kqSHRGx5T6qJ7T/view?usp=drivesdk",
-   "sha256": "2f27c2ed148607280b676fde8b53c15c0cedfcc5beec8442a0cc33128a9cdc72",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "afb22624-21ad-4cce-89b7-87336ef3f607",
-   "title": "FPPC Form 801 Payment to Agency (Badgley)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-09-30",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
-   "sha256": "f9fd996dff4141c5ec1505afa8fdca1476a833e751bc74f8279a1bad9675787e",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "fa75380d-c8cc-455c-b5f0-b5fb97a78609",
-   "title": "FPPC Form 801 Payment to Agency (VFW Post 4327)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-09-20",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/1I9ZbZRPv0izhG0G63w38fBiiC0w9Q6XU/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1NcHAzY26qmt1XDAn_IFFzzJrDo6BuiHX/view?usp=drivesdk",
-   "sha256": "13a3c1b6a669b3a0a106cfd19076fdb19030d3faaf79550a87bb4f2ec782cf52",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "fc45fff7-da79-4148-896c-a637813f343a",
-   "title": "FPPC Form 801 Payment to Agency (Girl Scouts Heart of Central CA)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-07-23",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
-   "sha256": "392434f8a858227e9a5d9fbe9a4d0d584e005bcae13c16a295370c3e1905deaf",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "7befca60-c351-4bc4-8860-308362ee8034",
-   "title": "FPPC Form 801 Payment to Agency (Anonymous)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-06-11",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/1mt2l6MnrnxvEcso3jOQHxf4S5etD7hr_/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1-hbLQ3cORUvG5QrC2VCz9UIJmd0DMf_M/view?usp=drivesdk",
-   "sha256": "ab91d31f2189169fd113b2656aa665ae5b151bd88c905ab24d721a9ef343bc8e",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "a4bf173e-2079-420f-a07e-622603a3988c",
-   "title": "FPPC Form 801 Payment to Agency (Tom and Esmeralda Martinez)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-06-04",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/1fW-VwtFFWvMJoruxDpitUrow25gbE_VV/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1ir_3X5HPeabmD6Xxd0gfWB15_L5x9LoZ/view?usp=drivesdk",
-   "sha256": "a51a0b16b1e08ebd6f0dd077557860d5a21b35178208b9feb3c47c7df88fbf96",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "b1e73959-fc5e-4b52-b6c2-13d68b717b1f",
-   "title": "FPPC Form 801 Payment to Agency (Monika Modest)",
-   "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "City of Merced",
-   "document_type": "Form 801",
-   "document_date": "2021-02-25",
-   "keywords": [
-    "FPPC Form 801",
-    "Gift to Agency",
-    "City of Merced",
-    "Donations",
-    "Travel Payments"
-   ],
-   "source_url": "https://drive.google.com/file/d/1hIW0SSY3N2SsJVvGOYe6KgT5MAt8UyTy/view?usp=drivesdk",
-   "public_document_url": "https://drive.google.com/file/d/1wohD1QfIdLnX7HZORaL1dt90L8naFzO6/view?usp=drivesdk",
-   "sha256": "f8569f0a3d4cc54d00c4b6c5f16ab3dc95cb294d343a0ac3299e7b250b21eabf",
-   "retrieved_at": "2026-09-24 23:59:00+00"
-  },
-  {
-   "id": "1820317b-701e-4cb9-a2e5-d248e6af86f6",
-   "title": "Atwater-Merced Veterinary Property Management LLC \u2014 acquisition and leaseback",
-   "description": "Previously reviewed representation identifies APN 005-120-012 and contracts 2013043 and 2013044. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Property acquisition packet",
-   "document_date": null,
-   "keywords": [
-    "300-999",
-    "005-120-012",
-    "Atwater-Merced Veterinary Property Management LLC",
-    "Atwater-Merced Veterinary Clinic"
-   ],
-   "source_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
-   "public_document_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
-   "sha256": "fbfd0852966a8e385924f1c6c6b136eac1f1c730235bf5bc29e45f8f05d9089c",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "868a9397-04a7-4bbb-801e-739dcbbeb3d5",
-   "title": "Caltrans and Merced County \u2014 AME cooperative agreement routing sheet, page-one excerpt",
-   "description": "One-page excerpt only; not the complete cooperative agreement. Previously reviewed representation identifies contract 2011034 and District Agreement 10-362. No parcel number assigned. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Contract routing sheet excerpt",
-   "document_date": null,
-   "keywords": [
-    "300-913",
-    "2011034",
-    "10-362",
-    "California Department of Transportation",
-    "excerpt"
-   ],
-   "source_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
-   "public_document_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
-   "sha256": "34d479cde151f4a8e662831d9baf6cb241d9e05f89444980a6b7fb6f63910e90",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "a3a0ac93-a596-4af5-823b-2f049d7a9ebe",
-   "title": "DPW file 274-189 \u2014 Brad Kessler Welding service agreement",
-   "description": "County of Merced DPW service-agreement packet identified in the previously reviewed Drive representation as general contracting and electrical maintenance by Brad Kessler Welding. Uploaded original: 274-189.Brad Kessler.pdf; 17 pages; 921116 bytes. SHA256 computed directly from the uploaded bytes. The PDF has no extractable text in pypdf. Independent full visual review was not completed. The associated Drive copy has not been compared byte-for-byte. retrieved_at records intake of this uploaded copy, not the historical agency retrieval date. Document date is unassigned; this is not cataloged as a parcel acquisition. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Service agreement packet",
-   "document_date": null,
-   "keywords": [
-    "274-189",
-    "Brad Kessler Welding",
-    "Department of Public Works",
-    "general contracting",
-    "electrical maintenance"
-   ],
-   "source_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
-   "public_document_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
-   "sha256": "5e1eb3844dcf0a0e8744a29bb5003ac6f7e0b00d26626335ae42693e8779213e",
-   "retrieved_at": "2026-10-30 15:25:04.43318+00"
-  },
-  {
-   "id": "f8b22c9a-2397-4ec3-8415-c7008c72a20b",
-   "title": "Ferrari and Digiovanni trustees \u2014 AME acquisition agenda, page-one excerpt",
-   "description": "One-page excerpt only; not the complete acquisition packet. Previously reviewed representation identifies contract 2013-004 and resolutions 2013-06 through 2013-09. No APN established from this excerpt. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Board agenda excerpt",
-   "document_date": null,
-   "keywords": [
-    "300-980",
-    "2013-004",
-    "Ferrari",
-    "Digiovanni",
-    "Atwater-Merced Expressway",
-    "excerpt"
-   ],
-   "source_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
-   "public_document_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
-   "sha256": "ac825e9e32f59c175bdeb4f4b62b2f37fcdcddce53d83910bd5af5e5c3df8dff",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "d9433059-8af4-44e6-a461-81cd658acdf6",
-   "title": "Lincoln White Crane LTD \u2014 PG&E electric-line easement, DPW 300-1033",
-   "description": "Previously reviewed Drive representation identifies APN 207-160-006 and contract 2013228. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Easement acquisition packet",
-   "document_date": null,
-   "keywords": [
-    "300-1033",
-    "207-160-006",
-    "Lincoln White Crane LTD",
-    "Pacific Gas and Electric Company",
-    "2013228"
-   ],
-   "source_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
-   "public_document_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
-   "sha256": "f14564c78ef237d24c4cebf1c0391051a0e6d86ff725bcf3066cac15527065ea",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "5905460a-88bc-4653-9d9e-4f09842e0147",
-   "title": "MCAG and Merced County \u2014 Atwater-Merced Expressway reimbursement agreement and amendment",
-   "description": "Original agreement dated March 22, 2011 and amended agreement dated December 4, 2012 in the previously reviewed representation. Not a single-parcel acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Interagency agreement packet",
-   "document_date": null,
-   "keywords": [
-    "300-912",
-    "2011035",
-    "Merced County Association of Governments",
-    "Atwater-Merced Expressway"
-   ],
-   "source_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
-   "public_document_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
-   "sha256": "9c2ac75f18873873fd8421f3fa17a6f36a76b2b3dbba876d039b8b9d84a2c9f3",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "86d83644-d484-4f9e-81cb-56878534c1dd",
-   "title": "Noah and Lorna Williams \u2014 AME acquisition packet, alternate scan",
-   "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Alternate scan of 300-989.pdf, not a second acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Property acquisition packet",
-   "document_date": null,
-   "keywords": [
-    "300-989",
-    "005-120-041",
-    "Noah Williams",
-    "Lorna Williams",
-    "alternate scan"
-   ],
-   "source_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
-   "public_document_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
-   "sha256": "8bc2b63d659ca933716f24241ffd70b081bdb313a405200b167728bb0f8ff68a",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  },
-  {
-   "id": "ca9f8317-04f8-48c8-8f8c-db165f0d572e",
-   "title": "Noah and Lorna Williams \u2014 AME acquisition packet, DPW 300-989",
-   "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Related alternate scan: 300-989.tif.pdf; do not count the acquisition twice. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
-   "agency": "County of Merced",
-   "document_type": "Property acquisition packet",
-   "document_date": null,
-   "keywords": [
-    "300-989",
-    "005-120-041",
-    "Noah Williams",
-    "Lorna Williams",
-    "2013016"
-   ],
-   "source_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
-   "public_document_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
-   "sha256": "3ed652e76ced7ab824992f027f820f8eba4bc0b4c87e4a0da0c0804e21e6e923",
-   "retrieved_at": "2026-10-30 15:37:45.820726+00"
-  }
- ],
- "sha256": "dd3d8d6ebe8da774d6e1ef1ea9d5fc72318df945fe7faa86dc63aab8c2d25817"
+  "generated_at": "2026-12-21T07:21:47-08:00",
+  "count": 106,
+  "documents": [
+    {
+      "id": "f03f069f-729b-4e79-85e1-097702fe1789",
+      "title": "[EXTERNAL] Re: Oct 7 determination \u2014 ob\u2026",
+      "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). File: [EXTERNAL] Re: Oct 7 determination \u2014 ob\u2026. Record CPRA_MCCD_039.",
+      "agency": "MCCD",
+      "document_type": "Determination response",
+      "document_date": "2026-10-20",
+      "keywords": [
+        "CPRA_MCCD_039",
+        "MCCD",
+        "Determination response",
+        "CPRA",
+        "public records",
+        "MCCD Sep 13, 2026 PRA request (refined)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_039_EXTERNAL-Re-Oct-7-determination-ob.eml",
+      "sha256": "1e87f63cbf551c406eddcb0897615ce93dec05fef9cf87ef4bd452299b184fe8",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "1bc86a8f-7a02-4356-9836-89b5b67e9079",
+      "title": "LTR to D. Sicairos re Determination Res\u2026",
+      "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). 6 pages. File: LTR to D. Sicairos re Determination Res\u2026. Record CPRA_MCCD_041.",
+      "agency": "MCCD",
+      "document_type": "Determination response",
+      "document_date": "2026-10-20",
+      "keywords": [
+        "CPRA_MCCD_041",
+        "MCCD",
+        "Determination response",
+        "CPRA",
+        "public records",
+        "MCCD Sep 13, 2026 PRA request (refined)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_041_LTR-to-D.pdf",
+      "sha256": "32611bef3d7e936487c62913c202f45eb3807964e893b932154986d2eb392472",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "0827881f-8f74-4780-8c01-4f234a7cad8f",
+      "title": "image001",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-10-19. File: image001.png. Record CPRA_MCOE_048.",
+      "agency": "MCOE",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-19",
+      "keywords": [
+        "CPRA_MCOE_048",
+        "MCOE",
+        "Image attachment",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_048_image001.png",
+      "sha256": "6f72f824afad200eea82a788a3e625b08fde5cd6a789753470a9815abe8e8ebb",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "db06519d-dc71-49a2-8ebf-1f7448ac7dfc",
+      "title": "Sicairos - Further Response - CPRA 5.22.26.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-10-19. 2 pages. File: Sicairos - Further Response - CPRA 5.22.26.pdf. Record CPRA_MUHSD_063.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-19",
+      "keywords": [
+        "CPRA_MUHSD_063",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_063_Sicairos---Further-Response---CPRA-5.22.26.pdf",
+      "sha256": "784103b436738a5925bedfcd578c87902b8043a92ec70af1c59ebd40cae944c1",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "2b247ead-c5e2-4918-956a-b19dc5a8f0f8",
+      "title": "Sicairos_Response_10_19",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-10-19. 4 pages. File: Sicairos_Response_10_19.pdf. Record CPRA_MCOE_053.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-19",
+      "keywords": [
+        "CPRA_MCOE_053",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_053_Sicairos_Response_10_19.pdf",
+      "sha256": "9d044a285885cf325f1f2713f14c696345111c1356205b324940989f3de1e8f9",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6b83c81f-4065-415b-8a88-f54799ac910a",
+      "title": "10132026174751-0001",
+      "description": "Agency-redacted CPRA record from Merced PHA. Received 2026-10-13. 1 pages. File: 10132026174751-0001.pdf. Record CPRA_MERCED_065.",
+      "agency": "Merced PHA",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-13",
+      "keywords": [
+        "CPRA_MERCED_065",
+        "Merced PHA",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MERCED_065_10132026174751-0001.pdf",
+      "sha256": "e4dd5baa3a91bb4bab5541d5bfd248b6c2eaf59efd9bfb9795f229485540ee30",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "c0d5574a-0a35-48d6-ae98-b05bcb0c9060",
+      "title": "R009119-062926_Documents",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 3 pages. File: R009119-062926_Documents.pdf. Record CPRA_CHP_074.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-13",
+      "keywords": [
+        "CPRA_CHP_074",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Oct 13 \u2014 Robinson)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_074_R009119-062926_Documents.pdf",
+      "sha256": "3c0323023d7d8e3892a5a2912e192d07e68301e3953d9baca79e87452f427672",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "71cacfa6-bb16-4f3b-9632-c4fd6f53d14e",
+      "title": "R009119-062926_Documents 2",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 5 pages. File: R009119-062926_Documents 2.pdf. Record CPRA_CHP_072.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-13",
+      "keywords": [
+        "CPRA_CHP_072",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Oct 13 \u2014 Robinson)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_072_R009119-062926_Documents-2.pdf",
+      "sha256": "adea85c174c786b90a4d580cb3182f882d845294816088fbd3c1ae87c82370c5",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "3a75af8a-8872-4442-aab9-0b494639184e",
+      "title": "R009119-062926_Documents 3",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 5 pages. File: R009119-062926_Documents 3.pdf. Record CPRA_CHP_073.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-13",
+      "keywords": [
+        "CPRA_CHP_073",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Oct 13 \u2014 Robinson)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_073_R009119-062926_Documents-3.pdf",
+      "sha256": "d0c913d69a7bcaea8ce705e1313218296ec9d2b0dfc70d6e8c3b99a36482281a",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f766b886-88bf-4408-ba5a-dfb0da6e0b03",
+      "title": "RR2 - Signed",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 1 pages. File: RR2 - Signed.pdf. Record CPRA_CHP_082.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-13",
+      "keywords": [
+        "CPRA_CHP_082",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Oct 13 \u2014 Robinson)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_082_RR2---Signed.pdf",
+      "sha256": "d0049bc0cbc88325e315f1efd77ce4f9b1a87f1f4c9bacf15b981e40d34ecbad",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "a9d5ffae-79fa-4130-be73-eb520e2127e3",
+      "title": "9.25.2026 Clear California CPRA",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-10-08. 1 pages. File: 9.25.2026 Clear California CPRA.pdf. Record CPRA_MCOE_044.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-08",
+      "keywords": [
+        "CPRA_MCOE_044",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_044_9.25.2026-Clear-California-CPRA.pdf",
+      "sha256": "85d98bf8c7c154bb61843ae01644c85ddf7a955494549aa6a13b7c00c4247abe",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6a0edbf2-93f5-462e-8d14-29fd30ca1d1d",
+      "title": "#3 Compiled Salary Schedules(58506175.1\u2026",
+      "description": "Agency-redacted CPRA record from Livingston USD. Received 2026-10-07. Request: Livingston USD Sep 13, 2026 CPRA request. 28 pages. File: #3 Compiled Salary Schedules(58506175.1).pdf. Record CPRA_LIVING_036.",
+      "agency": "Livingston USD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-07",
+      "keywords": [
+        "CPRA_LIVING_036",
+        "Livingston USD",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Livingston USD Sep 13, 2026 CPRA request"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_LIVING_036_3-Compiled-Salary-Schedules-58506175.1.pdf",
+      "sha256": "d99f053b07959c0bd20959ee6bb3a413dd723c33945f50bed8903fc11d778ffe",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "ad4a9e75-219f-4854-8c39-8088c309ff49",
+      "title": "Livingston USD Determination Response to 9_13_26 Request.pdf",
+      "description": "Agency-redacted CPRA record from Livingston USD. Received 2026-10-07. Request: Livingston USD Sep 13, 2026 CPRA request. 3 pages. File: Livingston USD Determination Response to 9_13_26 Request.pdf. Record CPRA_LIVING_038.",
+      "agency": "Livingston USD",
+      "document_type": "Determination response",
+      "document_date": "2026-10-07",
+      "keywords": [
+        "CPRA_LIVING_038",
+        "Livingston USD",
+        "Determination response",
+        "CPRA",
+        "public records",
+        "Livingston USD Sep 13, 2026 CPRA request"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_LIVING_038_Livingston-USD-Determination-Response-to-9_13_26-Request.pdf",
+      "sha256": "40541644b5b479480cfdbe96fdf47a1c6af2162066d90149dad70452d789bfba",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "3bdb39fd-fea9-470b-b173-3c03c470fff6",
+      "title": "Sicairos_Response_10_7",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-10-07. 13 pages. File: Sicairos_Response_10_7.pdf. Record CPRA_MCOE_054.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-07",
+      "keywords": [
+        "CPRA_MCOE_054",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_054_Sicairos_Response_10_7.pdf",
+      "sha256": "985b70e0f21d00bbead59e72777310aacad228ad9afe9f55fb8680aac7ce869b",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "81759f51-1731-4482-979b-98769c41a54d",
+      "title": "Sicairos - Further Response - CPRA 5.18.26 (10.26).pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-10-05. 1 pages. File: Sicairos - Further Response - CPRA 5.18.26 (10.26).pdf. Record CPRA_MUHSD_062.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-05",
+      "keywords": [
+        "CPRA_MUHSD_062",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_062_Sicairos---Further-Response---CPRA-5.18.26-10.26.pdf",
+      "sha256": "c27b659181656762d90e34efbbec1397850d5b356df825d0599777036ce576f3",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "84fc5863-1314-4b79-a2dc-3b746f076683",
+      "title": "Oct 2 Response 09032026 CPRA Reqs from D. Sicairos.docx.pdf",
+      "description": "Agency-redacted CPRA record from Delhi USD. Received 2026-10-02. 2 pages. File: Oct 2 Response 09032026 CPRA Reqs from D. Sicairos.docx.pdf. Record CPRA_DELHIU_034.",
+      "agency": "Delhi USD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-02",
+      "keywords": [
+        "CPRA_DELHIU_034",
+        "Delhi USD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_DELHIU_034_Oct-2-Response-09032026-CPRA-Reqs-from-D.-Sicairos.docx.pdf",
+      "sha256": "5ce46a3ec3382ed8f9dc132560e333c35ab3cc51ad22f68e78509d243f1f0a46",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "514be79c-39cc-4d9c-8229-afd1f71c254e",
+      "title": "Sept 4 Response item 2",
+      "description": "Agency-redacted CPRA record from Delhi USD. Received 2026-10-02. 26 pages. File: Sept 4 Response item 2.pdf. Record CPRA_DELHIU_035.",
+      "agency": "Delhi USD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-02",
+      "keywords": [
+        "CPRA_DELHIU_035",
+        "Delhi USD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_DELHIU_035_Sept-4-Response-item-2.pdf",
+      "sha256": "abab738312ace6ad2acaee85621b28b1857e5e0e1515f9719350bcf61a4dcb80",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d3645741-bed1-4d78-8b4c-c95ffb545204",
+      "title": "Sicairos - Further Response - CPRA 7.16.26 (10.26)_Part4.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-10-02. 146 pages. File: Sicairos - Further Response - CPRA 7.16.26 (10.26)_Part4.pdf. Record CPRA_MUHSD_064.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-02",
+      "keywords": [
+        "CPRA_MUHSD_064",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_064_Sicairos---Further-Response---CPRA-7.16.26-10.26-_Part4.pdf",
+      "sha256": "c31ed283f8a2e87b1c610eccee000808d36236cc589c4878167adf066fa092a4",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "8272e9d2-f355-4695-9870-0764a5b2d145",
+      "title": "100126 Atwater Sicairos CPRA (ARC-2485) Production Letter-c1.pdf",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. 4 pages. File: 100126 Atwater Sicairos CPRA (ARC-2485) Production Letter-c1.pdf. Record CPRA_CITYOF_003.",
+      "agency": "City of Atwater",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_003",
+        "City of Atwater",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_003_100126-Atwater-Sicairos-CPRA-ARC-2485-Production-Letter-c1.pdf",
+      "sha256": "2b214b4dcd705487079a2f7feefe813bcb8ee73ee05f42f443e712b78f461fcc",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "34480ca7-be11-4316-8a82-83a32f5ed1b2",
+      "title": "image",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: image.png. Record CPRA_CITYOF_004.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_004",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_004_image.png",
+      "sha256": "8e8b3ed2a6914b08cc1526399b9069d57d530376137bfba85e8648c1a28ff20c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f4d2758e-7b50-4fac-8fd4-fabc1e4d0de7",
+      "title": "Outlook-0ffyipa3",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-0ffyipa3.png. Record CPRA_CITYOF_006.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_006",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_006_Outlook-0ffyipa3.png",
+      "sha256": "70a5ebae4fa7c58caf8c661c09e771404a659f329c1c022259eca4c62ff01245",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6b0af218-4b4e-47b4-9f76-585d5e556c1e",
+      "title": "Outlook-A logo wit",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-A logo wit.png. Record CPRA_CITYOF_007.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_007",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_007_Outlook-A-logo-wit.png",
+      "sha256": "25292347ffed09420974b7292d48c0cae2ae3d0e0a8b1c1077cff0946c7a2b48",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6f52f381-deb4-4c5a-89d4-d70a7a546089",
+      "title": "Outlook-A red and",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-A red and .png. Record CPRA_CITYOF_008.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_008",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_008_Outlook-A-red-and.png",
+      "sha256": "8e8b3ed2a6914b08cc1526399b9069d57d530376137bfba85e8648c1a28ff20c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f035807f-8f94-4f10-a3ab-b655dddba79a",
+      "title": "Outlook-bwjj4lob",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-bwjj4lob.png. Record CPRA_CITYOF_009.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_009",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_009_Outlook-bwjj4lob.png",
+      "sha256": "70a5ebae4fa7c58caf8c661c09e771404a659f329c1c022259eca4c62ff01245",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f7de0f6e-3a5f-4234-a022-36cc23038c87",
+      "title": "Outlook-p2l1stgv",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-p2l1stgv.png. Record CPRA_CITYOF_010.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_010",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_010_Outlook-p2l1stgv.png",
+      "sha256": "e3c01dd96fc23e89181c2aae986ba8243055e9041485606824d864912e32cf14",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6aabead7-b67a-48a3-ad55-fe2ad78cfd70",
+      "title": "Outlook-yzxqrdt3",
+      "description": "Agency-redacted CPRA record from City of Atwater. Received 2026-10-01. Request: City of Atwater PRR 2026-76. File: Outlook-yzxqrdt3.jpg. Record CPRA_CITYOF_011.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_CITYOF_011",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records",
+        "City of Atwater PRR 2026-76"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_011_Outlook-yzxqrdt3.jpg",
+      "sha256": "e3c01dd96fc23e89181c2aae986ba8243055e9041485606824d864912e32cf14",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "4c323a65-6943-4196-a2c2-fe37dc90783e",
+      "title": "Sicairos_Response_10_1",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-10-01. 2 pages. File: Sicairos_Response_10_1.pdf. Record CPRA_MCOE_052.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-10-01",
+      "keywords": [
+        "CPRA_MCOE_052",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_052_Sicairos_Response_10_1.pdf",
+      "sha256": "1e839fed851a7019f60f93030086f76efa653ae0cfc838b99fdb78e5d527524a",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "e6b2c2e9-f81c-4d24-bb43-54d17fb99d7a",
+      "title": "D. Sicairos - Determination Response - 9.3.26 CPRA.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-28. 5 pages. File: D. Sicairos - Determination Response - 9.3.26 CPRA.pdf. Record CPRA_MUHSD_056.",
+      "agency": "MUHSD",
+      "document_type": "Determination response",
+      "document_date": "2026-09-28",
+      "keywords": [
+        "CPRA_MUHSD_056",
+        "MUHSD",
+        "Determination response",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_056_D.-Sicairos---Determination-Response---9.3.26-CPRA.pdf",
+      "sha256": "45488f15799b6a73f3648f6edea9f0aea5c0953cfc8fcd24f16e322526303fd9",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "744a6ab9-3a8a-4e39-b1d3-139bf00e9987",
+      "title": "172-068 2022014 CO13- Sheathing and column repair-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 2 pages. File: 172-068 2022014 CO13- Sheathing and column repair-(Sletten Construction).pdf. Record CPRA_CITYOF_021.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_021",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_021_172-068-2022014-CO13--Sheathing-and-column-repair--Sletten-Construction.pdf",
+      "sha256": "70b5e44fe5c21e08571680b6b22dcc59f5d8eaa66f580c94aedd51453dda3554",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "23f6dae9-0961-4a3e-a3c2-c10cf7b41602",
+      "title": "172-068 2022014 CO14- Replacement of ceiling and insulation in bldg 500-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 2 pages. File: 172-068 2022014 CO14- Replacement of ceiling and insulation in bldg 500-(Sletten Construction).pdf. Record CPRA_CITYOF_022.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_022",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_022_172-068-2022014-CO14--Replacement-of-ceiling-and-insulation-in-bldg-500--Sletten-Construction.pdf",
+      "sha256": "8963b17d980e950faf6888f20c554af639b80fc6fb6479b56fa98845f2ecec8a",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "40ed9647-d089-46fa-93f7-77911df37b0b",
+      "title": "172-068 2022014 CO20-reimbursement for permitting fees-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 6 pages. File: 172-068 2022014 CO20-reimbursement for permitting fees-(Sletten Construction).pdf. Record CPRA_CITYOF_023.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_023",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_023_172-068-2022014-CO20-reimbursement-for-permitting-fees--Sletten-Construction.pdf",
+      "sha256": "30a7d6781a828792a7b6c09dfd2bf4e9d94f31332003541af5a39e20fcc16c9b",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "7d5ddb3c-2684-48ab-b0bc-927b340e02ca",
+      "title": "172-068 2022014 CO21-photo-voltaic system-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 9 pages. File: 172-068 2022014 CO21-photo-voltaic system-(Sletten Construction).pdf. Record CPRA_CITYOF_024.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_024",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_024_172-068-2022014-CO21-photo-voltaic-system--Sletten-Construction.pdf",
+      "sha256": "8b40248866c220a15fc271cfff87c2fe89e3eb530eba5df0e16206ee18a9e808",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "171e1650-044c-4929-9b4b-3067d7d4094d",
+      "title": "172-068 2022014 CO22-radio booster building 400, 500, 1100, 1200-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 9 pages. File: 172-068 2022014 CO22-radio booster building 400, 500, 1100, 1200-(Sletten Construction).pdf. Record CPRA_CITYOF_025.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_025",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_025_172-068-2022014-CO22-radio-booster-building-400-500-1100-1200--Sletten-Construction.pdf",
+      "sha256": "948445f68bec1d082d67e2ca653a6fe45bf33d81ba65de992e1173dbdbf6bcd4",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d1aebb21-2489-449e-b03c-7d7259819d20",
+      "title": "172-068 2022014 CO26-EERC System",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 4 pages. File: 172-068 2022014 CO26-EERC System.pdf. Record CPRA_CITYOF_026.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_026",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_026_172-068-2022014-CO26-EERC-System.pdf",
+      "sha256": "bfb0b1ca6eaaf76cef2b59bba649519daa2bae5cd4223236a16cce4a78699379",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "3e6d71ac-a7df-4769-9e35-424208b12a5d",
+      "title": "172-068 2022014 CO3- JLCC Phase 1 CO3-(Sletten).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 3 pages. File: 172-068 2022014 CO3- JLCC Phase 1 CO3-(Sletten).pdf. Record CPRA_CITYOF_027.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_027",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_027_172-068-2022014-CO3--JLCC-Phase-1-CO3--Sletten.pdf",
+      "sha256": "5037dd733ac01947a117a7ab02340ae0dd853ad54ffe35cea8f734fdae574f1c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d891699d-90f7-49ce-918f-f1ca0535ab08",
+      "title": "172-068 2022014 CO5- JLCC Phase I- Bldg 400 gate valves Replacement-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 8 pages. File: 172-068 2022014 CO5- JLCC Phase I- Bldg 400 gate valves Replacement-(Sletten Construction).pdf. Record CPRA_CITYOF_028.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_028",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_028_172-068-2022014-CO5--JLCC-Phase-I--Bldg-400-gate-valves-Replacement--Sletten-Construction.pdf",
+      "sha256": "365d421c095958eaa3db30262638460ee3c92d229488a95261a74d98bdf5c116",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "94ce3673-ce0f-440c-b677-32599780211c",
+      "title": "172-068 2022014 CO6- installation of additional slab-on-grade conduit for bldg 400-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 10 pages. File: 172-068 2022014 CO6- installation of additional slab-on-grade conduit for bldg 400-(Sletten Construction).pdf. Record CPRA_CITYOF_029.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_029",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_029_172-068-2022014-CO6--installation-of-additional-slab-on-grade-conduit-for-bldg-400--Sletten-Construction.pdf",
+      "sha256": "9665f07d71e666f2c9f4369f5650798a06d49fe1703281962c9f0d9f9c403cc1",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f171b5d4-6d92-41f6-8c2d-1ed6fdfde03e",
+      "title": "172-068 2022014 CO9- Design of Generator-(Sletten Construction).pdf",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-26. Request: Sonora 16100-914. 10 pages. File: 172-068 2022014 CO9- Design of Generator-(Sletten Construction).pdf. Record CPRA_CITYOF_030.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_CITYOF_030",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_030_172-068-2022014-CO9--Design-of-Generator--Sletten-Construction.pdf",
+      "sha256": "36c06fa1094a9e7c346cc1127fbccc9353859057b38211b0bc8ac1268b3e2487",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "4c85b499-abf1-4933-b92e-cc8cd1509e47",
+      "title": "700 Forms year 2025",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 8 pages. File: 700 Forms year 2025.pdf. Record CPRA_UNATTR_083.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_083",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_083_700-Forms-year-2025.pdf",
+      "sha256": "ebb3d703d790352cc8055aee368810b987453239efd20e2c9ee3379d61d419ef",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "48d9f29e-668a-4e70-8db3-de253b48675a",
+      "title": "AALRR Vendor Activity Report",
+      "description": "Agency-redacted CPRA record from County of Merced. Received 2026-09-26. 1 pages. File: AALRR Vendor Activity Report.pdf. Record CPRA_COUNTY_032.",
+      "agency": "County of Merced",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_COUNTY_032",
+        "County of Merced",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_COUNTY_032_AALRR-Vendor-Activity-Report.pdf",
+      "sha256": "95fbc71d1fff6f08889aecaed5d33b0b64cf4a8bc22c0968a8b351a32fe638cd",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "476daefa-129c-43cc-84ab-96d8ea20e0cc",
+      "title": "CD Documents for Response to 2_27_26 CPRA Request.pdf",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-26. 83 pages. File: CD Documents for Response to 2_27_26 CPRA Request.pdf. Record CPRA_MCOE_045.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_MCOE_045",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_045_CD-Documents-for-Response-to-2_27_26-CPRA-Request.pdf",
+      "sha256": "38374e169a6ce5f25135e3c55dc30ac9715178533d7e0531b04647d2048fd2f6",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "4ca3ab42-4c4e-40e3-875f-e5aedc788ceb",
+      "title": "CD Documents for Response to 3_2_26 CPRA Request(56480980.1)[1].pdf",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-26. 29 pages. File: CD Documents for Response to 3_2_26 CPRA Request(56480980.1)[1].pdf. Record CPRA_MCOE_046.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_MCOE_046",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_046_CD-Documents-for-Response-to-3_2_26-CPRA-Request-56480980.1-1.pdf",
+      "sha256": "28f4e7ad40176fd4a0e596b1630b920c9e0a5ebd23c13d7686733d097e905542",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "a26781b7-3c06-4d3f-aa29-4ff9aaadc4a6",
+      "title": "GLD110 A",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 1001 pages. File: GLD110 A.pdf. Record CPRA_UNATTR_084.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_084",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_084_GLD110-A.pdf",
+      "sha256": "bc7c82749052118276872cd6a2c80b07aead54a3190782968ca04519b7cda3d5",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "413ab815-f9ee-4d9a-bf6f-01fb48b8e75b",
+      "title": "GLD110 B",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 1000 pages. File: GLD110 B.pdf. Record CPRA_UNATTR_085.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_085",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_085_GLD110-B.pdf",
+      "sha256": "1e95050f76fce896a7bb7c92e6339980ce60f42ad8404ed2e17bf5cc13dd4819",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "a82fe379-54b6-4927-9aa4-646cf9172ea9",
+      "title": "GLD110 C",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 1000 pages. File: GLD110 C.pdf. Record CPRA_UNATTR_086.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_086",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_086_GLD110-C.pdf",
+      "sha256": "e6384599ae743d270fd7afee8dfb351655ba8652021ad620c3d297b5233d2f7c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "fe7c4962-6581-401a-bbc9-9e7f221a8228",
+      "title": "GLD110 D",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 134 pages. File: GLD110 D.pdf. Record CPRA_UNATTR_087.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_087",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_087_GLD110-D.pdf",
+      "sha256": "5af88011e6b9728170dc2919c6d4d0c16eb560b35c853d46dee9809f20214a39",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "a6eebaa5-62a1-480b-ba85-bdd4243afafd",
+      "title": "MCOE_Response_Sicairos_3_23",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-26. 8 pages. File: MCOE_Response_Sicairos_3_23.pdf. Record CPRA_MCOE_050.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_MCOE_050",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_050_MCOE_Response_Sicairos_3_23.pdf",
+      "sha256": "1bb60451af647b086e09e0776aa58dbbcd7d2b87f80dc0dca29d99073d437ded",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "99cc4e9e-a837-4e03-8953-85104f0dd818",
+      "title": "MCOE_Response_Sicairos_3_25",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-26. 3 pages. File: MCOE_Response_Sicairos_3_25.pdf. Record CPRA_MCOE_051.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_MCOE_051",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_051_MCOE_Response_Sicairos_3_25.pdf",
+      "sha256": "cc1e2fea6ad893823950de0033104edb2de002edab7bcc72469b7805d427b073",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "5e56d524-75bd-489a-8a3e-03797de14028",
+      "title": "Merced County Sheriff Vendor Activity Report.pdf",
+      "description": "Agency-redacted CPRA record from County of Merced. Received 2026-09-26. 1 pages. File: Merced County Sheriff Vendor Activity Report.pdf. Record CPRA_COUNTY_033.",
+      "agency": "County of Merced",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_COUNTY_033",
+        "County of Merced",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_COUNTY_033_Merced-County-Sheriff-Vendor-Activity-Report.pdf",
+      "sha256": "ce7d39e44a4033b4992d3b61cba1652b28931d4c5ebd83f4c2b68e90078a7e05",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "6c73d8fd-48c0-4d5b-b97d-4808375ba675",
+      "title": "Response to CPRA Request_Mr. Sicairos_1.30.2026.pdf",
+      "description": "Agency-redacted CPRA record from Unattributed. Received 2026-09-26. 2 pages. File: Response to CPRA Request_Mr. Sicairos_1.30.2026.pdf. Record CPRA_UNATTR_088.",
+      "agency": "Unattributed",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-26",
+      "keywords": [
+        "CPRA_UNATTR_088",
+        "Unattributed",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_UNATTR_088_Response-to-CPRA-Request_Mr.-Sicairos_1.30.2026.pdf",
+      "sha256": "6fe3f3ba5b5d5a2d09acbb9d16f007a4fc11af8023c234c43ed7b38a691fee6d",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "91d8f112-46b4-4ab4-8796-df1c19759160",
+      "title": "01 - Atwater SD - Batch 1 - David Sicairos 2 - 9.25.26.pdf",
+      "description": "Agency-redacted CPRA record from AESD. Received 2026-09-25. 45 pages. File: 01 - Atwater SD - Batch 1 - David Sicairos 2 - 9.25.26.pdf. Record CPRA_AESD_001.",
+      "agency": "AESD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-25",
+      "keywords": [
+        "CPRA_AESD_001",
+        "AESD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_AESD_001_01---Atwater-SD---Batch-1---David-Sicairos-2---9.25.26.pdf",
+      "sha256": "e8edf0a7d033693bd6d9617d4c6c78d10f7c41107366f4920ca1db2f19832529",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "b845e3a6-dd65-4bd8-bda8-1063afee3cbb",
+      "title": "01 Response - Atwater SD - David Sicairos 1 - 9.25.26.pdf",
+      "description": "Agency-redacted CPRA record from AESD. Received 2026-09-25. 2 pages. File: 01 Response - Atwater SD - David Sicairos 1 - 9.25.26.pdf. Record CPRA_AESD_002.",
+      "agency": "AESD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-25",
+      "keywords": [
+        "CPRA_AESD_002",
+        "AESD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_AESD_002_01-Response---Atwater-SD---David-Sicairos-1---9.25.26.pdf",
+      "sha256": "be3a706e64e7ef6273fade49776c2b43911d8ca8a9d780785630f5b37f30dab8",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "22bea3e1-6fee-418c-92d1-6ac708780b9a",
+      "title": "18200-475  STATUTORY DEMAND: Comprehens\u2026",
+      "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-25. Request: Sonora 16100-914 + 18200-475 (self-arch\u2026. File: 18200-475  STATUTORY DEMAND: Comprehens\u2026. Record CPRA_CITYOF_031.",
+      "agency": "City of Sonora",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-25",
+      "keywords": [
+        "CPRA_CITYOF_031",
+        "City of Sonora",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Sonora 16100-914 + 18200-475 (self-arch\u2026"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_031_18200-475-STATUTORY-DEMAND-Comprehens.eml",
+      "sha256": "52df33605d5721acad118fd88f9839a145e2b99a2efdc864892434e509f623ee",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "7cc1d934-827b-45f9-8a07-4e25bda2f8df",
+      "title": "D. Sicairos - Further Response - 5.13.26 CPRA 9.25.26.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-25. 1 pages. File: D. Sicairos - Further Response - 5.13.26 CPRA 9.25.26.pdf. Record CPRA_MUHSD_058.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-25",
+      "keywords": [
+        "CPRA_MUHSD_058",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_058_D.-Sicairos---Further-Response---5.13.26-CPRA-9.25.26.pdf",
+      "sha256": "37f4a3e07e38084927b132a1a83b86589f3de33d43256bf4fd1909e9ff2435dd",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "f702b281-d3e5-4d6c-a3fe-6ae64c5a6507",
+      "title": "D. Sicairos - Further Response - 7.16.26 CPRA 9.25.26.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-25. 1 pages. File: D. Sicairos - Further Response - 7.16.26 CPRA 9.25.26.pdf. Record CPRA_MUHSD_060.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-25",
+      "keywords": [
+        "CPRA_MUHSD_060",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_060_D.-Sicairos---Further-Response---7.16.26-CPRA-9.25.26.pdf",
+      "sha256": "ed76165b07c031293ad2ba2db12e44bd7e38a1b467c29748ddff6a4ce25f17d0",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d6284adf-79aa-4330-ab76-bb79995cabde",
+      "title": "City of Merced Public Records Request PRR 2026 622 Processing Log",
+      "description": "JustFOIA processing log showing departmental workflow across IT, Finance, and Planning concerning public records, municipal property records, and interagency vetting. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Disclosure Packet",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "JustFOIA",
+        "PRR 2026 622",
+        "Jennifer Parsley",
+        "City of Merced",
+        "Planning",
+        "Finance",
+        "IT"
+      ],
+      "source_url": "https://drive.google.com/file/d/1SZwc3M2m6aY2ofck91XlALKVdkyF1x_K/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1vislg3bOaVyQ7i0Q1FppmJNTCYD4gSbD/view?usp=drivesdk",
+      "sha256": "947c026894ed2ecbff01221a5d353e5374ecdf9d672662515847a8901ef865e2",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "b74795f8-eca6-4397-9aa6-8834f57e301f",
+      "title": "Form 700 - McBride 2023",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 1 pages. File: Form 700 - McBride 2023.pdf. Record CPRA_CITYOF_012.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_012",
+        "City of Merced",
+        "Form 700",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_012_Form-700---McBride-2023.pdf",
+      "sha256": "2f27c2ed148607280b676fde8b53c15c0cedfcc5beec8442a0cc33128a9cdc72",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "cac2db31-0ef6-4218-b826-69d938b91033",
+      "title": "Form 700 - McBride 2024",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 2 pages. File: Form 700 - McBride 2024.pdf. Record CPRA_CITYOF_013.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_013",
+        "City of Merced",
+        "Form 700",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_013_Form-700---McBride-2024.pdf",
+      "sha256": "2209d7a734ab2b1184b97533c14c2aa896eeb669bdce0d932bd330e50fc28097",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "e46ea569-123c-49e7-8462-9c86f83dfe9f",
+      "title": "Form 700 - McBride 2025",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 2 pages. File: Form 700 - McBride 2025.pdf. Record CPRA_CITYOF_014.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_014",
+        "City of Merced",
+        "Form 700",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_014_Form-700---McBride-2025.pdf",
+      "sha256": "0b42b0d03d5872d3def2ccc1267d893698e76f2e7d41e80bc868a748796f4840",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "44e5143f-3ecb-4945-9291-3084b76bee90",
+      "title": "Form 801 - Anonymos",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801 - Anonymos.pdf. Record CPRA_CITYOF_015.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_015",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_015_Form-801---Anonymos.pdf",
+      "sha256": "ab91d31f2189169fd113b2656aa665ae5b151bd88c905ab24d721a9ef343bc8e",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "2794168d-2c3c-43f3-9b51-96dfe1b07d4a",
+      "title": "Form 801 - Monika Modest_Redacted",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801 - Monika Modest_Redacted.pdf. Record CPRA_CITYOF_016.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_016",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_016_Form-801---Monika-Modest_Redacted.pdf",
+      "sha256": "f8569f0a3d4cc54d00c4b6c5f16ab3dc95cb294d343a0ac3299e7b250b21eabf",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "980bbe6d-5838-4efc-a270-24a0d13c6b34",
+      "title": "Form 801 - Tom and Esmeralda Martinez_Redacted.pdf",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801 - Tom and Esmeralda Martinez_Redacted.pdf. Record CPRA_CITYOF_017.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_017",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_017_Form-801---Tom-and-Esmeralda-Martinez_Redacted.pdf",
+      "sha256": "a51a0b16b1e08ebd6f0dd077557860d5a21b35178208b9feb3c47c7df88fbf96",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "86115c7f-2f3d-4815-ab15-df405afcf6f5",
+      "title": "Form 801 - VFW Post No. 4327",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801 - VFW Post No. 4327.pdf. Record CPRA_CITYOF_018.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_018",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_018_Form-801---VFW-Post-No.-4327.pdf",
+      "sha256": "13a3c1b6a669b3a0a106cfd19076fdb19030d3faaf79550a87bb4f2ec782cf52",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "975dbf6c-bb69-4cf1-abd1-069df1cea6b1",
+      "title": "Form 801- Badgley_Redacted",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801- Badgley_Redacted.pdf. Record CPRA_CITYOF_019.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_019",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_019_Form-801--Badgley_Redacted.pdf",
+      "sha256": "f9fd996dff4141c5ec1505afa8fdca1476a833e751bc74f8279a1bad9675787e",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "afa4d244-42b6-42ae-b266-afa1d832e3fa",
+      "title": "Form 801- Girl Scouts Heart of Clenral CA Troop 3003.pdf",
+      "description": "Agency-redacted CPRA record from City of Merced. Received 2026-09-24. 3 pages. File: Form 801- Girl Scouts Heart of Clenral CA Troop 3003.pdf. Record CPRA_CITYOF_020.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_CITYOF_020",
+        "City of Merced",
+        "Form 801",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_020_Form-801--Girl-Scouts-Heart-of-Clenral-CA-Troop-3003.pdf",
+      "sha256": "392434f8a858227e9a5d9fbe9a4d0d584e005bcae13c16a295370c3e1905deaf",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "95580989-95a3-4077-958b-57ca359ac355",
+      "title": "PRR D. Sicairos",
+      "description": "Agency-redacted CPRA record from Merced PHA. Received 2026-09-24. 50 pages. File: PRR D. Sicairos.pdf. Record CPRA_MERCED_067.",
+      "agency": "Merced PHA",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-24",
+      "keywords": [
+        "CPRA_MERCED_067",
+        "Merced PHA",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MERCED_067_PRR-D.-Sicairos.pdf",
+      "sha256": "d6c0a59d5a200f975c7efadce86f66b7df43a76952f72305acf1a2cde83fdd8c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "2e3d93c0-2ba7-47b2-946f-f980f1404a8d",
+      "title": "Initial Response to D.Sicairos CPRA on 9.13.26.pdf",
+      "description": "Agency-redacted CPRA record from Livingston USD. Received 2026-09-23. Request: Livingston USD Sep 13, 2026 CPRA request. 1 pages. File: Initial Response to D.Sicairos CPRA on 9.13.26.pdf. Record CPRA_LIVING_037.",
+      "agency": "Livingston USD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-23",
+      "keywords": [
+        "CPRA_LIVING_037",
+        "Livingston USD",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "Livingston USD Sep 13, 2026 CPRA request"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_LIVING_037_Initial-Response-to-D.Sicairos-CPRA-on-9.13.26.pdf",
+      "sha256": "a996aff7cf48be7f72a226f21b266aa8070fb4ca65a71d0600f20736deeb2966",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "42d369b7-adc5-434c-9407-fb6a0b99085d",
+      "title": "LTR to D. Sicairos re Initial Response to 9_13_26 Request(58365961.1).pdf",
+      "description": "Agency-redacted CPRA record from MCCD. Received 2026-09-23. Request: MCCD Sep 13, 2026 PRA request [AALRR-CE\u2026. 1 pages. File: LTR to D. Sicairos re Initial Response to 9_13_26 Request(58365961.1).pdf. Record CPRA_MCCD_043.",
+      "agency": "MCCD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-23",
+      "keywords": [
+        "CPRA_MCCD_043",
+        "MCCD",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "MCCD Sep 13, 2026 PRA request [AALRR-CE\u2026"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_043_LTR-to-D.-Sicairos-re-Initial-Response-to-9_13_26-Request-58365961.1.pdf",
+      "sha256": "43090f953b42df39204de4fd9371c882e6af0d134def6327f7d8aab697e9767f",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "0dc9ae59-47e9-45b1-9af0-16bf0e50c1f0",
+      "title": "D. Sicairos - Distrcit's Response to Correspondence Received September 14, 2026 re Default Under CPRA and Notice of Intent to File Verified Petition for Write of Mandate - 9.14.26 CPRA.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-21. 2 pages. File: D. Sicairos - Distrcit's Response to Correspondence Received September 14, 2026 re Default Under CPRA and Notice of Intent to File Verified Petition for Write of Mandate - 9.14.26 CPRA.pdf. Record CPRA_MUHSD_057.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-21",
+      "keywords": [
+        "CPRA_MUHSD_057",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_057_D.-Sicairos---Distrcit-s-Response-to-Correspondence-Received-September-14-2026-re-Default-Under-CPRA-and-Notice-of-Intent-to-File-Verified-Petition-for-Write-of-Mandate---9.14.26-CPRA.pdf",
+      "sha256": "065fd4314aa6976e6b9236adcd2debc79b24dca51556e842ba2905b0ab1d0108",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "87bb9053-1747-447c-a7be-c80a630d8cc0",
+      "title": "CD Documents for Response to 8_25_26 CPRA Request No. 6(58295119.1).pdf",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-18. 43 pages. File: CD Documents for Response to 8_25_26 CPRA Request No. 6(58295119.1).pdf. Record CPRA_MCOE_047.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-18",
+      "keywords": [
+        "CPRA_MCOE_047",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_047_CD-Documents-for-Response-to-8_25_26-CPRA-Request-No.-6-58295119.1.pdf",
+      "sha256": "67b95a8d487601aa1d10a3cad7477473dfdd559b96cb12dd8b9ad7d5200073f9",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d5311528-d75e-4e8d-ae7e-34e32874553a",
+      "title": "D. Sicairos - Further Response - 5.22.26 CPRA .pdf.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-18. 2 pages. File: D. Sicairos - Further Response - 5.22.26 CPRA .pdf.pdf. Record CPRA_MUHSD_059.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-18",
+      "keywords": [
+        "CPRA_MUHSD_059",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_059_D.-Sicairos---Further-Response---5.22.26-CPRA-.pdf.pdf",
+      "sha256": "ef389409f1cc2012894dee14ea0f88e6f43dfbf1db78f2e05baca1f0abb8b261",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "612888e4-1feb-4991-a352-88e743bc06c9",
+      "title": "D. Sicairos - Further Response - 9.18.26 CPRA .pdf.pdf",
+      "description": "Agency-redacted CPRA record from MUHSD. Received 2026-09-18. 9 pages. File: D. Sicairos - Further Response - 9.18.26 CPRA .pdf.pdf. Record CPRA_MUHSD_061.",
+      "agency": "MUHSD",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-18",
+      "keywords": [
+        "CPRA_MUHSD_061",
+        "MUHSD",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MUHSD_061_D.-Sicairos---Further-Response---9.18.26-CPRA-.pdf.pdf",
+      "sha256": "f5997c64f315fc6ee72f3b69f57dfa9729181770e66f414ec6d35a53eaeecd61",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "5cf57f37-5264-4630-a690-f533e7c846d6",
+      "title": "Sicairos_Response_9_18",
+      "description": "Agency-redacted CPRA record from MCOE. Received 2026-09-18. 8 pages. File: Sicairos_Response_9_18.pdf. Record CPRA_MCOE_055.",
+      "agency": "MCOE",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-18",
+      "keywords": [
+        "CPRA_MCOE_055",
+        "MCOE",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_055_Sicairos_Response_9_18.pdf",
+      "sha256": "97359b1854ce23f4463f2adc80481f1e0d599a2019820be82c2006c07c3dd621",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "122c88f8-046c-4da0-aeb5-642b35bf4c52",
+      "title": "R009119_signed",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119_signed.pdf. Record CPRA_CHP_081.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_081",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_081_R009119_signed.pdf",
+      "sha256": "761bc94d99170a4ceb4482be2f70c088887b5201cfd81a3bf0852fc93ac2c721",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "9e2af57c-6791-42b9-abf5-c2c6fef05660",
+      "title": "R009119-062926_CAD log",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 6 pages. File: R009119-062926_CAD log.pdf. Record CPRA_CHP_070.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_070",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_070_R009119-062926_CAD-log.pdf",
+      "sha256": "27877c05d71742ce4d873974ecc5ad6f347cd7249704464af739a26eec7a7ae4",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "5f8ea68c-0f0b-42d2-82d6-eb3c3c23e03f",
+      "title": "R009119-062926_CHP 180",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_CHP 180.pdf. Record CPRA_CHP_071.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_071",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_071_R009119-062926_CHP-180.pdf",
+      "sha256": "b05f97af6e2bcacbdee970ba702816010feda71188166b4397588bb49b63ee8f",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "06e0ef15-b94d-4b39-ba01-f9bdb4a2ed7f",
+      "title": "R009119-062926_Form 700_Clays",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Clays.pdf. Record CPRA_CHP_075.",
+      "agency": "CHP",
+      "document_type": "Form 700",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_075",
+        "CHP",
+        "Form 700",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_075_R009119-062926_Form-700_Clays.pdf",
+      "sha256": "e5b5cdfc5d2036fca57c33c87cbc501e04f367e98540fe51aaaa546c2e834843",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "cb7d93a1-c50c-4069-a994-eee320a8163e",
+      "title": "R009119-062926_Form 700_Duryee",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 2 pages. File: R009119-062926_Form 700_Duryee.pdf. Record CPRA_CHP_076.",
+      "agency": "CHP",
+      "document_type": "Form 700",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_076",
+        "CHP",
+        "Form 700",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_076_R009119-062926_Form-700_Duryee.pdf",
+      "sha256": "2f0d577f175448a4b08fd89f2735bf6aacf254d414aa7e960df44071b361aeb4",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "cc7b68a3-a14c-4eef-b03d-ad560932f757",
+      "title": "R009119-062926_Form 700_Ferreira",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Ferreira.pdf. Record CPRA_CHP_077.",
+      "agency": "CHP",
+      "document_type": "Form 700",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_077",
+        "CHP",
+        "Form 700",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_077_R009119-062926_Form-700_Ferreira.pdf",
+      "sha256": "841b73f1051e27dbb507974802e8701d2affa6bcb27e06f359c66300c9595e9c",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "5b3212cc-b296-4bcd-b98a-a05227d98950",
+      "title": "R009119-062926_Form 700_Gilmore",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Gilmore.pdf. Record CPRA_CHP_078.",
+      "agency": "CHP",
+      "document_type": "Form 700",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_078",
+        "CHP",
+        "Form 700",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_078_R009119-062926_Form-700_Gilmore.pdf",
+      "sha256": "48d1cdd7e0177f6ac41fb615380700be09ebd2e59a06f2e8cadab2bd67b65fde",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "3ded47d1-01aa-4a9b-8711-5c1eb789db77",
+      "title": "R009119-062926_Form 700_Troxell",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Troxell.pdf. Record CPRA_CHP_079.",
+      "agency": "CHP",
+      "document_type": "Form 700",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_079",
+        "CHP",
+        "Form 700",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_079_R009119-062926_Form-700_Troxell.pdf",
+      "sha256": "f8e228472f8e0647475de41647c7816b08c2c0c7e033bb1c42854a1b189c5014",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "3d546dcf-e675-4411-b848-3a5d0e07ec38",
+      "title": "R009119-062926_TSA Signature page",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_TSA Signature page.pdf. Record CPRA_CHP_080.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-09-11",
+      "keywords": [
+        "CPRA_CHP_080",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "R009119-062926 (Sep 11 \u2014 Branaman)"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_080_R009119-062926_TSA-Signature-page.pdf",
+      "sha256": "5db7b59c1d751ec107d4e47a4da16b0253d7b848d253e89b1f5a404e155d364f",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "12d737a2-21bf-405d-b566-69b0dab26e15",
+      "title": "D2.E30 - Signed",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-08-11. Request: CHP R009119-062926. 1 pages. File: D2.E30 - Signed.pdf. Record CPRA_CHP_069.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-08-11",
+      "keywords": [
+        "CPRA_CHP_069",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "CHP R009119-062926"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_069_D2.E30---Signed.pdf",
+      "sha256": "8202aed488d890689071380c86616d90743d61d4ad0f46cdb829d2704b9edcc7",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "45b9d4c1-367a-4d90-b2d1-1dc6e524489c",
+      "title": "D.E30 - Signed",
+      "description": "Agency-redacted CPRA record from CHP. Received 2026-07-09. Request: CHP R009119-062926. 1 pages. File: D.E30 - Signed.pdf. Record CPRA_CHP_068.",
+      "agency": "CHP",
+      "document_type": "CPRA document",
+      "document_date": "2026-07-09",
+      "keywords": [
+        "CPRA_CHP_068",
+        "CHP",
+        "CPRA document",
+        "CPRA",
+        "public records",
+        "CHP R009119-062926"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_068_D.E30---Signed.pdf",
+      "sha256": "3fe8550ca631bb5d763cf3e0c356631328d170d4bed249dcaa185fe5d04f3c15",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "4381173f-ee68-453c-8888-1daf0e4f285f",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2025)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2025-03-28",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1mqsRpMcW0WzyP_C8dpDeJbAwKwsOGb4O/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1Lk_BDUP61fmKi-6Thh5IBOgub2Lp8PHz/view?usp=drivesdk",
+      "sha256": "0b42b0d03d5872d3def2ccc1267d893698e76f2e7d41e80bc868a748796f4840",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "1fc8d9f8-855c-4014-8575-db5ffe40b657",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2024)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2024-04-02",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1XfP50OrD0jROuxBCkO_D2_gsSx11sAlJ/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/19DB9Lre4seLpqBby4nx6uVxyAfDQm8X9/view?usp=drivesdk",
+      "sha256": "2209d7a734ab2b1184b97533c14c2aa896eeb669bdce0d932bd330e50fc28097",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "4bddfbf6-d146-43d3-bed3-f19ed9e08b13",
+      "title": "Statement of Economic Interests Form 700 (Scott McBride, 2023)",
+      "description": "Annual FPPC Form 700 disclosures covering reportable investments, real property interests, and executive positions held while serving as Director of Development Services for the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 700",
+      "document_date": "2023-04-03",
+      "keywords": [
+        "Scott McBride",
+        "Form 700",
+        "Economic Interests",
+        "City of Merced",
+        "Development Services"
+      ],
+      "source_url": "https://drive.google.com/file/d/1RatZVVt9Vvd8_oB-vItozsYWD10_IkKW/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ObYAqX2NocYWMa-at5kqSHRGx5T6qJ7T/view?usp=drivesdk",
+      "sha256": "2f27c2ed148607280b676fde8b53c15c0cedfcc5beec8442a0cc33128a9cdc72",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "afb22624-21ad-4cce-89b7-87336ef3f607",
+      "title": "FPPC Form 801 Payment to Agency (Badgley)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-09-30",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/176rQt619NqTOb1bEifaRP_9Rt2CUZH_Q/view?usp=drivesdk",
+      "sha256": "f9fd996dff4141c5ec1505afa8fdca1476a833e751bc74f8279a1bad9675787e",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "fa75380d-c8cc-455c-b5f0-b5fb97a78609",
+      "title": "FPPC Form 801 Payment to Agency (VFW Post 4327)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-09-20",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1I9ZbZRPv0izhG0G63w38fBiiC0w9Q6XU/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1NcHAzY26qmt1XDAn_IFFzzJrDo6BuiHX/view?usp=drivesdk",
+      "sha256": "13a3c1b6a669b3a0a106cfd19076fdb19030d3faaf79550a87bb4f2ec782cf52",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "fc45fff7-da79-4148-896c-a637813f343a",
+      "title": "FPPC Form 801 Payment to Agency (Girl Scouts Heart of Central CA)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-07-23",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ZRn2_giFr95GwmQVsXT9bHbDOnmIhh3H/view?usp=drivesdk",
+      "sha256": "392434f8a858227e9a5d9fbe9a4d0d584e005bcae13c16a295370c3e1905deaf",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "7befca60-c351-4bc4-8860-308362ee8034",
+      "title": "FPPC Form 801 Payment to Agency (Anonymous)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-06-11",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1mt2l6MnrnxvEcso3jOQHxf4S5etD7hr_/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1-hbLQ3cORUvG5QrC2VCz9UIJmd0DMf_M/view?usp=drivesdk",
+      "sha256": "ab91d31f2189169fd113b2656aa665ae5b151bd88c905ab24d721a9ef343bc8e",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "a4bf173e-2079-420f-a07e-622603a3988c",
+      "title": "FPPC Form 801 Payment to Agency (Tom and Esmeralda Martinez)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-06-04",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1fW-VwtFFWvMJoruxDpitUrow25gbE_VV/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1ir_3X5HPeabmD6Xxd0gfWB15_L5x9LoZ/view?usp=drivesdk",
+      "sha256": "a51a0b16b1e08ebd6f0dd077557860d5a21b35178208b9feb3c47c7df88fbf96",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "b1e73959-fc5e-4b52-b6c2-13d68b717b1f",
+      "title": "FPPC Form 801 Payment to Agency (Monika Modest)",
+      "description": "Mandatory state reporting of donations, ceremonial tickets, hosted travel, and agency payments made by private parties or organizations to the City of Merced. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "City of Merced",
+      "document_type": "Form 801",
+      "document_date": "2021-02-25",
+      "keywords": [
+        "FPPC Form 801",
+        "Gift to Agency",
+        "City of Merced",
+        "Donations",
+        "Travel Payments"
+      ],
+      "source_url": "https://drive.google.com/file/d/1hIW0SSY3N2SsJVvGOYe6KgT5MAt8UyTy/view?usp=drivesdk",
+      "public_document_url": "https://drive.google.com/file/d/1wohD1QfIdLnX7HZORaL1dt90L8naFzO6/view?usp=drivesdk",
+      "sha256": "f8569f0a3d4cc54d00c4b6c5f16ab3dc95cb294d343a0ac3299e7b250b21eabf",
+      "retrieved_at": "2026-09-24 23:59:00+00"
+    },
+    {
+      "id": "1820317b-701e-4cb9-a2e5-d248e6af86f6",
+      "title": "Atwater-Merced Veterinary Property Management LLC \u2014 acquisition and leaseback",
+      "description": "Previously reviewed representation identifies APN 005-120-012 and contracts 2013043 and 2013044. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-999",
+        "005-120-012",
+        "Atwater-Merced Veterinary Property Management LLC",
+        "Atwater-Merced Veterinary Clinic"
+      ],
+      "source_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
+      "public_document_url": "https://drive.google.com/file/d/1cCvfLd8B1ce_4wkoCgcLEnHcb26kdm8K/view",
+      "sha256": "fbfd0852966a8e385924f1c6c6b136eac1f1c730235bf5bc29e45f8f05d9089c",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "868a9397-04a7-4bbb-801e-739dcbbeb3d5",
+      "title": "Caltrans and Merced County \u2014 AME cooperative agreement routing sheet, page-one excerpt",
+      "description": "One-page excerpt only; not the complete cooperative agreement. Previously reviewed representation identifies contract 2011034 and District Agreement 10-362. No parcel number assigned. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Contract routing sheet excerpt",
+      "document_date": null,
+      "keywords": [
+        "300-913",
+        "2011034",
+        "10-362",
+        "California Department of Transportation",
+        "excerpt"
+      ],
+      "source_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
+      "public_document_url": "https://drive.google.com/file/d/1FRxZ03wRzRP-oRGX_KUc8bbjdne1FrvG/view",
+      "sha256": "34d479cde151f4a8e662831d9baf6cb241d9e05f89444980a6b7fb6f63910e90",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "ecd8fed6-7569-4eda-bc28-f3d86276acf0",
+      "title": "Determination Response to 9_13_26 Publi\u2026",
+      "description": "Agency-redacted CPRA record from MCCD. File: Determination Response to 9_13_26 Publi\u2026. Record CPRA_MCCD_040.",
+      "agency": "MCCD",
+      "document_type": "Determination response",
+      "document_date": null,
+      "keywords": [
+        "CPRA_MCCD_040",
+        "MCCD",
+        "Determination response",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_040_Determination-Response-to-9_13_26-Publi.eml",
+      "sha256": "208b421cb6bb0216baf4b0f94eca341f5b21caf83e0db79f4e3ff78188872e28",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "a3a0ac93-a596-4af5-823b-2f049d7a9ebe",
+      "title": "DPW file 274-189 \u2014 Brad Kessler Welding service agreement",
+      "description": "County of Merced DPW service-agreement packet identified in the previously reviewed Drive representation as general contracting and electrical maintenance by Brad Kessler Welding. Uploaded original: 274-189.Brad Kessler.pdf; 17 pages; 921116 bytes. SHA256 computed directly from the uploaded bytes. The PDF has no extractable text in pypdf. Independent full visual review was not completed. The associated Drive copy has not been compared byte-for-byte. retrieved_at records intake of this uploaded copy, not the historical agency retrieval date. Document date is unassigned; this is not cataloged as a parcel acquisition. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Service agreement packet",
+      "document_date": null,
+      "keywords": [
+        "274-189",
+        "Brad Kessler Welding",
+        "Department of Public Works",
+        "general contracting",
+        "electrical maintenance"
+      ],
+      "source_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
+      "public_document_url": "https://drive.google.com/file/d/1uYYVlbScsQDTzf7X_nYbWA8uuDblLsPr/view",
+      "sha256": "5e1eb3844dcf0a0e8744a29bb5003ac6f7e0b00d26626335ae42693e8779213e",
+      "retrieved_at": "2026-10-30 15:25:04.43318+00"
+    },
+    {
+      "id": "f8b22c9a-2397-4ec3-8415-c7008c72a20b",
+      "title": "Ferrari and Digiovanni trustees \u2014 AME acquisition agenda, page-one excerpt",
+      "description": "One-page excerpt only; not the complete acquisition packet. Previously reviewed representation identifies contract 2013-004 and resolutions 2013-06 through 2013-09. No APN established from this excerpt. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Board agenda excerpt",
+      "document_date": null,
+      "keywords": [
+        "300-980",
+        "2013-004",
+        "Ferrari",
+        "Digiovanni",
+        "Atwater-Merced Expressway",
+        "excerpt"
+      ],
+      "source_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
+      "public_document_url": "https://drive.google.com/file/d/1WX8elhbB9yA46jScpH0W3RGzuw2K7SzZ/view",
+      "sha256": "ac825e9e32f59c175bdeb4f4b62b2f37fcdcddce53d83910bd5af5e5c3df8dff",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "be7500a9-8fb1-448c-b22c-50468a3de0f9",
+      "title": "image__1a0f9e9b",
+      "description": "Agency-redacted CPRA record from City of Atwater. File: image__1a0f9e9b.png. Record CPRA_CITYOF_005.",
+      "agency": "City of Atwater",
+      "document_type": "Image attachment",
+      "document_date": null,
+      "keywords": [
+        "CPRA_CITYOF_005",
+        "City of Atwater",
+        "Image attachment",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_005_image__1a0f9e9b.png",
+      "sha256": "e3c01dd96fc23e89181c2aae986ba8243055e9041485606824d864912e32cf14",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "7717ae58-e721-4e76-a732-69ae06437b86",
+      "title": "image001__1a11c43d",
+      "description": "Agency-redacted CPRA record from MCOE. File: image001__1a11c43d.png. Record CPRA_MCOE_049.",
+      "agency": "MCOE",
+      "document_type": "Image attachment",
+      "document_date": null,
+      "keywords": [
+        "CPRA_MCOE_049",
+        "MCOE",
+        "Image attachment",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCOE_049_image001__1a11c43d.png",
+      "sha256": "8a29b16afdf322b43fe8dd7af958035aa085b330f9106f4eb71d10f7f9fbd687",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "d9433059-8af4-44e6-a461-81cd658acdf6",
+      "title": "Lincoln White Crane LTD \u2014 PG&E electric-line easement, DPW 300-1033",
+      "description": "Previously reviewed Drive representation identifies APN 207-160-006 and contract 2013228. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Easement acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-1033",
+        "207-160-006",
+        "Lincoln White Crane LTD",
+        "Pacific Gas and Electric Company",
+        "2013228"
+      ],
+      "source_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
+      "public_document_url": "https://drive.google.com/file/d/1SNE4uFa3v63tHAsPpmP_lxpzI_EX2DSs/view",
+      "sha256": "f14564c78ef237d24c4cebf1c0391051a0e6d86ff725bcf3066cac15527065ea",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "12a18c4d-f707-40eb-9ce3-98b742799333",
+      "title": "LTR to D. Sicairos re Determination Res\u2026",
+      "description": "Agency-redacted CPRA record from MCCD. 6 pages. File: LTR to D. Sicairos re Determination Res\u2026. Record CPRA_MCCD_042.",
+      "agency": "MCCD",
+      "document_type": "Determination response",
+      "document_date": null,
+      "keywords": [
+        "CPRA_MCCD_042",
+        "MCCD",
+        "Determination response",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_042_LTR-to-D.pdf",
+      "sha256": "7fa3dbe97aaa967383f9d62e3610a5b63a31dc01cfc58bbc6004f9ead4f235d6",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    },
+    {
+      "id": "5905460a-88bc-4653-9d9e-4f09842e0147",
+      "title": "MCAG and Merced County \u2014 Atwater-Merced Expressway reimbursement agreement and amendment",
+      "description": "Original agreement dated March 22, 2011 and amended agreement dated December 4, 2012 in the previously reviewed representation. Not a single-parcel acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Interagency agreement packet",
+      "document_date": null,
+      "keywords": [
+        "300-912",
+        "2011035",
+        "Merced County Association of Governments",
+        "Atwater-Merced Expressway"
+      ],
+      "source_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
+      "public_document_url": "https://drive.google.com/file/d/1m-GHhdTR-2U-wm3Jg9u8gnOvJYBPE4t9/view",
+      "sha256": "9c2ac75f18873873fd8421f3fa17a6f36a76b2b3dbba876d039b8b9d84a2c9f3",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "86d83644-d484-4f9e-81cb-56878534c1dd",
+      "title": "Noah and Lorna Williams \u2014 AME acquisition packet, alternate scan",
+      "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Alternate scan of 300-989.pdf, not a second acquisition. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-989",
+        "005-120-041",
+        "Noah Williams",
+        "Lorna Williams",
+        "alternate scan"
+      ],
+      "source_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
+      "public_document_url": "https://drive.google.com/file/d/1Ih9fVosLOZS0LVYjp1YVJuVP9ahP613j/view",
+      "sha256": "8bc2b63d659ca933716f24241ffd70b081bdb313a405200b167728bb0f8ff68a",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "ca9f8317-04f8-48c8-8f8c-db165f0d572e",
+      "title": "Noah and Lorna Williams \u2014 AME acquisition packet, DPW 300-989",
+      "description": "Previously reviewed representation identifies APN 005-120-041 and contract 2013016. Related alternate scan: 300-989.tif.pdf; do not count the acquisition twice. SHA256 computed directly from uploaded PDF bytes. Independent full visual review was not completed. Associated Drive copy has not been compared byte-for-byte. retrieved_at records uploaded-copy intake, not historical agency retrieval. Document date is unassigned. Lead investigator David Sicairos authorized public release on 2026-10-30, including restoration of withdrawn City records, relying on agency-supplied redacted copies. The redaction_reviewed flag records investigator release authorization; no independent complete image-level certification or anonymous Drive access verification is asserted.",
+      "agency": "County of Merced",
+      "document_type": "Property acquisition packet",
+      "document_date": null,
+      "keywords": [
+        "300-989",
+        "005-120-041",
+        "Noah Williams",
+        "Lorna Williams",
+        "2013016"
+      ],
+      "source_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
+      "public_document_url": "https://drive.google.com/file/d/1ZFooY5nhLT4WLHn0inXsW1L4t75z5W1q/view",
+      "sha256": "3ed652e76ced7ab824992f027f820f8eba4bc0b4c87e4a0da0c0804e21e6e923",
+      "retrieved_at": "2026-10-30 15:37:45.820726+00"
+    },
+    {
+      "id": "db7caacf-2d42-4095-b958-acf2e7b278b2",
+      "title": "pha_2026-07-21_07212026142210-0001",
+      "description": "Agency-redacted CPRA record from Merced PHA. File: pha_2026-07-21_07212026142210-0001.pdf. Record CPRA_MERCED_066.",
+      "agency": "Merced PHA",
+      "document_type": "CPRA document",
+      "document_date": null,
+      "keywords": [
+        "CPRA_MERCED_066",
+        "Merced PHA",
+        "CPRA document",
+        "CPRA",
+        "public records"
+      ],
+      "public_document_url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MERCED_066_pha_2026-07-21_07212026142210-0001.pdf",
+      "sha256": "1c5c8af5cf7f26913451cbb48fb60725ca6e8e7cb0b680eac25fa2f9b07ddd0a",
+      "retrieved_at": "2026-12-21 14:16:06.001443+00"
+    }
+  ],
+  "sha256": "fbe4432f407fb71a2969cc576e3365813605bcfb1e3e300264ff2c8861c41561"
 }
