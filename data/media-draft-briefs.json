@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-22T09:28:27.287274+00:00",
+  "generated_at": "2026-12-22T17:09:41.154173+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
+      "source_url": "https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
+      "title": "Still listening: read the pamphlet, answer the survey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
+      "source_url": "https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
+      "title": "Early Morning Builders Keep Receipts",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:3vgKNRVY4K4",
       "source_url": "https://www.youtube.com/watch?v=3vgKNRVY4K4",
@@ -265,20 +279,6 @@
       "source_id": "youtube:QF9zvCCDmm4",
       "source_url": "https://www.youtube.com/watch?v=QF9zvCCDmm4",
       "title": "81 percent to one consultant.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
-      "source_url": "https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
-      "title": "Who is hot, who is silent, and who decided by 987 votes?",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:M8v5ac29UMI",
-      "source_url": "https://www.youtube.com/watch?v=M8v5ac29UMI",
-      "title": "$263,435 base. Not total pay.",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
