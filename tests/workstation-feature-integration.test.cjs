@@ -16,7 +16,7 @@ function boot(){
  return {listeners,loaded,notices,runs,status,setPreview:value=>preview=value,disconnected:()=>disconnected};
 }
 test('loads guided review, print, weekly progress, daily flow and range report through the shared loader',()=>{
- const app=boot();assert.deepEqual(app.runs,[['weekly-review.js','print.js','weekly-progress.js','daily-flow.js','range-report.js']]);
+ const app=boot();assert.deepEqual(app.runs.map(names=>[...names]),[['weekly-review.js','print.js','weekly-progress.js','daily-flow.js','range-report.js']]);
 });
 test('blocks a second print preview without interfering with unrelated clicks',()=>{
  const app=boot();app.setPreview({});let prevented=0,stopped=0;
