@@ -1,0 +1,96 @@
+<!doctype html><html lang="en" data-theme="midnight-ledger"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Membership | House of Receipts | 209. Media Connect</title>
+<meta name="description" content="209 membership. Research favorites, Sovereign University, Build My OS, and Chat With David waitlist. Nothing charged today.">
+<link rel="icon" href="favicon.svg">
+<script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root,[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#b8b2a6;--gold:#c9a227;--green:#2fae7d}
+[data-theme="civic-gold"]{--bg:#faf7f2;--panel:#fff;--line:#e3ddd2;--text:#101418;--muted:#5a6470;--gold:#a67c1b;--green:#1f7a4d}
+[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--line:#b9d2b6;--text:#24352a;--muted:#54655a;--gold:#b8860b;--green:#1f7a4d}
+[data-theme="infinite-gold"]{--bg:#171106;--panel:#241a08;--line:#5a4512;--text:#fdf3d7;--muted:#d9c48f;--gold:#e3b341;--green:#c9a227}
+[data-theme="infinite-emerald"]{--bg:#06170f;--panel:#0b2418;--line:#175c3d;--text:#eafff3;--muted:#a9d8bf;--gold:#2fae7d;--green:#e3b341}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--gold);padding:8px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:9}
+.logo{width:44px;height:44px;min-width:44px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;font-weight:900;color:var(--text);text-decoration:none}
+nav{flex:1;display:flex;gap:12px;flex-wrap:wrap}nav a{color:var(--text);font-weight:700;text-decoration:none}
+button,.btn{background:var(--gold);color:#14171b;border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;min-height:44px}
+.btn.alt{background:var(--green)}button.ghost{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+main{max-width:980px;margin:auto;padding:16px 16px 64px}section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+h1{font-size:clamp(30px,6vw,46px);margin:4px 0}h2{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}.small{color:var(--muted);font-size:14px}
+.price{font-size:34px;font-weight:900;color:var(--gold)}label{display:block;padding:8px 0}a{color:var(--green);overflow-wrap:anywhere}
+footer{color:var(--muted);font-size:14px;padding:16px}
+</style></head><body>
+<header><a class="logo" href="index.html" aria-label="209 home">209.</a>
+<nav><a href="index.html">Home</a><a href="public-files.html">Public Files</a><a href="sovereign-university.html">Sovereign University</a><a href="records-updates.html">Records Updates</a></nav>
+<button class="ghost" id="themeToggle" type="button">Theme</button>
+<a class="btn" href="sovereign-university/membership/">Sign in</a></header>
+<main>
+<section><p class="small">HOUSE OF RECEIPTS · RECEIPTS OVER RHETORIC</p>
+<h1>One membership. Five rooms.</h1>
+<p>Research. Learn. Build My OS. Talk. Receipts.</p>
+<p><b>Nothing is charged on this page.</b> Free signup is open for research and public material. Paid tiers are waitlist proposals only until the BPPE and legal gate clears.</p>
+<div class="grid">
+<div class="card"><h2>T1 Audit Member</h2><div class="price">Free</div><p>Free signup for research and public material. Keep favorites. Read the records.</p><p><a class="btn" href="sovereign-university/membership/">Free signup / sign in</a></p></div>
+<div class="card"><h2>T2 Builder / Sovereign</h2><div class="price">Waitlist</div><p>Proposal only. No charge. Opens only after BPPE and legal review, payment, and refund policy are in place.</p><p><button type="button" onclick="joinWaitlist('T2 Builder Sovereign')">Join T2 waitlist interest</button></p></div>
+</div><p class="small" id="waitlistMsg" role="status"></p></section>
+
+<section><h2>Research favorites</h2>
+<p class="small">Check documents to keep. Saved on this device only for now. No account needed. No tracking. Account sync comes after sign in, so your list can follow you.</p>
+<div id="docs"></div><h3>My quick links</h3><ul id="fav"></ul>
+<button class="ghost" type="button" onclick="clearFav()">Clear my list</button></section>
+
+<section><h2>Learn: Sovereign University</h2>
+<p>18 courses. 6 schools. 8 doors. Receipt Form, not quizzes. Coursework starts free. Not accredited. No degree or job promise.</p>
+<p><a class="btn alt" href="sovereign-university.html">Open Sovereign University</a></p></section>
+
+<section><h2>Chat With David live</h2>
+<p class="small">Waitlist only. No charge today. Booking opens only after the BPPE and legal gate, payment, and refund and cancel policy clear.</p>
+<div class="grid">
+<div class="card"><div class="price">$99</div><b>15 minutes</b><p>One question. One decision. Written summary after.</p><button type="button" onclick="joinWaitlist('Chat With David 15 min $99')">Waitlist 15 min</button></div>
+<div class="card"><div class="price">$179</div><b>30 minutes</b><p>Plan review. Next steps.</p><button type="button" onclick="joinWaitlist('Chat With David 30 min $179')">Waitlist 30 min</button></div>
+<div class="card"><div class="price">$349</div><b>60 minutes</b><p>Full system or paper strategy.</p><button type="button" onclick="joinWaitlist('Chat With David 60 min $349')">Waitlist 60 min</button></div>
+</div>
+<p class="small">Education and systems coaching only. Not therapy, legal, or medical advice.</p></section>
+
+<section><h2>Message 209</h2>
+<p><b>Transparency:</b> You are messaging the 209 assistant bot, not David live. The bot sorts messages and answers from public records and course material. David reviews important messages and may reply when he is available. The bot never signs as David. Bot replies are labeled 209 Assistant. David replies are labeled David. No reply time is promised. Do not send passwords or private legal, health, or money details.</p>
+<div class="card"><b>209 Assistant:</b> Ask me to find a record, explain a course, or join a waitlist. If it is important, I flag it for David to review.</div></section>
+
+<section><h2>Build My OS</h2><div class="grid">
+<div class="card"><h3>Morning Setup</h3><p>Activation. Game plan. One decision.</p></div>
+<div class="card"><h3>Midday Reset</h3><p>Deload. Receipts. Afternoon choose.</p></div>
+<div class="card"><h3>Night Deload</h3><p>Journal. Gratitude. Sleep.</p></div>
+<div class="card"><h3>Freeze to Alignment</h3><p>Park loops. Defrag. Smallest restart.</p></div>
+<div class="card"><h3>Wins Ledger</h3><p>Proof you are becoming who you say.</p></div>
+<div class="card"><h3>Lifestyle ID</h3><p>Values. Roles. Skills. Receipts.</p></div></div>
+<p class="small">Eight doors are a design choice. Learning style matching is not proven. Choose the door that helps you prove the skill today.</p></section>
+</main>
+<footer>209. Media Connect · House of Receipts · Signal inside noise. Systems before hustle. Nothing charged on this page.</footer>
+<script>
+var themes=['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'];
+document.getElementById('themeToggle').addEventListener('click',function(){
+ var cur=document.documentElement.dataset.theme,i=themes.indexOf(cur),next=themes[(i+1)%themes.length];
+ document.documentElement.dataset.theme=next;try{localStorage.setItem('209-theme',next)}catch(e){}});
+var docs=[["Public files index","public-files.html"],
+["LAUSD Form 700 library","public-files.html?agency=LAUSD"],
+["Records updates","records-updates.html"],
+["Sovereign University","sovereign-university.html"]];
+var fav=[];try{fav=JSON.parse(localStorage.getItem("fav209")||"[]")}catch(e){fav=[]}
+function render(){
+ document.getElementById("docs").innerHTML=docs.map(function(d,i){
+  return '<label><input type="checkbox" '+(fav.indexOf(i)>-1?"checked":"")+' onchange="toggleFav('+i+')"> Keep in my Research: <a href="'+d[1]+'">'+d[0]+'</a></label>'}).join("");
+ document.getElementById("fav").innerHTML=fav.length?fav.map(function(i){
+  return '<li><a href="'+docs[i][1]+'">'+docs[i][0]+'</a></li>'}).join(""):"<li>No favorites yet. Check one above.</li>";
+ try{localStorage.setItem("fav209",JSON.stringify(fav))}catch(e){}}
+function toggleFav(i){fav=fav.indexOf(i)>-1?fav.filter(function(x){return x!==i}):fav.concat([i]);render()}
+function clearFav(){fav=[];render()}
+function joinWaitlist(name){
+ var list=[];try{list=JSON.parse(localStorage.getItem("waitlist209")||"[]")}catch(e){}
+ if(list.indexOf(name)<0)list.push(name);
+ try{localStorage.setItem("waitlist209",JSON.stringify(list))}catch(e){}
+ document.getElementById("waitlistMsg").textContent="Waitlist interest saved on this device: "+list.join(", ")+". No charge. Sign in free so account sync can carry it when waitlists open.";
+ window.scrollTo({top:0,behavior:"smooth"});}
+render();
+</script></body></html>
