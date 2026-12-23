@@ -45,14 +45,18 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
 <p class="kicker">DAVID SICAIROS / PUBLIC RECORDS LIBRARY</p>
 <h1>The papers, in plain words</h1>
 <p class="sub">I asked agencies for these records, received the public copies, and built this library so residents can read the paper themselves. Find a document. Open the source. Follow the context. Search covers indexed metadata, not full PDF text.</p>
-<p><a href="/entities.html" style="color:var(--cyan);font-weight:700">Every entity on the record</a></p>
+<p><a href="/entities.html" style="color:var(--cyan);font-weight:700">Every entity on the record</a> · <a href="/records-updates.html" style="color:var(--cyan);font-weight:700">What just landed and what is coming</a></p>
+<p class="sub" id="indexLine">One index for every public paper: split by entity, person, topic, date, source, and receipt. Live documents open now. New productions show as received while they are split and indexed. Private and personnel material is held out, never listed.</p>
 <div class="controls">
 <label>Search<input id="q" type="search" placeholder="Agency, topic, title, keyword"></label>
 <label>Agency<select id="agency"><option value="">All agencies</option></select></label>
 <label>Type<select id="type"><option value="">All types</option></select></label>
 <label>Person or donor<select id="person"><option value="">All people</option></select></label>
 <label>Year<select id="year"><option value="">All years</option></select></label>
+<label>Topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Receipt<select id="receipt"><option value="">Live and received</option><option>Live document</option><option>Received, indexing</option><option>Official source link</option></select></label>
 </div>
+<div class="chips" id="entityChips" aria-label="Entities with papers"></div>
 <div class="chips" id="typeChips" aria-label="Quick paper type filters"></div>
 <div class="chips" id="peopleChips" aria-label="People on these papers"></div>
 <p class="count" id="count" role="status">Loading papers…</p>
@@ -110,6 +114,9 @@ function peopleCounts(list){
   .sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
 }
 // PERSON_DERIVATION_END
+const TOPIC_RULES=[['Form 700',/form 700|economic interests/i],['Form 801',/form 801|payment to agency/i],['Conflict of interest code',/conflict of interest code/i],['Vendor money and contracts',/vendor|contract|agreement|procurement/i],['Property and easements',/property|easement|acquisition|lease/i],['Bonds and finance',/bond|financ|budget|expenditure/i],['Governance and board',/board|agenda|governance|meeting/i],['Determination and response letters',/determination|response|acknowledg/i],['Complaints',/complaint/i]];
+function topicFor(r){if(r.topic)return r.topic;const hay=[r.title,r.document_type,r.description].join(' ');const hit=TOPIC_RULES.find(([,re])=>re.test(hay));return hit?hit[0]:'CPRA production'}
+function receiptFor(r){return r.receipt_status||'Live document'}
 function fill(id,vals){const s=$(id);[...new Set(vals.filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;s.append(o)})}
 function fillPeople(){
  const sel=$('person'),keep=sel.value;
@@ -133,7 +140,9 @@ function chipHtml(label,value,count,active,kind){
   +esc(label)+(count==null?'':' <span class="n">'+count+'</span>')+'</button>';
 }
 function renderChips(){
- const ty=$('type').value,pe=$('person').value;
+ const ty=$('type').value,pe=$('person').value,ag=$('agency').value;
+ const entCounts=new Map();rows.forEach(r=>{if(r.agency)entCounts.set(r.agency,(entCounts.get(r.agency)||0)+1)});
+ $('entityChips').innerHTML='<span class="chips-label">Entities</span>'+[...entCounts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([name,count])=>chipHtml(name,name,count,ag===name,'entity')).join('');
  const typeCount=t=>rows.filter(r=>r.document_type===t).length;
  const typeChips=[chipHtml('All papers','',rows.length,!ty&&!pe,'all')];
  ['Form 700','Form 801','Determination response'].forEach(t=>{
@@ -150,29 +159,29 @@ function renderChips(){
 function syncUrl(){
  try{
   const params=new URLSearchParams();
-  [['q',$('q').value.trim()],['agency',$('agency').value],['type',$('type').value],['person',$('person').value],['year',$('year').value]]
+  [['q',$('q').value.trim()],['agency',$('agency').value],['type',$('type').value],['person',$('person').value],['year',$('year').value],['topic',$('topic').value],['receipt',$('receipt').value]]
    .forEach(([k,v])=>{if(v)params.set(k,v)});
   history.replaceState(null,'',location.pathname+(params.toString()?'?'+params.toString():''));
  }catch(e){}
 }
 function clearFilters(){
- ['q','agency','type','person','year'].forEach(id=>{$(id).value=''});
+ ['q','agency','type','person','year','topic','receipt'].forEach(id=>{$(id).value=''});
  render();
 }
 function render(){
- const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,pe=$('person').value,yr=$('year').value;
- const out=rows.filter(r=>(!ag||r.agency===ag)&&(!ty||r.document_type===ty)&&personMatches(r,pe)&&(!yr||String(r.document_date||'').startsWith(yr))&&(!term||[r.title,r.description,r.agency,r.document_type,r.document_date,derivePerson(r)||'',...(r.keywords||[])].join(' ').toLowerCase().includes(term)));
- const active=[ty?'type is '+ty:'',pe?'person is '+pe:'',ag?'agency is '+ag:'',yr?'year is '+yr:'',term?'search is "'+$('q').value.trim()+'"':''].filter(Boolean);
+ const term=$('q').value.trim().toLowerCase(),ag=$('agency').value,ty=$('type').value,pe=$('person').value,yr=$('year').value,tp=$('topic').value,rc=$('receipt').value;
+ const out=rows.filter(r=>(!ag||r.agency===ag)&&(!ty||r.document_type===ty)&&personMatches(r,pe)&&(!yr||String(r.document_date||'').startsWith(yr))&&(!tp||topicFor(r)===tp)&&(!rc||receiptFor(r)===rc)&&(!term||[r.title,r.description,r.agency,r.document_type,r.document_date,topicFor(r),r.source||'',derivePerson(r)||'',...(r.keywords||[])].join(' ').toLowerCase().includes(term)));
+ const active=[ag?'entity is '+ag:'',ty?'type is '+ty:'',pe?'person is '+pe:'',tp?'topic is '+tp:'',yr?'year is '+yr:'',rc?'receipt is '+rc:'',term?'search is "'+$('q').value.trim()+'"':''].filter(Boolean);
  $('count').innerHTML='Showing <b>'+out.length+'</b> of <b>'+rows.length+'</b> papers'+(active.length?': '+esc(active.join(', '))+'.':'. Click Form 700, then click a person to see only their papers.');
  renderChips();syncUrl();
  $('grid').innerHTML=out.length?out.map(r=>`<article class="card">
   ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="${r.document_type==='Image attachment'?'Image attachment preview':'First page preview'}: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onload="if(this.naturalWidth<420||this.naturalHeight<260)this.classList.add('natural')" onerror="this.outerHTML='<div class=&quot;thumb-missing&quot;>Preview unavailable. Open document to read the paper.</div>'">`:'<div class="thumb-missing">Preview unavailable. Open document to read the paper.</div>'}
-  <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')}</div>
+  <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')} · ${esc(topicFor(r))} · ${esc(receiptFor(r))}</div>
   ${derivePerson(r)?`<div class="desc">Person on this paper: <button type="button" class="person-link" data-person="${esc(derivePerson(r))}">${esc(derivePerson(r))}</button></div>`:''}
   <h3>${esc(r.title)}</h3>
   <div class="desc">${esc(r.description||'')}</div>
-  <div class="desc">${r.document_date?'Document date: '+esc(r.document_date):'Document date not recorded'}</div>
-  <div class="actions">${safe(r.public_document_url)?`<a class="primary" href="${safe(r.public_document_url)}" rel="noopener">Open document</a>`:''}
+  <div class="desc">${r.document_date?'Document date: '+esc(r.document_date):'Document date not recorded'}${r.source?'<br>Source: '+esc(r.source):''}</div>
+  <div class="actions">${safe(r.public_document_url)?`<a class="primary" href="${safe(r.public_document_url)}" rel="noopener">${receiptFor(r)==='Live document'?'Open document':'Open official source'}</a>`:''}
   ${safe(r.source_url)?`<a href="${safe(r.source_url)}" rel="noopener">Official source</a>`:''}
   ${r.agency?`<a href="index-tracker/?q=${encodeURIComponent(r.agency)}">Agency context</a>`:''}</div>
   <details><summary>Source details</summary>Document ID: ${esc(r.id)}<br>SHA-256: ${esc(r.sha256||'not recorded')}</details>
@@ -186,21 +195,29 @@ async function load(){
  }catch(e){
   const r=await fetch('data/public-files-snapshot.json');const s=await r.json();rows=s.documents||[];
  }
- fill('agency',rows.map(r=>r.agency));fill('type',rows.map(r=>r.document_type));
+ try{const ir=await fetch('data/cpra-index.json');const idx=await ir.json();
+  const have=new Set(rows.map(r=>r.id));
+  (idx.records||[]).filter(r=>!have.has(r.id)).forEach(r=>rows.push({id:r.id,title:r.title,description:r.description,agency:r.entity,document_type:r.type,document_date:r.date,keywords:[r.topic,r.entity],public_document_url:r.url,sha256:r.sha256,topic:r.topic,source:r.source,receipt_status:r.receipt_status}));
+  rows.sort((a,b)=>String(b.document_date||'').localeCompare(String(a.document_date||'')));
+ }catch(e){}
+ fill('agency',rows.map(r=>r.agency));fill('type',rows.map(r=>r.document_type));fill('topic',rows.map(topicFor));
  fill('year',rows.map(r=>String(r.document_date||'').slice(0,4)));fillPeople();
  const params=new URLSearchParams(location.search);
  setSelectFromParam('agency',params.get('agency'),false);
  setSelectFromParam('type',params.get('type'),true);
  setSelectFromParam('person',params.get('person'),true);
  setSelectFromParam('year',params.get('year'),false);
+ setSelectFromParam('topic',params.get('topic'),true);
+ setSelectFromParam('receipt',params.get('receipt'),true);
  const wantQ=params.get('q');if(wantQ)$('q').value=wantQ;
  render();
 }
-['q','agency','type','person','year'].forEach(id=>$(id).addEventListener('input',render));
+['q','agency','type','person','year','topic','receipt'].forEach(id=>$(id).addEventListener('input',render));
 document.addEventListener('click',e=>{
  const chip=e.target.closest('.chip');
  if(chip){
   if(chip.dataset.kind==='all')clearFilters();
+  else if(chip.dataset.kind==='entity'){$('agency').value=$('agency').value===chip.dataset.value?'':chip.dataset.value;render()}
   else if(chip.dataset.kind==='type'){$('type').value=$('type').value===chip.dataset.value?'':chip.dataset.value;
    if($('type').value&&$('person').value&&!rows.some(r=>r.document_type===$('type').value&&personMatches(r,$('person').value)))$('person').value='';render()}
   else if(chip.dataset.kind==='person'){$('person').value=$('person').value.toLowerCase()===chip.dataset.value.toLowerCase()?'':chip.dataset.value;
