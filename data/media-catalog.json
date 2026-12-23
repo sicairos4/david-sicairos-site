@@ -1,7 +1,245 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T18:09:45.183075+00:00",
+  "generated_at": "2026-12-23T23:28:58.409955+00:00",
   "items": [
+    {
+      "id": "youtube:JVrgBb0opnU",
+      "platform": "youtube",
+      "title": "Atwater Receipts Creighton Castle Hotel TCP Ferrari Ranch",
+      "published_at": "2026-12-23T23:07:32+00:00",
+      "url": "https://www.youtube.com/watch?v=JVrgBb0opnU",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T23:07:32+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T23:07:32+00:00",
+        "utc_epoch": 1798067252,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:U12BGBREyWc",
+      "platform": "youtube",
+      "title": "Uncle David and Yamia Study Lab The Lost Flashlight Voice Lock",
+      "published_at": "2026-12-23T23:07:06+00:00",
+      "url": "https://www.youtube.com/watch?v=U12BGBREyWc",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T23:07:06+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T23:07:06+00:00",
+        "utc_epoch": 1798067226,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:IybiD53xSK0",
+      "platform": "youtube",
+      "title": "Uncle David and Yamia Study Lab Pass the Ball Voice Lock",
+      "published_at": "2026-12-23T23:06:50+00:00",
+      "url": "https://www.youtube.com/watch?v=IybiD53xSK0",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T23:06:50+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T23:06:50+00:00",
+        "utc_epoch": 1798067210,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:tFAdT31sOjI",
+      "platform": "youtube",
+      "title": "Uncle David and Yamia Study Lab Brave Words Voice Lock",
+      "published_at": "2026-12-23T22:49:17+00:00",
+      "url": "https://www.youtube.com/watch?v=tFAdT31sOjI",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T22:49:17+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T22:49:17+00:00",
+        "utc_epoch": 1798066157,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:VvxR0KkfJwA",
+      "platform": "youtube",
+      "title": "Uncle David Yamia Study Lab Brave Words Early 8min",
+      "published_at": "2026-12-23T21:37:05+00:00",
+      "url": "https://www.youtube.com/watch?v=VvxR0KkfJwA",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T21:37:05+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T21:37:05+00:00",
+        "utc_epoch": 1798061825,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:WGquhzwpGEA",
+      "platform": "youtube",
+      "title": "Uncle David Asks Santa Face Fixed Animated Proof",
+      "published_at": "2026-12-23T20:56:57+00:00",
+      "url": "https://www.youtube.com/watch?v=WGquhzwpGEA",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:56:57+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:56:57+00:00",
+        "utc_epoch": 1798059417,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:wawiyXh6y90",
+      "platform": "youtube",
+      "title": "Uncle David Asks Santa! 🎄 Are Liam and Yamía Naughty or Nice?",
+      "published_at": "2026-12-23T20:56:19+00:00",
+      "url": "https://www.youtube.com/watch?v=wawiyXh6y90",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:56:19+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:56:19+00:00",
+        "utc_epoch": 1798059379,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:ehMtxlWS1F8",
+      "platform": "youtube",
+      "title": "The Basketball Bounce | Uncle David and Ruben",
+      "published_at": "2026-12-23T20:55:38+00:00",
+      "url": "https://www.youtube.com/watch?v=ehMtxlWS1F8",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:55:38+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:55:38+00:00",
+        "utc_epoch": 1798059338,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:__s5r8XAXeE",
+      "platform": "youtube",
+      "title": "Uncle David Santa — Krea True Motion Proof | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:54:51+00:00",
+      "url": "https://www.youtube.com/watch?v=__s5r8XAXeE",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:54:51+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:54:51+00:00",
+        "utc_epoch": 1798059291,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:NCO77cgDd-w",
+      "platform": "youtube",
+      "title": "Uncle David Santa — Google Flow Veo Proof | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:54:19+00:00",
+      "url": "https://www.youtube.com/watch?v=NCO77cgDd-w",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:54:19+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:54:19+00:00",
+        "utc_epoch": 1798059259,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:lamb-T6QbNM",
+      "platform": "youtube",
+      "title": "Ruben and David Adventures — Yamía DBeastco Hot Pink Bows | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:53:48+00:00",
+      "url": "https://www.youtube.com/watch?v=lamb-T6QbNM",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:53:48+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:53:48+00:00",
+        "utc_epoch": 1798059228,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:j_LMQguEVSw",
+      "platform": "youtube",
+      "title": "Ruben and David Adventures — Yamía Pink Bows Correction | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:53:13+00:00",
+      "url": "https://www.youtube.com/watch?v=j_LMQguEVSw",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:53:13+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:53:13+00:00",
+        "utc_epoch": 1798059193,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:JWVuZX-GvI4",
+      "platform": "youtube",
+      "title": "Ruben and David Adventures — Animated Cartoon Preview We Chose | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:52:42+00:00",
+      "url": "https://www.youtube.com/watch?v=JWVuZX-GvI4",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:52:42+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:52:42+00:00",
+        "utc_epoch": 1798059162,
+        "timezone_assumed_utc": false
+      }
+    },
+    {
+      "id": "youtube:K6iM7QEMJdc",
+      "platform": "youtube",
+      "title": "Ruben and David Adventures — The Realistic Preview We Rejected | Build & Rebuild Journey",
+      "published_at": "2026-12-23T20:52:01+00:00",
+      "url": "https://www.youtube.com/watch?v=K6iM7QEMJdc",
+      "description": "",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-23T20:52:01+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-23T20:52:01+00:00",
+        "utc_epoch": 1798059121,
+        "timezone_assumed_utc": false
+      }
+    },
     {
       "id": "youtube:n3SyDZscXDs",
       "platform": "youtube",
@@ -9,7 +247,7 @@
       "published_at": "2026-12-23T07:37:12+00:00",
       "url": "https://www.youtube.com/watch?v=n3SyDZscXDs",
       "description": "",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-23T07:37:12+00:00",
@@ -128,7 +366,7 @@
       "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
       "description": "A fresh follow-up on Boyenga and Merced County public education — read the pamphlet, answer the survey, and share this with 3 people.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Dec 2026 16:00:00 +0000",
@@ -145,7 +383,7 @@
       "published_at": "Tue, 22 Dec 2026 14:14:35 +0000",
       "url": "https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
       "description": "AI accountability starts with records the community can check",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Dec 2026 14:14:35 +0000",
@@ -230,7 +468,7 @@
       "published_at": "Mon, 21 Dec 2026 14:12:04 +0000",
       "url": "https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
       "description": "Finals are done. Read the pamphlet, answer the survey, and share this with 3 people.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 21 Dec 2026 14:12:04 +0000",
@@ -315,7 +553,7 @@
       "published_at": "Sat, 19 Dec 2026 03:05:56 +0000",
       "url": "https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
       "description": "Board at 3:50. Peterson at 3:51. Grand Jury at 3:59. Here is why the order matters.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 19 Dec 2026 03:05:56 +0000",
@@ -808,7 +1046,7 @@
       "published_at": "Wed, 16 Dec 2026 21:19:35 +0000",
       "url": "https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
       "description": "Boyenga, AESD, CrossCurrents, Lara, salary, endorsements, and the scorecard.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Wed, 16 Dec 2026 21:19:35 +0000",
@@ -995,7 +1233,7 @@
       "published_at": "Mon, 07 Dec 2026 03:48:33 +0000",
       "url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
       "description": "A judge signed the order on November 30. The core of Sicairos v. MUHSD is going ahead.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 07 Dec 2026 03:48:33 +0000",
@@ -1420,7 +1658,7 @@
       "published_at": "Tue, 01 Dec 2026 06:43:23 +0000",
       "url": "https://209connect.beehiiv.com/p/the-answer-came-back-today",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 01 Dec 2026 06:43:23 +0000",
@@ -1879,7 +2117,7 @@
       "published_at": "Sat, 28 Nov 2026 02:58:30 +0000",
       "url": "https://209connect.beehiiv.com/p/back-to-school-here-s-what-worked-this-week-topic-by-topic",
       "description": "What worked this week, topic by topic — and how it fits together.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 28 Nov 2026 02:58:30 +0000",
@@ -2015,7 +2253,7 @@
       "published_at": "Fri, 27 Nov 2026 00:45:01 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote-certification-is-monday-and-the-recall-clock-hasn-t-started",
       "description": "The MCOE race is 978 votes. Here is what happens next — and why the work starts now.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 27 Nov 2026 00:45:01 +0000",
@@ -2882,7 +3120,7 @@
       "published_at": "Mon, 23 Nov 2026 20:31:30 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 23 Nov 2026 20:31:30 +0000",
@@ -3851,7 +4089,7 @@
       "published_at": "Fri, 20 Nov 2026 21:32:43 +0000",
       "url": "https://209connect.beehiiv.com/p/the-race-is-decided-the-work-isn-t",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 20 Nov 2026 21:32:43 +0000",
@@ -4480,7 +4718,7 @@
       "published_at": "Tue, 17 Nov 2026 16:03:02 +0000",
       "url": "https://209connect.beehiiv.com/p/1-947-ballots-left",
       "description": "Boyenga 33,067, Lopez 32,059, about 1,947 ballots left. The next count is Tuesday, Nov 17, at 5:00 PM PT. Do not report a winner.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 17 Nov 2026 16:03:02 +0000",
@@ -5789,7 +6027,7 @@
       "published_at": "Tue, 03 Nov 2026 21:11:24 +0000",
       "url": "https://209connect.beehiiv.com/p/21-microbrands",
       "description": "I’ve been connecting the work behind the scenes—making more time for local news, personal stories, and tools you can use.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 03 Nov 2026 21:11:24 +0000",
@@ -5959,7 +6197,7 @@
       "published_at": "Sun, 18 Oct 2026 18:23:32 +0000",
       "url": "https://209connect.beehiiv.com/p/16-days-out",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 18 Oct 2026 18:23:32 +0000",
@@ -6027,7 +6265,7 @@
       "published_at": "Thu, 15 Oct 2026 00:30:00 +0000",
       "url": "https://209connect.beehiiv.com/p/209audit-public-records-transparency-and-civic-accountability",
       "description": "A citizen-led framework for following the systems behind public decisions.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Thu, 15 Oct 2026 00:30:00 +0000",
@@ -6044,7 +6282,7 @@
       "published_at": "Mon, 28 Sep 2026 19:33:34 +0000",
       "url": "https://209connect.beehiiv.com/p/who-gets-to-ask-the-question",
       "description": "Better systems start with better questions. What happens when an educator, parent, or reporter asks one?",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 28 Sep 2026 19:33:34 +0000",
@@ -6061,7 +6299,7 @@
       "published_at": "Tue, 22 Sep 2026 16:39:43 +0000",
       "url": "https://209connect.beehiiv.com/p/over-the-last-several-weeks-something-has-been-changing",
       "description": "I did not expect this many people to understand.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Sep 2026 16:39:43 +0000",
@@ -6078,7 +6316,7 @@
       "published_at": "Fri, 18 Sep 2026 16:16:14 +0000",
       "url": "https://209connect.beehiiv.com/p/today-marks-one-year",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 18 Sep 2026 16:16:14 +0000",
@@ -6095,7 +6333,7 @@
       "published_at": "Tue, 15 Sep 2026 17:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/i-am-still-learning",
       "description": "The work is getting bigger than one story",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 15 Sep 2026 17:00:00 +0000",
@@ -6112,7 +6350,7 @@
       "published_at": "Fri, 11 Sep 2026 18:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/people-are-starting-to-speak-up",
       "description": "What I have been hearing across the valley this week, and why it matters.",
-      "observed_at": "2026-12-23T18:09:45.183075+00:00",
+      "observed_at": "2026-12-23T23:28:58.409955+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 11 Sep 2026 18:00:00 +0000",
@@ -6245,15 +6483,15 @@
   "sources": {
     "youtube": {
       "status": "ok",
-      "last_attempt_at": "2026-12-23T18:09:45.183075+00:00",
-      "last_success_at": "2026-12-23T18:09:45.183075+00:00",
+      "last_attempt_at": "2026-12-23T23:28:58.409955+00:00",
+      "last_success_at": "2026-12-23T23:28:58.409955+00:00",
       "returned_count": 15,
       "coverage": "recent_feed_window_not_full_archive"
     },
     "beehiiv": {
       "status": "ok",
-      "last_attempt_at": "2026-12-23T18:09:45.183075+00:00",
-      "last_success_at": "2026-12-23T18:09:45.183075+00:00",
+      "last_attempt_at": "2026-12-23T23:28:58.409955+00:00",
+      "last_success_at": "2026-12-23T23:28:58.409955+00:00",
       "returned_count": 20,
       "coverage": "public_feed_window",
       "feed_url": "https://rss.beehiiv.com/feeds/o5XABkm90h.xml"
@@ -6262,7 +6500,7 @@
       "status": "blocked",
       "last_success_at": null,
       "owner_reported_uploads": 8,
-      "last_attempt_at": "2026-12-23T18:09:45.183075+00:00",
+      "last_attempt_at": "2026-12-23T23:28:58.409955+00:00",
       "error_type": "RuntimeError"
     }
   }

@@ -1,7 +1,105 @@
 {
-  "generated_at": "2026-12-23T18:09:45.183075+00:00",
+  "generated_at": "2026-12-23T23:28:58.409955+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:JVrgBb0opnU",
+      "source_url": "https://www.youtube.com/watch?v=JVrgBb0opnU",
+      "title": "Atwater Receipts Creighton Castle Hotel TCP Ferrari Ranch",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:U12BGBREyWc",
+      "source_url": "https://www.youtube.com/watch?v=U12BGBREyWc",
+      "title": "Uncle David and Yamia Study Lab The Lost Flashlight Voice Lock",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:IybiD53xSK0",
+      "source_url": "https://www.youtube.com/watch?v=IybiD53xSK0",
+      "title": "Uncle David and Yamia Study Lab Pass the Ball Voice Lock",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:tFAdT31sOjI",
+      "source_url": "https://www.youtube.com/watch?v=tFAdT31sOjI",
+      "title": "Uncle David and Yamia Study Lab Brave Words Voice Lock",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:VvxR0KkfJwA",
+      "source_url": "https://www.youtube.com/watch?v=VvxR0KkfJwA",
+      "title": "Uncle David Yamia Study Lab Brave Words Early 8min",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:WGquhzwpGEA",
+      "source_url": "https://www.youtube.com/watch?v=WGquhzwpGEA",
+      "title": "Uncle David Asks Santa Face Fixed Animated Proof",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:wawiyXh6y90",
+      "source_url": "https://www.youtube.com/watch?v=wawiyXh6y90",
+      "title": "Uncle David Asks Santa! 🎄 Are Liam and Yamía Naughty or Nice?",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ehMtxlWS1F8",
+      "source_url": "https://www.youtube.com/watch?v=ehMtxlWS1F8",
+      "title": "The Basketball Bounce | Uncle David and Ruben",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:__s5r8XAXeE",
+      "source_url": "https://www.youtube.com/watch?v=__s5r8XAXeE",
+      "title": "Uncle David Santa — Krea True Motion Proof | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:NCO77cgDd-w",
+      "source_url": "https://www.youtube.com/watch?v=NCO77cgDd-w",
+      "title": "Uncle David Santa — Google Flow Veo Proof | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:lamb-T6QbNM",
+      "source_url": "https://www.youtube.com/watch?v=lamb-T6QbNM",
+      "title": "Ruben and David Adventures — Yamía DBeastco Hot Pink Bows | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:j_LMQguEVSw",
+      "source_url": "https://www.youtube.com/watch?v=j_LMQguEVSw",
+      "title": "Ruben and David Adventures — Yamía Pink Bows Correction | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:JWVuZX-GvI4",
+      "source_url": "https://www.youtube.com/watch?v=JWVuZX-GvI4",
+      "title": "Ruben and David Adventures — Animated Cartoon Preview We Chose | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:K6iM7QEMJdc",
+      "source_url": "https://www.youtube.com/watch?v=K6iM7QEMJdc",
+      "title": "Ruben and David Adventures — The Realistic Preview We Rejected | Build & Rebuild Journey",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:n3SyDZscXDs",
       "source_url": "https://www.youtube.com/watch?v=n3SyDZscXDs",
@@ -181,104 +279,6 @@
       "source_id": "youtube:L_oH9mlO86I",
       "source_url": "https://www.youtube.com/watch?v=L_oH9mlO86I",
       "title": "Two Clocks | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8fMORd1C9EI",
-      "source_url": "https://www.youtube.com/watch?v=8fMORd1C9EI",
-      "title": "Source In Comment | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:mI3E9e_B258",
-      "source_url": "https://www.youtube.com/watch?v=mI3E9e_B258",
-      "title": "Hosts Open Doors | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8YxKO0r4_lw",
-      "source_url": "https://www.youtube.com/watch?v=8YxKO0r4_lw",
-      "title": "Name The Actor | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:gZsck21I7Ps",
-      "source_url": "https://www.youtube.com/watch?v=gZsck21I7Ps",
-      "title": "Respected Neutrals | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Y9KvRWmlgrE",
-      "source_url": "https://www.youtube.com/watch?v=Y9KvRWmlgrE",
-      "title": "Consent Calendar | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Az5GmYxHVLA",
-      "source_url": "https://www.youtube.com/watch?v=Az5GmYxHVLA",
-      "title": "Who Benefits | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:tTmMpfzr7Hs",
-      "source_url": "https://www.youtube.com/watch?v=tTmMpfzr7Hs",
-      "title": "California scores rose. Most students still miss proficiency. | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:rodyMDsMcPo",
-      "source_url": "https://www.youtube.com/watch?v=rodyMDsMcPo",
-      "title": "Sixty eight votes can decide whether roofs get fixed. | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8KKFu7MsL44",
-      "source_url": "https://www.youtube.com/watch?v=8KKFu7MsL44",
-      "title": "987 Votes Decided It | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:nn8qQ63QJTc",
-      "source_url": "https://www.youtube.com/watch?v=nn8qQ63QJTc",
-      "title": "Two Business Days | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:9grkDa9vNiw",
-      "source_url": "https://www.youtube.com/watch?v=9grkDa9vNiw",
-      "title": "Jose To Alberto | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:2R1gK0oGeJI",
-      "source_url": "https://www.youtube.com/watch?v=2R1gK0oGeJI",
-      "title": "Hosts First | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:HnalyCQpPJk",
-      "source_url": "https://www.youtube.com/watch?v=HnalyCQpPJk",
-      "title": "987 votes is a mandate to listen, not a blank check. | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:OJa1Ce7zWRs",
-      "source_url": "https://www.youtube.com/watch?v=OJa1Ce7zWRs",
-      "title": "72 Hours | 209 Record",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
