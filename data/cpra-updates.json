@@ -1,6 +1,8 @@
 {
  "generated": "2026-12-23",
  "received_recently": [
+  "ucmerced-r001157-govqa-waiting-20261223",
+  "ucmerced-r001106-box-20261223",
   "receipt-scoe-correction-20261223",
   "receipt-lausd-form700-20261222",
   "receipt-lausd-code-20261222",
@@ -45,11 +47,6 @@
    "what": "CPRA determination expected, OGC Ctrl 0111673."
   },
   {
-   "date": "2026-12-31",
-   "entity": "UC Merced",
-   "what": "R001283 scope and date confirmation promised. Reissued download links for R001106 and R001157 requested Dec 22."
-  },
-  {
    "date": "2027-01-04",
    "entity": "MCCD / Merced College",
    "what": "Next production batch anticipated."
@@ -78,6 +75,11 @@
    "date": "2027-01-28",
    "entity": "MCOE",
    "what": "Status date, rolling productions into February."
+  },
+  {
+   "date": "2027-01-31",
+   "entity": "UC Merced",
+   "what": "R001283 production expected Jan 31 2027, scope includes direct UC Merced communications with Virginia Smith Trust Foundation. R001106 Box downloaded Dec 23, R001157 GovQA download owed."
   },
   {
    "date": "2027-02-26",

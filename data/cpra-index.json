@@ -1,9 +1,9 @@
 {
  "generated": "2026-12-23",
  "rule": "Public records only. Private, personnel, and redaction review material is held out and never listed by title.",
- "count": 289,
+ "count": 291,
  "live_documents": 106,
- "receipts_indexing": 183,
+ "receipts_indexing": 185,
  "entities": {
   "LAUSD": 165,
   "City of Merced": 19,
@@ -22,6 +22,7 @@
   "Livingston USD": 3,
   "Kern County Superintendent of Schools": 2,
   "Delhi USD": 2,
+  "UC Merced": 2,
   "Oakland Unified School District": 1,
   "LACOE": 1,
   "Fresno Unified School District": 1,
@@ -29,7 +30,7 @@
  },
  "topics": {
   "Form 700": 185,
-  "CPRA production": 44,
+  "CPRA production": 46,
   "Determination and response letters": 35,
   "Form 801": 12,
   "Vendor money and contracts": 10,
@@ -4369,6 +4370,36 @@
    "receipt_status": "Received, indexing",
    "description": "SCOE told David to disregard its 1:47 PM message claiming complete production. SCOE is still searching and anticipates an additional response, records available for production, or a status update by February 26, 2027. No document attachment in the correction.",
    "person": null,
+   "url": null,
+   "sha256": null
+  },
+  {
+   "id": "ucmerced-r001106-box-20261223",
+   "title": "UC Merced R001106 Box production, 8 PDFs, 1266 pages",
+   "entity": "UC Merced",
+   "person": null,
+   "topic": "CPRA production",
+   "type": "Agency production bundle",
+   "date": "2026-12-23",
+   "received": "2026-12-23",
+   "source": "Agency Box link reopened Dec 23 2026, expires Feb 21 2027, downloaded in one script batch, hash manifest, one Drive bundle",
+   "receipt_status": "Received, indexing",
+   "description": "In hand and hash verified. Completeness against Batches 1 to 3 not yet confirmed by agency file list. Hosted copy pending redaction review.",
+   "url": null,
+   "sha256": null
+  },
+  {
+   "id": "ucmerced-r001157-govqa-waiting-20261223",
+   "title": "UC Merced R001157 GovQA release, download owed",
+   "entity": "UC Merced",
+   "person": null,
+   "topic": "CPRA production",
+   "type": "Portal release",
+   "date": "2026-12-23",
+   "received": "2026-12-23",
+   "source": "Agency email Dec 23 2026: closed request still accessible by GovQA login, no direct download link, release does not include Form 700s",
+   "receipt_status": "Received, indexing",
+   "description": "Waiting on GovQA login download in one batch. No files in hand yet for R001157.",
    "url": null,
    "sha256": null
   }
