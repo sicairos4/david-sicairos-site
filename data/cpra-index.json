@@ -1,9 +1,9 @@
 {
  "generated": "2026-12-23",
  "rule": "Public records only. Private, personnel, and redaction review material is held out and never listed by title.",
- "count": 291,
+ "count": 293,
  "live_documents": 106,
- "receipts_indexing": 185,
+ "receipts_indexing": 187,
  "entities": {
   "LAUSD": 165,
   "City of Merced": 19,
@@ -21,15 +21,15 @@
   "Merced PHA": 3,
   "Livingston USD": 3,
   "Kern County Superintendent of Schools": 2,
+  "Oakland Unified School District": 2,
+  "LACOE": 2,
   "Delhi USD": 2,
   "UC Merced": 2,
-  "Oakland Unified School District": 1,
-  "LACOE": 1,
   "Fresno Unified School District": 1,
   "San Diego County Office of Education": 1
  },
  "topics": {
-  "Form 700": 185,
+  "Form 700": 187,
   "CPRA production": 46,
   "Determination and response letters": 35,
   "Form 801": 12,
@@ -4400,6 +4400,36 @@
    "source": "Agency email Dec 23 2026: closed request still accessible by GovQA login, no direct download link, release does not include Form 700s",
    "receipt_status": "Received, indexing",
    "description": "Waiting on GovQA login download in one batch. No files in hand yet for R001157.",
+   "url": null,
+   "sha256": null
+  },
+  {
+   "id": "receipt-oakland-complete-claim-20261223-1352",
+   "entity": "Oakland Unified School District",
+   "title": "Oakland USD says Form 700 production complete, Drive access denied",
+   "topic": "Form 700",
+   "type": "Production complete notice",
+   "date": "2026-12-23",
+   "received": "2026-12-23",
+   "source": "OUSD Public Records email Dec 23, 2026 1:52 PM PT",
+   "receipt_status": "Access blocked, records not downloaded",
+   "description": "OUSD said production is complete at this time and it will notify David if other responsive records are found. The Drive folder from its determination letter denied access to sicairos4@gmail.com on Dec 23, so the records are not yet downloaded or verified against the request.",
+   "person": null,
+   "url": null,
+   "sha256": null
+  },
+  {
+   "id": "receipt-lacoe-access-granted-20261223-1352",
+   "entity": "LACOE",
+   "title": "LACOE PRA-27091 SharePoint access granted, download pending sign in",
+   "topic": "Form 700",
+   "type": "Access notice",
+   "date": "2026-12-23",
+   "received": "2026-12-23",
+   "source": "LACOE Public Information Officer email Dec 23, 2026 1:52 PM PT, PRA-27091",
+   "receipt_status": "Access granted, records not downloaded",
+   "description": "LACOE sent a screenshot showing sicairos4 as an external user with Can view access to the PRA-27091 Form 700 production. Download is pending a Microsoft sign in as sicairos4@gmail.com. No files downloaded or verified yet.",
+   "person": null,
    "url": null,
    "sha256": null
   }
