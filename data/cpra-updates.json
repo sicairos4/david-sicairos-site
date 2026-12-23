@@ -1,117 +1,118 @@
 {
- "generated": "2026-12-23",
- "received_recently": [
-  "ucmerced-r001157-govqa-waiting-20261223",
-  "ucmerced-r001106-box-20261223",
-  "receipt-scoe-correction-20261223",
-  "receipt-lausd-form700-20261222",
-  "receipt-lausd-code-20261222",
-  "receipt-lausd-cpra-ack-20261221",
-  "receipt-kern-20261223",
-  "receipt-oakland-20261223",
-  "receipt-lacoe-20261223",
-  "receipt-sdusd-20261223",
-  "receipt-scoe-20261223",
-  "receipt-aesd-20261223",
-  "receipt-fresno-unified-20261221",
-  "sdusd-person-bazzo-sabrina-l",
-  "sdusd-person-hazan-shana",
-  "sdusd-person-bagula-fabiola",
-  "sdusd-person-barrera-richard-andrew",
-  "sdusd-person-petterson-cody",
-  "sdusd-person-whitehurst-payne-sharon-denise",
-  "receipt-kern-form700-bundles-20261223",
-  "receipt-scoe-form700-letter-20261223",
-  "receipt-sdcoe-form700-letter-20261222",
-  "receipt-atwater-city-status-20261222",
-  "receipt-oakland-complete-claim-20261223-1352",
-  "receipt-lacoe-access-granted-20261223-1352",
-  "kcboe-person-cisneros-lorena-joy",
-  "kcboe-person-gonzalez-jr-jose-e",
-  "kcboe-person-little-mary-m",
-  "kcboe-person-robinson-james-vincent",
-  "kcboe-person-towse-julie-beechinor",
-  "kcsos-person-shannon-christian-thomas",
-  "kcsos-person-sentes-russell-alan",
-  "kcsos-person-bucher-lourdes-noemi",
-  "kcsos-person-medina-jonathan-sidney",
-  "kcsos-person-mendiburu-john-g",
-  "kcsos-person-payne-cherie-lynn",
-  "kcsos-person-rojas-carlos-mario",
-  "kcsos-person-guinn-cameron-seth",
-  "kcsos-person-graham-kimberly-ann",
-  "kcsos-person-sampson-steven-cole",
-  "kcsos-person-sanders-stephen-l",
-  "kcsos-person-ostash-david-a",
-  "kcsos-person-auffant-abigale-marie"
- ],
- "coming": [
-  {
-   "date": "2026-12-29",
-   "entity": "MCOE",
-   "what": "Quevedo returns. Draft F native records and Draft G Form 700 decision after duplicate check."
-  },
-  {
-   "date": "2026-12-29",
-   "entity": "Delhi USD",
-   "what": "Search declaration asked by this date."
-  },
-  {
-   "date": "2026-12-30",
-   "entity": "AESD",
-   "what": "Remaining production expected."
-  },
-  {
-   "date": "2026-12-31",
-   "entity": "LAUSD",
-   "what": "CPRA determination expected, OGC Ctrl 0111673."
-  },
-  {
-   "date": "2027-01-04",
-   "entity": "MCCD / Merced College",
-   "what": "Next production batch anticipated."
-  },
-  {
-   "date": "2027-01-04",
-   "entity": "Fresno Unified",
-   "what": "Board and Superintendent Form 700 filing location answer."
-  },
-  {
-   "date": "2027-01-05",
-   "entity": "MUHSD",
-   "what": "September 3 and August 25 CPRA productions due."
-  },
-  {
-   "date": "2027-01-15",
-   "entity": "Merced County Registrar",
-   "what": "Checkpoint for canvass records and recall eligibility date in writing."
-  },
-  {
-   "date": "2027-01-19",
-   "entity": "MUHSD / City of Atwater",
-   "what": "MUHSD May 22 remainder and Atwater batch 3."
-  },
-  {
-   "date": "2027-01-28",
-   "entity": "MCOE",
-   "what": "Status date, rolling productions into February."
-  },
-  {
-   "date": "2027-01-31",
-   "entity": "UC Merced",
-   "what": "R001283 production expected Jan 31 2027, scope includes direct UC Merced communications with Virginia Smith Trust Foundation. R001106 Box downloaded Dec 23, R001157 GovQA download owed."
-  },
-  {
-   "date": "2027-02-26",
-   "entity": "Sacramento SCOE",
-   "what": "Additional response, production, or status anticipated. Dec 23 correction withdrew a same day completeness claim."
+  "generated": "2026-12-23",
+  "received_recently": [
+    "receipt-scoe-status-20261223-1406",
+    "ucmerced-r001157-govqa-waiting-20261223",
+    "ucmerced-r001106-box-20261223",
+    "receipt-scoe-correction-20261223",
+    "receipt-lausd-form700-20261222",
+    "receipt-lausd-code-20261222",
+    "receipt-lausd-cpra-ack-20261221",
+    "receipt-kern-20261223",
+    "receipt-oakland-20261223",
+    "receipt-lacoe-20261223",
+    "receipt-sdusd-20261223",
+    "receipt-scoe-20261223",
+    "receipt-aesd-20261223",
+    "receipt-fresno-unified-20261221",
+    "sdusd-person-bazzo-sabrina-l",
+    "sdusd-person-hazan-shana",
+    "sdusd-person-bagula-fabiola",
+    "sdusd-person-barrera-richard-andrew",
+    "sdusd-person-petterson-cody",
+    "sdusd-person-whitehurst-payne-sharon-denise",
+    "receipt-kern-form700-bundles-20261223",
+    "receipt-scoe-form700-letter-20261223",
+    "receipt-sdcoe-form700-letter-20261222",
+    "receipt-atwater-city-status-20261222",
+    "receipt-oakland-complete-claim-20261223-1352",
+    "receipt-lacoe-access-granted-20261223-1352",
+    "kcboe-person-cisneros-lorena-joy",
+    "kcboe-person-gonzalez-jr-jose-e",
+    "kcboe-person-little-mary-m",
+    "kcboe-person-robinson-james-vincent",
+    "kcboe-person-towse-julie-beechinor",
+    "kcsos-person-shannon-christian-thomas",
+    "kcsos-person-sentes-russell-alan",
+    "kcsos-person-bucher-lourdes-noemi",
+    "kcsos-person-medina-jonathan-sidney",
+    "kcsos-person-mendiburu-john-g",
+    "kcsos-person-payne-cherie-lynn",
+    "kcsos-person-rojas-carlos-mario",
+    "kcsos-person-guinn-cameron-seth",
+    "kcsos-person-graham-kimberly-ann",
+    "kcsos-person-sampson-steven-cole",
+    "kcsos-person-sanders-stephen-l",
+    "kcsos-person-ostash-david-a",
+    "kcsos-person-auffant-abigale-marie"
+  ],
+  "coming": [
+    {
+      "date": "2026-12-29",
+      "entity": "MCOE",
+      "what": "Quevedo returns. Draft F native records and Draft G Form 700 decision after duplicate check."
+    },
+    {
+      "date": "2026-12-29",
+      "entity": "Delhi USD",
+      "what": "Search declaration asked by this date."
+    },
+    {
+      "date": "2026-12-30",
+      "entity": "AESD",
+      "what": "Remaining production expected."
+    },
+    {
+      "date": "2026-12-31",
+      "entity": "LAUSD",
+      "what": "CPRA determination expected, OGC Ctrl 0111673."
+    },
+    {
+      "date": "2027-01-04",
+      "entity": "MCCD / Merced College",
+      "what": "Next production batch anticipated."
+    },
+    {
+      "date": "2027-01-04",
+      "entity": "Fresno Unified",
+      "what": "Board and Superintendent Form 700 filing location answer."
+    },
+    {
+      "date": "2027-01-05",
+      "entity": "MUHSD",
+      "what": "September 3 and August 25 CPRA productions due."
+    },
+    {
+      "date": "2027-01-15",
+      "entity": "Merced County Registrar",
+      "what": "Checkpoint for canvass records and recall eligibility date in writing."
+    },
+    {
+      "date": "2027-01-19",
+      "entity": "MUHSD / City of Atwater",
+      "what": "MUHSD May 22 remainder and Atwater batch 3."
+    },
+    {
+      "date": "2027-01-28",
+      "entity": "MCOE",
+      "what": "Status date, rolling productions into February."
+    },
+    {
+      "date": "2027-01-31",
+      "entity": "UC Merced",
+      "what": "R001283 production expected Jan 31 2027, scope includes direct UC Merced communications with Virginia Smith Trust Foundation. R001106 Box downloaded Dec 23, R001157 GovQA download owed."
+    },
+    {
+      "date": "2027-02-26",
+      "entity": "Sacramento SCOE",
+      "what": "Additional response, records available for production, or status anticipated. SCOE confirmed Dec 23 2:06 PM PT no additional updates beyond its Dec 23 letter and search still in process."
+    }
+  ],
+  "held_counts_only": {
+    "needs_redaction_review": 1149,
+    "held_private": 218,
+    "held_personnel": 4,
+    "not_retrieved": 34,
+    "note": "Dec 14 staging manifest counts. Held material is never listed by title on this site. It moves to the library only after redaction review and David approval, item by item."
   }
- ],
- "held_counts_only": {
-  "needs_redaction_review": 1149,
-  "held_private": 218,
-  "held_personnel": 4,
-  "not_retrieved": 34,
-  "note": "Dec 14 staging manifest counts. Held material is never listed by title on this site. It moves to the library only after redaction review and David approval, item by item."
- }
 }
