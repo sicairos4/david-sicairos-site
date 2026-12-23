@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-22T22:23:04.854427+00:00",
+  "generated_at": "2026-12-23T02:51:44.157354+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:LlhUtRDDANg",
+      "source_url": "https://www.youtube.com/watch?v=LlhUtRDDANg",
+      "title": "Illegally Fired. A 209 Investigative Documentary",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:YpVztICxhHM",
+      "source_url": "https://www.youtube.com/watch?v=YpVztICxhHM",
+      "title": "Illegally Fired. My allegation. The court decides the record.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:btlWnzclDW4",
+      "source_url": "https://www.youtube.com/watch?v=btlWnzclDW4",
+      "title": "Illegally Fired. A 209 Investigative Documentary",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:pAKZHCxdLiQ",
+      "source_url": "https://www.youtube.com/watch?v=pAKZHCxdLiQ",
+      "title": "Illegally Fired. My allegation. The court decides the record.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
       "source_url": "https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
@@ -251,34 +279,6 @@
       "source_id": "youtube:TTYYhMj2Aek",
       "source_url": "https://www.youtube.com/watch?v=TTYYhMj2Aek",
       "title": "The records clock changes on January 1, 2027. | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:V-DchVLvW1o",
-      "source_url": "https://www.youtube.com/watch?v=V-DchVLvW1o",
-      "title": "A new name now holds the county education chair. | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:VcFsuS_MZAM",
-      "source_url": "https://www.youtube.com/watch?v=VcFsuS_MZAM",
-      "title": "1.48 Points | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:YwvJjw2EZ_Q",
-      "source_url": "https://www.youtube.com/watch?v=YwvJjw2EZ_Q",
-      "title": "Form 700 first. Two business days.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:QF9zvCCDmm4",
-      "source_url": "https://www.youtube.com/watch?v=QF9zvCCDmm4",
-      "title": "81 percent to one consultant.",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
