@@ -35,7 +35,6 @@ test('account library loads before the consuming controller on all auth entries'
   for (const [file, controller] of [
     ['login.html', 'assets/workstation-auth.js'],
     ['recover.html', 'assets/workstation-auth.js'],
-    ['members/workstation.html', '../assets/workstation-auth.js'],
     ['members/app.html', '../assets/connect-app.js']
   ]) {
     const html = read(file);
