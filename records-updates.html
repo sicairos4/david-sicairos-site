@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-theme="midnight-ledger"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Records Updates, What Landed and What Is Coming | 209. Media Connect</title>
 <meta name="description" content="New CPRA productions received by David Sicairos, what is being indexed, and the agency clocks coming next.">
@@ -29,8 +29,22 @@ td.date{white-space:nowrap;font-weight:700;color:var(--gold)}
 .stat span{color:var(--muted);font-size:13px}
 footer{margin-top:36px;color:var(--muted);font-size:14px}
 a{color:var(--cyan)}
+</style><script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root,[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#c9a227;--cyan:#2fae7d}
+[data-theme="civic-gold"]{--bg:#faf7f2;--panel:#fff;--line:#e3ddd2;--text:#101418;--muted:#5a6470;--ruby:#a67c1b;--cyan:#1f7a4d}
+[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--line:#b9d2b6;--text:#24352a;--muted:#54655a;--ruby:#b8860b;--cyan:#1f7a4d}
+[data-theme="infinite-gold"]{--bg:#171106;--panel:#241a08;--line:#5a4512;--text:#fdf3d7;--muted:#d9c48f;--ruby:#e3b341;--cyan:#c9a227}
+[data-theme="infinite-emerald"]{--bg:#06170f;--panel:#0b2418;--line:#175c3d;--text:#eafff3;--muted:#a9d8bf;--ruby:#2fae7d;--cyan:#e3b341}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+#themeToggle{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.preview-card{min-height:150px;border:1px solid var(--line);border-radius:10px;padding:16px;background:linear-gradient(135deg,var(--panel),var(--bg));display:grid;align-content:space-between;gap:10px}
+.preview-card .big{font:700 24px Anton,Impact,sans-serif;text-transform:uppercase;line-height:1.1}
+.preview-card .small{color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.actions a.primary{color:#14171b}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}h1{font-size:38px}}
 </style></head>
-<body><main class="wrap">
+<body><button id="themeToggle" aria-label="Theme" style="position:fixed;right:14px;top:14px;z-index:50">Dark</button><main class="wrap">
 <div class="brand">209<b>.</b> <span style="font-size:16px;letter-spacing:.08em">MEDIA CONNECT</span></div>
 <p class="kicker">DAVID SICAIROS / RECORDS UPDATES</p>
 <h1>What landed. What is coming.</h1>
@@ -49,7 +63,7 @@ a{color:var(--cyan)}
 <p class="sub">Entity first, because that is who owes the paper. Inside each entity: person, topic, date, source, and receipt status. Live document means the hosted copy opens now. Received, indexing means the production is in hand and being split. Official source link means the agency published it and we point straight there. Search covers indexed metadata, not full PDF text yet.</p>
 <p class="sub" id="held"></p>
 
-<footer><p><b>Built and maintained by David Sicairos.</b> <a href="/public-files.html">Public Records Library</a> · <a href="/entities.html">Every entity on the record</a> · <a href="/cpra-playbook/">CPRA Playbook</a></p>
+<footer><p><b>Built and maintained by David Sicairos.</b> <a href="/public-files.html">Public Records Library</a> · <a href="/entities.html">Every entity on the record</a> · <a href="/public-files.html">CPRA Playbook</a></p>
 <p>Coverage is incomplete. No result does not prove a record does not exist.</p></footer>
 </main>
 <script>
@@ -80,4 +94,4 @@ async function load(){
  $('held').textContent=`Held out, counts only: ${h.needs_redaction_review.toLocaleString()} papers awaiting redaction review, ${h.held_private} private, ${h.held_personnel} personnel, ${h.not_retrieved} not yet retrieved. ${h.note}`;
 }
 load().catch(()=>{$('landed').innerHTML='<p class="sub">Updates could not load. The library still works.</p>'});
-</script></body></html>
+</script><script>var themes=[["civic-gold","Gold"],["valley-light","Green"],["midnight-ledger","Dark"],["infinite-gold","Infinite Gold"],["infinite-emerald","Infinite Emerald"]],ti=2;function paintTheme(){var cur=document.documentElement.dataset.theme;ti=Math.max(0,themes.findIndex(function(x){return x[0]===cur}));var b=document.getElementById('themeToggle');if(b)b.textContent=themes[ti][1]}var tb=document.getElementById('themeToggle');if(tb)tb.onclick=function(){ti=(ti+1)%themes.length;document.documentElement.dataset.theme=themes[ti][0];try{localStorage.setItem('209-theme',themes[ti][0])}catch(e){}paintTheme()};paintTheme();</script></body></html>

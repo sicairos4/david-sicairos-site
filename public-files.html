@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-theme="midnight-ledger"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Public Records Library by David Sicairos | 209. Media Connect</title>
 <meta name="description" content="Search agency public records collected and published by David Sicairos for 209. Media Connect. Open the paper and follow the source.">
+<script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#e0115f;--cyan:#22d3ee}
+:root,[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#c9a227;--cyan:#2fae7d}
+[data-theme="civic-gold"]{--bg:#faf7f2;--panel:#fff;--line:#e3ddd2;--text:#101418;--muted:#5a6470;--ruby:#a67c1b;--cyan:#1f7a4d}
+[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--line:#b9d2b6;--text:#24352a;--muted:#54655a;--ruby:#b8860b;--cyan:#1f7a4d}
+[data-theme="infinite-gold"]{--bg:#171106;--panel:#241a08;--line:#5a4512;--text:#fdf3d7;--muted:#d9c48f;--ruby:#e3b341;--cyan:#c9a227}
+[data-theme="infinite-emerald"]{--bg:#06170f;--panel:#0b2418;--line:#175c3d;--text:#eafff3;--muted:#a9d8bf;--ruby:#2fae7d;--cyan:#e3b341}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+#themeToggle{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.preview-card{min-height:150px;border:1px solid var(--line);border-radius:10px;padding:16px;background:linear-gradient(135deg,var(--panel),var(--bg));display:grid;align-content:space-between;gap:10px}
+.preview-card .big{font:700 24px Anton,Impact,sans-serif;text-transform:uppercase;line-height:1.1}
+.preview-card .small{color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.actions a.primary{color:#14171b}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}h1{font-size:38px}}
+</style><style>
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
 .wrap{max-width:1100px;margin:auto;padding:24px 18px 64px}
 .brand{font:700 28px Anton,Impact,sans-serif;letter-spacing:.02em}.brand b{color:var(--ruby)}
@@ -41,9 +54,9 @@ details{color:var(--muted);font-size:13px;word-break:break-all}
 footer{margin-top:36px;color:var(--muted);font-size:14px}
 </style></head>
 <body><main class="wrap">
-<div class="brand">209<b>.</b> <span style="font-size:16px;letter-spacing:.08em">MEDIA CONNECT</span></div>
+<div class="topbar"><div class="brand">209<b>.</b> <span style="font-size:16px;letter-spacing:.08em">MEDIA CONNECT</span></div><button id="themeToggle" aria-label="Theme">Dark</button></div>
 <p class="kicker">DAVID SICAIROS / PUBLIC RECORDS LIBRARY</p>
-<h1>The papers, in plain words</h1>
+<h1>House of Receipts</h1>
 <p class="sub">I asked agencies for these records, received the public copies, and built this library so residents can read the paper themselves. Find a document. Open the source. Follow the context. Search covers indexed metadata, not full PDF text.</p>
 <p><a href="/entities.html" style="color:var(--cyan);font-weight:700">Every entity on the record</a> · <a href="/records-updates.html" style="color:var(--cyan);font-weight:700">What just landed and what is coming</a></p>
 <p class="sub" id="indexLine">One index for every public paper: split by entity, person, topic, date, source, and receipt. Live documents open now. New productions show as received while they are split and indexed. Private and personnel material is held out, never listed.</p>
@@ -62,7 +75,7 @@ footer{margin-top:36px;color:var(--muted);font-size:14px}
 <p class="count" id="count" role="status">Loading papers…</p>
 <div class="grid" id="grid"></div>
 <footer>
-<p><b>Built and maintained by David Sicairos.</b> 209. Media Connect public records library for Merced County, the 209, and neighboring agency records.</p>Coverage is incomplete. No result does not prove a record does not exist. <a href="research.html" style="color:var(--cyan)">How documents and context fit together</a> · <a href="index-tracker/" style="color:var(--cyan)">Master Tracker</a> · <a href="cpra-playbook/" style="color:var(--cyan)">CPRA Playbook</a></footer>
+<p><b>Built and maintained by David Sicairos.</b> 209. Media Connect public records library for Merced County, the 209, and neighboring agency records.</p>Coverage is incomplete. No result does not prove a record does not exist. <a href="research.html" style="color:var(--cyan)">How documents and context fit together</a> · <a href="records-updates.html" style="color:var(--cyan)">Records updates</a> · <a href="public-files.html" style="color:var(--cyan)">Public files</a></footer>
 </main>
 <script>
 const API='https://uwidjnnhdgtrpsymuhwp.supabase.co/rest/v1/pf_documents?select=id,title,description,agency,document_type,document_date,keywords,source_url,public_document_url,sha256,retrieved_at&review_status=eq.published&redaction_reviewed=eq.true&order=document_date.desc.nullslast,title.asc&limit=1000';
@@ -71,6 +84,7 @@ const $=id=>document.getElementById(id);let rows=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch{return null}};
 const PUBLIC18_URLS={"d6284adf-79aa-4330-ab76-bb79995cabde":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_01_City-of-Merced-Public-Records-Request-PRR-2026-622-Processing-Log.pdf","4381173f-ee68-453c-8888-1daf0e4f285f":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_02_Statement-of-Economic-Interests-Form-700-Scott-McBride-2025.pdf","1fc8d9f8-855c-4014-8575-db5ffe40b657":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_03_Statement-of-Economic-Interests-Form-700-Scott-McBride-2024.pdf","4bddfbf6-d146-43d3-bed3-f19ed9e08b13":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_04_Statement-of-Economic-Interests-Form-700-Scott-McBride-2023.pdf","afb22624-21ad-4cce-89b7-87336ef3f607":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_05_FPPC-Form-801-Payment-to-Agency-Badgley.pdf","fa75380d-c8cc-455c-b5f0-b5fb97a78609":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_06_FPPC-Form-801-Payment-to-Agency-VFW-Post-4327.pdf","fc45fff7-da79-4148-896c-a637813f343a":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_07_FPPC-Form-801-Payment-to-Agency-Girl-Scouts-Heart-of-Central-CA.pdf","7befca60-c351-4bc4-8860-308362ee8034":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_08_FPPC-Form-801-Payment-to-Agency-Anonymous.pdf","a4bf173e-2079-420f-a07e-622603a3988c":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_09_FPPC-Form-801-Payment-to-Agency-Tom-and-Esmeralda-Martinez.pdf","b1e73959-fc5e-4b52-b6c2-13d68b717b1f":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_10_FPPC-Form-801-Payment-to-Agency-Monika-Modest.pdf","1820317b-701e-4cb9-a2e5-d248e6af86f6":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_11_Atwater-Merced-Veterinary-Property-Management-LLC-acquisition-and-leas.pdf","868a9397-04a7-4bbb-801e-739dcbbeb3d5":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_12_Caltrans-and-Merced-County-AME-cooperative-agreement-routing-sheet-pag.pdf","a3a0ac93-a596-4af5-823b-2f049d7a9ebe":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_13_DPW-file-274-189-Brad-Kessler-Welding-service-agreement.pdf","f8b22c9a-2397-4ec3-8415-c7008c72a20b":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_14_Ferrari-and-Digiovanni-trustees-AME-acquisition-agenda-page-one-excerp.pdf","d9433059-8af4-44e6-a461-81cd658acdf6":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_15_Lincoln-White-Crane-LTD-PG-E-electric-line-easement-DPW-300-1033.pdf","5905460a-88bc-4653-9d9e-4f09842e0147":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_16_MCAG-and-Merced-County-Atwater-Merced-Expressway-reimbursement-agreeme.pdf","86d83644-d484-4f9e-81cb-56878534c1dd":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_17_Noah-and-Lorna-Williams-AME-acquisition-packet-alternate-scan.pdf","ca9f8317-04f8-48c8-8f8c-db165f0d572e":"https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/PUBLIC18_18_Noah-and-Lorna-Williams-AME-acquisition-packet-DPW-300-989.pdf"};
+const previewCard=r=>`<div class="preview-card"><div class="small">${esc(r.receipt_status||'Live document')} · ${esc(topicFor(r))}</div><div class="big">${esc(r.agency||'Public record')}</div><div class="small">${esc(r.document_type||'Paper')} ${r.document_date?'· '+esc(r.document_date):''}</div></div>`;
 const thumb=u=>{const s=String(u||'');const r=s.match(/^(https:\/\/[^/]+)\/cpra\/((?:CPRA_[A-Z]+|PUBLIC18)_\d+)_/);return r?r[1]+'/cpra/thumbs/'+r[2]+'.jpg':null};
 // PERSON_DERIVATION_START
 // No person field exists in the API or snapshot. Derive it only for
@@ -92,6 +106,7 @@ function cleanPersonName(raw){
  return PERSON_ALIASES[name.toLowerCase()]||name;
 }
 function derivePerson(r){
+ if(r&&r.person)return cleanPersonName(r.person);
  if(!r||!/^Form (?:700|801)$/.test(String(r.document_type||'')))return null;
  const title=String(r.title||'').trim();
  let m=title.match(/\(([^()]+)\)\s*$/); // "... Form 700 (Scott McBride, 2025)"
@@ -175,7 +190,7 @@ function render(){
  $('count').innerHTML='Showing <b>'+out.length+'</b> of <b>'+rows.length+'</b> papers'+(active.length?': '+esc(active.join(', '))+'.':'. Click Form 700, then click a person to see only their papers.');
  renderChips();syncUrl();
  $('grid').innerHTML=out.length?out.map(r=>`<article class="card">
-  ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="${r.document_type==='Image attachment'?'Image attachment preview':'First page preview'}: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onload="if(this.naturalWidth<420||this.naturalHeight<260)this.classList.add('natural')" onerror="this.outerHTML='<div class=&quot;thumb-missing&quot;>Preview unavailable. Open document to read the paper.</div>'">`:'<div class="thumb-missing">Preview unavailable. Open document to read the paper.</div>'}
+  ${thumb(r.public_document_url)?`<img class="thumb" loading="lazy" alt="${r.document_type==='Image attachment'?'Image attachment preview':'First page preview'}: ${esc(r.title)}" src="${thumb(r.public_document_url)}" onload="if(this.naturalWidth<420||this.naturalHeight<260)this.classList.add('natural')" onerror="this.outerHTML=previewCard(r)">`:previewCard(r)}
   <div class="meta">${esc(r.document_type||'Public document')} · ${esc(r.agency||'')} · ${esc(topicFor(r))} · ${esc(receiptFor(r))}</div>
   ${derivePerson(r)?`<div class="desc">Person on this paper: <button type="button" class="person-link" data-person="${esc(derivePerson(r))}">${esc(derivePerson(r))}</button></div>`:''}
   <h3>${esc(r.title)}</h3>
@@ -183,7 +198,7 @@ function render(){
   <div class="desc">${r.document_date?'Document date: '+esc(r.document_date):'Document date not recorded'}${r.source?'<br>Source: '+esc(r.source):''}</div>
   <div class="actions">${safe(r.public_document_url)?`<a class="primary" href="${safe(r.public_document_url)}" rel="noopener">${receiptFor(r)==='Live document'?'Open document':'Open official source'}</a>`:''}
   ${safe(r.source_url)?`<a href="${safe(r.source_url)}" rel="noopener">Official source</a>`:''}
-  ${r.agency?`<a href="index-tracker/?q=${encodeURIComponent(r.agency)}">Agency context</a>`:''}</div>
+  ${r.agency?`<a href="records-updates.html?q=${encodeURIComponent(r.agency)}">Agency context</a>`:''}</div>
   <details><summary>Source details</summary>Document ID: ${esc(r.id)}<br>SHA-256: ${esc(r.sha256||'not recorded')}</details>
  </article>`).join(''):'<div class="empty">No public documents match. Try a broader term.</div>';
 }
@@ -197,7 +212,7 @@ async function load(){
  }
  try{const ir=await fetch('data/cpra-index.json');const idx=await ir.json();
   const have=new Set(rows.map(r=>r.id));
-  (idx.records||[]).filter(r=>!have.has(r.id)).forEach(r=>rows.push({id:r.id,title:r.title,description:r.description,agency:r.entity,document_type:r.type,document_date:r.date,keywords:[r.topic,r.entity],public_document_url:r.url,sha256:r.sha256,topic:r.topic,source:r.source,receipt_status:r.receipt_status}));
+  (idx.records||[]).filter(r=>!have.has(r.id)).forEach(r=>rows.push({id:r.id,title:r.title,description:r.description,agency:r.entity,document_type:r.type,document_date:r.date,keywords:[r.topic,r.entity,r.person],person:r.person,public_document_url:r.url,sha256:r.sha256,topic:r.topic,source:r.source,receipt_status:r.receipt_status}));
   rows.sort((a,b)=>String(b.document_date||'').localeCompare(String(a.document_date||'')));
  }catch(e){}
  fill('agency',rows.map(r=>r.agency));fill('type',rows.map(r=>r.document_type));fill('topic',rows.map(topicFor));
@@ -228,5 +243,8 @@ document.addEventListener('click',e=>{
  if(personBtn){$('person').value=personBtn.dataset.person;render();$('count').scrollIntoView({behavior:'smooth',block:'center'});return}
  if(e.target.closest('[data-clear]'))clearFilters();
 });
+var themes=[["civic-gold","Gold"],["valley-light","Green"],["midnight-ledger","Dark"],["infinite-gold","Infinite Gold"],["infinite-emerald","Infinite Emerald"]],ti=2;
+function paintTheme(){var cur=document.documentElement.dataset.theme;ti=Math.max(0,themes.findIndex(function(x){return x[0]===cur}));document.getElementById('themeToggle').textContent=themes[ti][1]}
+document.getElementById('themeToggle').onclick=function(){ti=(ti+1)%themes.length;document.documentElement.dataset.theme=themes[ti][0];try{localStorage.setItem('209-theme',themes[ti][0])}catch(e){}paintTheme()};paintTheme();
 load();
 </script></body></html>

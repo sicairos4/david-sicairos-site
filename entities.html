@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="en" data-theme="midnight-ledger"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Every Entity on the Record | 209connect</title>
 <meta name="description" content="Every public entity in the 209 audit. Click an entity, a record type like Form 700, or a person, and read the papers.">
@@ -34,7 +34,21 @@ h2.sec{font-family:Anton;font-weight:400;text-transform:uppercase;letter-spacing
 .paper a.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .clear{border:0;background:var(--ruby);color:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
 footer{color:var(--mut);font-size:13px;line-height:1.6;margin-top:28px}
-</style></head><body>
+</style><script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root,[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#c9a227;--cyan:#2fae7d}
+[data-theme="civic-gold"]{--bg:#faf7f2;--panel:#fff;--line:#e3ddd2;--text:#101418;--muted:#5a6470;--ruby:#a67c1b;--cyan:#1f7a4d}
+[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--line:#b9d2b6;--text:#24352a;--muted:#54655a;--ruby:#b8860b;--cyan:#1f7a4d}
+[data-theme="infinite-gold"]{--bg:#171106;--panel:#241a08;--line:#5a4512;--text:#fdf3d7;--muted:#d9c48f;--ruby:#e3b341;--cyan:#c9a227}
+[data-theme="infinite-emerald"]{--bg:#06170f;--panel:#0b2418;--line:#175c3d;--text:#eafff3;--muted:#a9d8bf;--ruby:#2fae7d;--cyan:#e3b341}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+#themeToggle{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.preview-card{min-height:150px;border:1px solid var(--line);border-radius:10px;padding:16px;background:linear-gradient(135deg,var(--panel),var(--bg));display:grid;align-content:space-between;gap:10px}
+.preview-card .big{font:700 24px Anton,Impact,sans-serif;text-transform:uppercase;line-height:1.1}
+.preview-card .small{color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.actions a.primary{color:#14171b}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}h1{font-size:38px}}
+</style></head><body><button id="themeToggle" aria-label="Theme" style="position:fixed;right:14px;top:14px;z-index:50">Dark</button>
 <header><div class="brand">209. MEDIA CONNECT</div><h1>Every entity.<br><em>On the record.</em></h1>
 <p>City of Merced and County of Merced are here, and so is every other public entity in the 209 audit. Click an entity to see its papers. Click a record type, like Form 700, to see every one. Click a person to see their papers. Search covers entity, type, person, and title. Papers are public information, agency copies already redacted where the agency redacted them. <b id="total"></b></p></header>
 <main>
@@ -90,4 +104,4 @@ $('g').addEventListener('change',()=>{sel.group=$('g').value;render()});
 $('clear').onclick=()=>{sel={entity:'',type:'',person:'',q:'',group:''};$('q').value='';$('g').value='';render()};
 fetch('/data/public-files-snapshot.json').then(r=>r.json()).then(s=>{docs=s.documents||[];render()}).catch(()=>{$('count').textContent='Papers list could not load. Entities below still show status and clocks.';render()});
 render();
-</script></body></html>
+</script><script>var themes=[["civic-gold","Gold"],["valley-light","Green"],["midnight-ledger","Dark"],["infinite-gold","Infinite Gold"],["infinite-emerald","Infinite Emerald"]],ti=2;function paintTheme(){var cur=document.documentElement.dataset.theme;ti=Math.max(0,themes.findIndex(function(x){return x[0]===cur}));var b=document.getElementById('themeToggle');if(b)b.textContent=themes[ti][1]}var tb=document.getElementById('themeToggle');if(tb)tb.onclick=function(){ti=(ti+1)%themes.length;document.documentElement.dataset.theme=themes[ti][0];try{localStorage.setItem('209-theme',themes[ti][0])}catch(e){}paintTheme()};paintTheme();</script></body></html>
