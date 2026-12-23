@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-23T02:51:44.157354+00:00",
+  "generated_at": "2026-12-23T10:47:32.995590+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:n3SyDZscXDs",
+      "source_url": "https://www.youtube.com/watch?v=n3SyDZscXDs",
+      "title": "How We Built The Santa Show Explainer V2",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:3KRWj__MRwA",
+      "source_url": "https://www.youtube.com/watch?v=3KRWj__MRwA",
+      "title": "How We Built The Santa Show Making Of",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:vfA5ATItcsk",
+      "source_url": "https://www.youtube.com/watch?v=vfA5ATItcsk",
+      "title": "Uncle David Asks Santa",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:LlhUtRDDANg",
       "source_url": "https://www.youtube.com/watch?v=LlhUtRDDANg",
@@ -258,27 +279,6 @@
       "source_id": "youtube:OJa1Ce7zWRs",
       "source_url": "https://www.youtube.com/watch?v=OJa1Ce7zWRs",
       "title": "72 Hours | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:fpCjnpfSp5Y",
-      "source_url": "https://www.youtube.com/watch?v=fpCjnpfSp5Y",
-      "title": "65.7 Percent | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:iWJUnE4dsck",
-      "source_url": "https://www.youtube.com/watch?v=iWJUnE4dsck",
-      "title": "45 Percent | 209 Record",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:TTYYhMj2Aek",
-      "source_url": "https://www.youtube.com/watch?v=TTYYhMj2Aek",
-      "title": "The records clock changes on January 1, 2027. | 209 Record",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
