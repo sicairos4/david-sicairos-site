@@ -1,6 +1,7 @@
 {
  "generated": "2026-12-23",
  "received_recently": [
+  "receipt-scoe-correction-20261223",
   "receipt-lausd-form700-20261222",
   "receipt-lausd-code-20261222",
   "receipt-lausd-cpra-ack-20261221",
@@ -81,7 +82,7 @@
   {
    "date": "2027-02-26",
    "entity": "Sacramento SCOE",
-   "what": "Additional response, production, or status anticipated."
+   "what": "Additional response, production, or status anticipated. Dec 23 correction withdrew a same day completeness claim."
   }
  ],
  "held_counts_only": {
