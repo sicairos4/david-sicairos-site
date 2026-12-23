@@ -1,66 +1,130 @@
 <!doctype html><html lang="en" data-theme="civic-gold"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sovereign University | 209 Connect</title><meta name="description" content="Sovereign Learning Lab. One course. Eight doors. Proof you can explain and put on your resume.">
-<script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
+<title>Sovereign University | 209 Connect</title><meta name="description" content="Sovereign Learning Lab. House of Receipts. One course, eight doors, proof you can explain and put on your resume.">
+<link rel="icon" href="favicon.svg">
+<script>try{var t=localStorage.getItem('209-theme');if(t==='dark')t='midnight-ledger';if(['civic-gold','valley-light','midnight-ledger','infinite-gold','infinite-emerald'].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#f7ecd2;--panel:#fffaf0;--ink:#26313d;--muted:#5b6570;--accent:#b8860b;--line:#d8c690}
-[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--ink:#24352a;--accent:#1f7a4d;--line:#b9d2b6}
-[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--ink:#f4f1ea;--muted:#b8b2a6;--accent:#c9a227;--line:#2b3138}
+:root{--bg:#f7ecd2;--panel:#fffaf0;--ink:#26313d;--muted:#5b6570;--accent:#b8860b;--accent2:#147a5a;--line:#d8c690}
+[data-theme="valley-light"]{--bg:#eef4e8;--panel:#fbfdf8;--ink:#24352a;--muted:#54655a;--accent:#1f7a4d;--accent2:#b8860b;--line:#b9d2b6}
+[data-theme="midnight-ledger"]{--bg:#14171b;--panel:#1d2127;--ink:#f4f1ea;--muted:#b8b2a6;--accent:#c9a227;--accent2:#2fae7d;--line:#2b3138}
+[data-theme="infinite-gold"]{--bg:#171106;--panel:#241a08;--ink:#fdf3d7;--muted:#d9c48f;--accent:#e3b341;--accent2:#c9a227;--line:#5a4512}
+[data-theme="infinite-emerald"]{--bg:#06170f;--panel:#0b2418;--ink:#eafff3;--muted:#a9d8bf;--accent:#2fae7d;--accent2:#c9a227;--line:#175c3d}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink)}
-header{position:sticky;top:0;display:flex;gap:12px;align-items:center;padding:10px 16px;background:var(--panel);border-bottom:2px solid var(--accent);z-index:5}
-.logo{width:44px;height:44px;border-radius:50%;border:3px solid var(--accent);display:grid;place-items:center;font-weight:900}
-nav{flex:1;display:flex;gap:14px;flex-wrap:wrap}nav a{color:var(--ink);font-weight:700;text-decoration:none}
+header{position:sticky;top:0;display:flex;gap:10px;align-items:center;padding:8px 14px;background:var(--panel);border-bottom:2px solid var(--accent);z-index:9}
+.logo{width:44px;height:44px;min-width:44px;border-radius:50%;border:3px solid var(--accent);display:grid;place-items:center;font-weight:900;cursor:pointer}
+nav{flex:1;display:flex;gap:12px;flex-wrap:wrap}nav a{color:var(--ink);font-weight:700;text-decoration:none}
 button,.btn{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
-main{max-width:1100px;margin:auto;padding:20px 16px 90px}.hero{text-align:left;padding:42px 0}
-h1{font-size:clamp(38px,7vw,72px);line-height:1;margin:8px 0}h2{font-size:clamp(28px,5vw,44px)}
+.btn.alt{background:var(--accent2)}main{max-width:1120px;margin:auto;padding:18px 16px 100px}
+.hero{padding:38px 0 10px}.big{font-size:46px;font-weight:900;color:var(--accent)}
+h1{font-size:clamp(38px,7vw,72px);line-height:1;margin:8px 0}h2{font-size:clamp(28px,5vw,44px);margin:34px 0 8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
-.door{cursor:pointer}.door[aria-pressed="true"]{outline:3px solid var(--accent)}
-.big{font-size:42px;font-weight:900;color:var(--accent)} .muted{color:var(--muted)}
+.card a{color:var(--accent2);font-weight:800}.muted{color:var(--muted)}
+.door{cursor:pointer;text-align:left;color:var(--ink);font-size:17px}.door[aria-pressed="true"]{outline:3px solid var(--accent)}
 input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);margin:6px 0 12px}
-#resumeBar{position:fixed;left:12px;right:12px;bottom:12px;background:var(--panel);border:2px solid var(--accent);border-radius:16px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-.locked{opacity:.75} @media(max-width:640px){nav{display:none}}
+#resumeBar{position:fixed;left:12px;right:12px;bottom:12px;background:var(--panel);border:2px solid var(--accent);border-radius:16px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;z-index:9}
+.slide{display:none}.slide.on{display:block}.dots button{padding:6px 12px;margin-right:6px}
+.locked{opacity:.78}@media(max-width:700px){nav{display:none}}
 </style></head><body>
-<header><div class="logo">209.</div><nav><a href="/">Home</a><a href="#doors">Eight Doors</a><a href="#courses">Courses</a><a href="#plans">Plans</a><a href="#resume">Resume</a></nav>
-<button id="themeToggle" aria-label="Theme">Gold</button><a class="btn" href="#signin">Sign in</a></header>
+<header><div class="logo" id="lensLogo" title="Tap to flip brand lens">209.</div>
+<nav><a href="index.html">Home</a><a href="#doors">Eight Doors</a><a href="#courses">Courses</a><a href="sovereign-university/course-catalog.html">Catalog</a><a href="signal.html">Signal</a><a href="#plans">Plans</a><a href="#resume">Resume</a></nav>
+<button id="themeToggle" aria-label="Theme">Gold</button><a class="btn" href="sovereign-university/membership/">Sign in</a></header>
 <main>
-<section class="hero"><div class="big">∞</div><p><b>SOVEREIGN LEARNING LAB</b></p><h1>Learn it. Prove it. Teach it. Ship it.</h1>
-<p>One course. Eight doors. Every course ends with an assignment, a takeaway, a named skill, words to explain it, and a resume bullet.</p>
-<p><a class="btn" href="#doors">Pick your door</a> <a class="btn" href="#courses">See courses</a></p>
-<p class="muted">Visual first. One screen. One job. One decision. Not accredited. No degree, license, transfer, or job promise. Legal review before charging.</p></section>
+<section class="hero"><div class="big">∞</div><p><b>SOVEREIGN LEARNING LAB · HOUSE OF RECEIPTS</b></p>
+<h1>Learn it. Prove it. Teach it. Ship it.</h1>
+<p id="lensLine"><b>209 Media Connect lens:</b> receipts over rhetoric. One course. Eight doors. Every course ends with an assignment, a takeaway, a named skill, words to explain it, and a resume bullet.</p>
+<p><a class="btn" href="#doors">Pick your door</a> <a class="btn alt" href="#firstwin">Claim free first win</a> <button id="listenBtn">▶ Listen</button></p>
+<p class="muted">Visual first. One screen. One job. One decision. See it · Hear it · Tap it · Decide. Not accredited. No degree, license, transfer, or job promise. Legal review before charging.</p>
+<div class="card"><div class="slide on"><h3>1 · What you will learn</h3><p>Pick a course and a door. Same course, your way in. Prove it a second way to lock it in.</p></div>
+<div class="slide"><h3>2 · How proof works</h3><p>Receipt Form, not a quiz. Assignment, takeaway, skill, explain it, resume bullet. Running grade, least hard next task.</p></div>
+<div class="slide"><h3>3 · Wrap up</h3><p>Copy the pattern. Add your passion. Ship proof. Your resume builder is always one tap away.</p></div>
+<p class="dots"><button data-s="0">1</button><button data-s="1">2</button><button data-s="2">3</button></p></div></section>
 
-<section id="doors"><h2>Eight doors. Same course.</h2><p>Design choice, not a learning style claim. Pick how you enter, then prove it another way.</p><div class="grid" id="doorGrid"></div>
-<div class="card"><h3 id="doorTitle">See Plain</h3><p id="doorText">Watch the map, then build the proof.</p></div></section>
+<section id="firstwin"><h2>Free first win</h2><div class="grid">
+<div class="card"><h3>Start free</h3><p>Coursework is free. You pay for the answer, judgment, and speed. Faster answer, higher premium.</p><a href="sovereign-university/foundations.html">Foundations →</a></div>
+<div class="card"><h3>Practice lessons</h3><p>Two minute rule, one page priority, habit stacking, find your bottleneck.</p><a href="sovereign-university/practice-lessons.html#two-minute-rule">Practice →</a></div>
+<div class="card"><h3>Course kits</h3><p>Day, evidence, and offer kits you can finish and show.</p><a href="sovereign-university/course-kits.html#evidence">Kits →</a></div>
+<div class="card"><h3>Workbooks</h3><p>Fill it in. That page is your first receipt.</p><a href="sovereign-university/workbooks.html">Workbooks →</a></div>
+</div></section>
 
-<section id="courses"><h2>18 courses. 6 schools.</h2><p>Sign in required to open coursework. Preview stays visible.</p><div class="grid" id="courseGrid"></div></section>
+<section id="doors"><h2>Eight doors. Same course.</h2>
+<p>Four ways in, four ways to prove. A design choice, not a learning style claim. Take the same course through more than one door and each pass makes a new asset.</p>
+<div class="grid" id="doorGrid"></div>
+<div class="card"><h3 id="doorTitle">See Plain</h3><p id="doorText">Watch the map, then build the proof.</p><p class="muted" id="doorProof"></p></div></section>
 
-<section id="signin" class="card"><h2>Sign in</h2><p id="authState">Preview mode. Real membership opens after Supabase publishable key and redirect setup.</p>
-<label>Email<input id="email" type="email" autocomplete="email"></label><button id="demoSignIn">Open learner preview</button></section>
+<section id="forms"><h2>Every course, same forms</h2><div class="grid">
+<div class="card"><h3>Assignment</h3><p>One real artifact per course. Work must be shown.</p></div>
+<div class="card"><h3>Takeaway + skill</h3><p>One takeaway you can say back. One named skill.</p></div>
+<div class="card"><h3>Explain it</h3><p>30 second and 2 minute scripts in your own words.</p></div>
+<div class="card"><h3>Receipt Form</h3><p>Not a quiz. Grade runs as you go. Next task is the least hard one that moves you.</p></div>
+<div class="card"><h3>Resume bullet</h3><p>Always present, never blocking. Proof becomes a bullet.</p></div>
+<div class="card"><h3>Levels</h3><p>Explorer → Builder → Practitioner → Teach Ready → Fellow capstone.</p></div>
+</div></section>
+
+<section id="courses"><h2>18 courses. 6 schools.</h2>
+<p>Sign in required to open coursework. Preview stays visible. Full catalog, pathways, and experience pages stay linked.</p>
+<p><a class="btn" href="sovereign-university/course-catalog.html">Full catalog</a> <a class="btn alt" href="sovereign-university/experience.html">Experience</a> <a class="btn alt" href="sovereign-university/pathways.html#personal-brand">Pathways</a></p>
+<div class="grid" id="courseGrid"></div>
+<h3>Wellness and day design</h3><div class="grid">
+<div class="card"><a href="sovereign-university/wellness-lessons.html#sleep-wind-down">Sleep Wind Down</a><p>Education only. No disease or treatment claims.</p></div>
+<div class="card"><a href="sovereign-university/wellness-lessons.html#five-minute-mobility">5 Minute Mobility</a><p>Small movement, daily.</p></div>
+<div class="card"><a href="planning.html#morning">Morning planning</a><p>Build your intentional day.</p></div>
+<div class="card"><a href="cpra-playbook/">CPRA playbook</a><p>Records work with receipts.</p></div>
+</div></section>
+
+<section id="studylab" class="card"><h2>Family Study Lab door</h2>
+<p>Uncle David and Yamía: After School Study Lab. One story. One lesson. Build it together. Parents and kids learn side by side, then do the builder close at home.</p>
+<p><a class="btn" href="https://www.youtube.com/@sicairosdavid">Watch on YouTube</a></p></section>
+
+<section id="signin" class="card"><h2>Sign in</h2>
+<p>Real membership lives at the membership page. Preview here stays open so you can see the doors and courses first.</p>
+<p><a class="btn" href="sovereign-university/membership/">Open membership</a> <a class="btn alt" href="login.html">Site login</a></p></section>
 
 <section id="plans"><h2>Plans</h2><div class="grid">
 <div class="card"><div class="big">Free</div><h3>Coursework</h3><p>Lessons, assignments, Receipt Form, running grade, least hard next task.</p></div>
 <div class="card"><div class="big">Answer</div><h3>Pay for judgment</h3><p>Proposal pending David picks. Faster answer, higher premium. Nothing charged here.</p></div>
 <div class="card"><div class="big">Eyes</div><h3>David review</h3><p>Proposal pending David picks. Paper checking and live presence priced separately.</p></div>
-</div><p class="muted">No cohorts yet. Pricing numbers stay proposals until David adopts them.</p></section>
+</div><p class="muted">No cohorts yet. Pricing numbers stay proposals until David adopts them. BPPE and legal review before charging.</p></section>
 
 <section id="resume" class="card"><h2>Resume builder</h2><p>Always present. Never blocking.</p>
 <label>Skill proved<input id="skill" placeholder="Built a clear evidence packet from public records"></label>
 <label>Resume bullet<textarea id="bullet" rows="3"></textarea></label>
 <button id="makeBullet">Make bullet</button> <button id="copyBullet">Copy</button></section>
 
-<section class="card"><h2>Journal. Schedule. Alignment.</h2><p>Build yourself outlets stay private by default. Copy the pattern. Add your passion. Ship proof.</p></section>
+<section class="card"><h2>Journal. Schedule. Alignment.</h2>
+<p>Build yourself outlets stay private by default. Morning activation, midday reset at noon, night consolidation. Copy the pattern. Add your passion. Ship proof.</p>
+<p><a href="planning.html">Planning</a> · <a href="credentials.html">Credentials</a> · <a href="public-files.html">Public files</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></p></section>
 </main>
 <div id="resumeBar"><span><b>Resume builder ready</b><br><small>Proof becomes a bullet.</small></span><a class="btn" href="#resume">Open</a></div>
 <script>
-var doors=[["See Plain","Watch the map, then build the proof."],["Listen First","Hear it, say it back, then write it plain."],["Read Record Write Plain","Read the source. Write what it proves."],["Build Ship Proof","Make the thing. Show the receipt."],["Talk Table","Explain it to a person. Fix the gaps."],["Know Yourself Journal","Name the pattern. Choose the next move."],["Map System","Draw what touches what. Find the bottleneck."],["Teach Back","Teach it clean. That is mastery."]];
+var doors=[["See Plain","Watch the map, then build the proof.","Proof: draw the map from memory."],
+["Listen First","Hear it, say it back, then write it plain.","Proof: 30 second voice explain it."],
+["Read Record Write Plain","Read the source. Write what it proves.","Proof: one page brief with sources."],
+["Build Ship Proof","Make the thing. Show the receipt.","Proof: shipped artifact plus receipt."],
+["Talk Table","Explain it to a person. Fix the gaps.","Proof: teach back notes."],
+["Know Yourself Journal","Name the pattern. Choose the next move.","Proof: journal entry plus one change."],
+["Map System","Draw what touches what. Find the bottleneck.","Proof: system map with one fix."],
+["Teach Back","Teach it clean. That is mastery.","Proof: lesson someone else can follow."]];
 var dg=document.getElementById('doorGrid');
-doors.forEach(function(d,i){var b=document.createElement('button');b.className='card door';b.textContent=(i+1)+'. '+d[0];b.setAttribute('aria-pressed',i===0);b.onclick=function(){document.querySelectorAll('.door').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');doorTitle.textContent=d[0];doorText.textContent=d[1]};dg.appendChild(b)});
-var courses=["Public Records to Clear Evidence","Read Write Study Systems","School Navigation for Families","Stress Skills and Journal Alignment","Publish With Proof","Resume Builder Studio","Interview and Offer Basics","Evidence Packet Studio","Meeting Records and Receipts","Family Learning Systems","Calm Leadership Basics","Community Media Proof","Career Story Studio","Systems Map Basics","Teach Back Studio","Digital Safety and Records","Money Records Basics","Fellow Capstone"];
+doors.forEach(function(d,i){var b=document.createElement('button');b.className='card door';b.textContent=(i+1)+'. '+d[0];b.setAttribute('aria-pressed',i===0);
+b.onclick=function(){document.querySelectorAll('.door').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+doorTitle.textContent=d[0];doorText.textContent=d[1];doorProof.textContent=d[2]};dg.appendChild(b)});
+doorProof.textContent=doors[0][2];
+var courses=[["Sovereign Orientation","Foundations"],["Learn With AI Without Getting Fooled","Foundations"],["Read Write Study Systems","Foundations"],
+["Public Records to Clear Evidence","Records and Public Power"],["Read a Public Agenda","Records and Public Power"],["Meeting to Receipt","Records and Public Power"],
+["Tutoring Foundations","Education and Counseling Support"],["Family Learning Habits","Education and Counseling Support"],["School Navigation for Families","Education and Counseling Support"],
+["Intentional Day Starter","Health and Intentional Living"],["Sleep Movement Routine","Health and Intentional Living"],["Stress Skills and Journal Alignment","Health and Intentional Living"],
+["Publish With Proof","Media and Signal"],["Community Media Proof","Media and Signal"],["Career Story Studio","Media and Signal"],
+["Systems Map Basics","Systems and Automation"],["Teach Back Studio","Leadership"],["Fellow Capstone","Leadership"]];
 var cg=document.getElementById('courseGrid');
-courses.forEach(function(c){var d=document.createElement('article');d.className='card locked';d.innerHTML='<h3>'+c+'</h3><p>Assignment. Takeaway. Skill. Explain it. Resume bullet.</p><p class="muted">Sign in to open.</p>';cg.appendChild(d)});
-demoSignIn.onclick=function(){authState.textContent='Learner preview open for '+(email.value||'you')+'. Courses unlock in preview.';document.querySelectorAll('.locked').forEach(function(x){x.classList.remove('locked')})};
+courses.forEach(function(c){var d=document.createElement('article');d.className='card locked';
+d.innerHTML='<h3>'+c[0]+'</h3><p class="muted">'+c[1]+'</p><p>Assignment. Takeaway. Skill. Explain it. Resume bullet.</p><p><a href="sovereign-university/course-catalog.html">Catalog</a> · <a href="sovereign-university/membership/">Sign in to open</a></p>';cg.appendChild(d)});
 makeBullet.onclick=function(){bullet.value='Proved skill: '+(skill.value||'built clear proof from source records')+'. Explained it plain and shipped the receipt.'};
 copyBullet.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(bullet.value)};
-var themes=[["civic-gold","Gold"],["valley-light","Green"],["midnight-ledger","Dark"]],ti=0;
+document.querySelectorAll('.dots button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.slide').forEach(function(s,i){s.classList.toggle('on',i==b.dataset.s)})}});
+listenBtn.onclick=function(){try{var u=new SpeechSynthesisUtterance('Sovereign Learning Lab. Learn it. Prove it. Teach it. Ship it. Pick your door, claim your free first win, and ship one receipt.');speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+var themes=[["civic-gold","Gold"],["valley-light","Green"],["midnight-ledger","Dark"],["infinite-gold","Infinite Gold"],["infinite-emerald","Infinite Emerald"]],ti=0;
 function paint(){var cur=document.documentElement.dataset.theme;ti=Math.max(0,themes.findIndex(function(x){return x[0]===cur}));themeToggle.textContent=themes[ti][1]}
-themeToggle.onclick=function(){ti=(ti+1)%3;document.documentElement.dataset.theme=themes[ti][0];localStorage.setItem('209-theme',themes[ti][0]);paint()};paint();
+themeToggle.onclick=function(){ti=(ti+1)%themes.length;document.documentElement.dataset.theme=themes[ti][0];localStorage.setItem('209-theme',themes[ti][0]);paint()};paint();
+var lenses=[["209 Media Connect","receipts over rhetoric"],["Castle Intelligence","map the system before you move"],["Atwater Castle","hyperlocal proof, neighbor first"],["DBEASTCO Elevated","energy first, then the work"],["Intentionally Us","calm words, clear next step"],["ProblemSolved","build the fix, ship the receipt"],["Working EdD","study it, prove it, teach it"]],li=0;
+lensLogo.onclick=function(){li=(li+1)%lenses.length;lensLine.innerHTML='<b>'+lenses[li][0]+' lens:</b> '+lenses[li][1]+'. One course. Eight doors. Every course ends with an assignment, a takeaway, a named skill, words to explain it, and a resume bullet.'};
 </script></body></html>
