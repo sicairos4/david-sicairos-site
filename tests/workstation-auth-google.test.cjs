@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const A=require('../assets/workstation-auth.js'),source=fs.readFileSync(require.resolve('../assets/workstation-auth.js'),'utf8');
-const home='https://sicairos4.github.io/david-sicairos-site/members/workstation.html';
+const home='https://sicairos4.github.io/david-sicairos-site/members/app.html';
 const authorization=(destination=home)=>'https://uwidjnnhdgtrpsymuhwp.supabase.co/auth/v1/authorize?provider=google&redirect_to='+encodeURIComponent(destination);
 function app(options={}){
  const ids={},calls=[],navigations=[];

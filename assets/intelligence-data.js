@@ -88,7 +88,7 @@ window.SITE_READY.then(cfg=>{list('intelRecords',cfg.records||[],(c,r)=>{c.appen
 message('recList','Recommendations require verified source data.');
 function refreshGrids(){cacheBust=Date.now();return Promise.allSettled(tasks.map(task=>task()));}
 const refreshBtn=document.getElementById('refreshAnalytics');
-if(refreshBtn)refreshBtn.addEventListener('click',()=>{refreshBtn.disabled=true;refreshBtn.textContent='Refreshing…';refreshGrids().finally(()=>{refreshBtn.disabled=false;refreshBtn.textContent='Refresh now';});});
-setInterval(()=>{if(!document.hidden)refreshGrids();},300000);
+if(refreshBtn&&typeof refreshBtn.addEventListener==='function')refreshBtn.addEventListener('click',()=>{refreshBtn.disabled=true;refreshBtn.textContent='Refreshing…';refreshGrids().finally(()=>{refreshBtn.disabled=false;refreshBtn.textContent='Refresh now';});});
+if(typeof setInterval==='function')setInterval(()=>{if(!document.hidden)refreshGrids();},300000);
 Promise.allSettled(tasks.map(task=>task()));
 })();
