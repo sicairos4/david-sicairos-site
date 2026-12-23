@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Records Updates, What Landed and What Is Coming | 209. Media Connect</title>
+<meta name="description" content="New CPRA productions received by David Sicairos, what is being indexed, and the agency clocks coming next.">
+<style>
+:root{--bg:#14171b;--panel:#1d2127;--line:#2b3138;--text:#f4f1ea;--muted:#a8b0ba;--ruby:#e0115f;--cyan:#22d3ee;--gold:#c9a227}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:24px 18px 64px}
+.brand{font:700 28px Anton,Impact,sans-serif}.brand b{color:var(--ruby)}
+h1{font:700 clamp(32px,6vw,54px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:18px 0 8px}
+h2{font:700 26px Anton,Impact,sans-serif;text-transform:uppercase;margin:36px 0 6px;color:var(--gold)}
+.kicker{color:var(--cyan);font-weight:700;letter-spacing:.14em;font-size:13px}
+.sub{color:var(--muted);max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:18px;line-height:1.3}
+.meta{color:var(--cyan);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.desc{color:var(--muted);font-size:14px;flex:1}
+.actions a{color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 12px;text-decoration:none;font-size:14px;display:inline-block}
+.actions a.primary{background:var(--ruby);border-color:var(--ruby);font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--cyan);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+td.date{white-space:nowrap;font-weight:700;color:var(--gold)}
+.big{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;min-width:150px}
+.stat b{display:block;font-size:34px;line-height:1;color:var(--gold)}
+.stat span{color:var(--muted);font-size:13px}
+footer{margin-top:36px;color:var(--muted);font-size:14px}
+a{color:var(--cyan)}
+</style></head>
+<body><main class="wrap">
+<div class="brand">209<b>.</b> <span style="font-size:16px;letter-spacing:.08em">MEDIA CONNECT</span></div>
+<p class="kicker">DAVID SICAIROS / RECORDS UPDATES</p>
+<h1>What landed. What is coming.</h1>
+<p class="sub">Every public production gets a receipt here the day it lands, then it is split and indexed by entity, person, topic, and date in the <a href="/public-files.html">Public Records Library</a>. One index, no scattered piles. Private, personnel, and redaction review material is held out and never listed by title.</p>
+<div class="big" id="stats"></div>
+
+<h2>Just landed</h2>
+<p class="sub">Received from the agency, indexing in progress. Official source links open now where the agency published them.</p>
+<div class="grid" id="landed"></div>
+
+<h2>Coming next</h2>
+<p class="sub">Agency clocks on the record. A date here is what the agency promised or what the request asked for, not a guarantee.</p>
+<table><thead><tr><th>Date</th><th>Entity</th><th>What is due</th></tr></thead><tbody id="coming"></tbody></table>
+
+<h2>How the library is organized</h2>
+<p class="sub">Entity first, because that is who owes the paper. Inside each entity: person, topic, date, source, and receipt status. Live document means the hosted copy opens now. Received, indexing means the production is in hand and being split. Official source link means the agency published it and we point straight there. Search covers indexed metadata, not full PDF text yet.</p>
+<p class="sub" id="held"></p>
+
+<footer><p><b>Built and maintained by David Sicairos.</b> <a href="/public-files.html">Public Records Library</a> · <a href="/entities.html">Every entity on the record</a> · <a href="/cpra-playbook/">CPRA Playbook</a></p>
+<p>Coverage is incomplete. No result does not prove a record does not exist.</p></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch{return null}};
+async function load(){
+ const [idx,upd]=await Promise.all([
+  fetch('data/cpra-index.json').then(r=>r.json()),
+  fetch('data/cpra-updates.json').then(r=>r.json())]);
+ $('stats').innerHTML=[
+  [idx.live_documents,'live documents open now'],
+  [idx.receipts_indexing,'new receipts indexing'],
+  [Object.keys(idx.entities).length,'entities with papers'],
+  [Object.keys(idx.topics).length,'topics indexed'],
+ ].map(([n,label])=>`<div class="stat"><b>${n}</b><span>${label}</span></div>`).join('');
+ const byId=new Map(idx.records.map(r=>[r.id,r]));
+ $('landed').innerHTML=upd.received_recently.map(id=>byId.get(id)).filter(Boolean).map(r=>`<article class="card">
+  <div class="meta">${esc(r.entity)} · ${esc(r.topic)} · ${esc(r.receipt_status)}</div>
+  <h3>${esc(r.title)}</h3>
+  <div class="desc">${esc(r.description||'')}</div>
+  <div class="desc">Received: ${esc(r.received||r.date||'')}<br>Source: ${esc(r.source||'')}</div>
+  <div class="actions">${safe(r.url)?`<a class="primary" href="${safe(r.url)}" rel="noopener">Open official source</a>`:''}
+  <a href="/public-files.html?agency=${encodeURIComponent(r.entity)}">All ${esc(r.entity)} papers</a></div>
+ </article>`).join('');
+ $('coming').innerHTML=upd.coming.map(c=>`<tr><td class="date">${esc(c.date)}</td><td><b>${esc(c.entity)}</b></td><td>${esc(c.what)}</td></tr>`).join('');
+ const h=upd.held_counts_only;
+ $('held').textContent=`Held out, counts only: ${h.needs_redaction_review.toLocaleString()} papers awaiting redaction review, ${h.held_private} private, ${h.held_personnel} personnel, ${h.not_retrieved} not yet retrieved. ${h.note}`;
+}
+load().catch(()=>{$('landed').innerHTML='<p class="sub">Updates could not load. The library still works.</p>'});
+</script></body></html>

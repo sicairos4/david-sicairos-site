@@ -1,0 +1,84 @@
+{
+ "generated": "2026-12-23",
+ "received_recently": [
+  "receipt-lausd-form700-20261222",
+  "receipt-lausd-code-20261222",
+  "receipt-lausd-cpra-ack-20261221",
+  "receipt-kern-20261223",
+  "receipt-oakland-20261223",
+  "receipt-lacoe-20261223",
+  "receipt-sdusd-20261223",
+  "receipt-scoe-20261223",
+  "receipt-aesd-20261223",
+  "receipt-fresno-unified-20261221"
+ ],
+ "coming": [
+  {
+   "date": "2026-12-29",
+   "entity": "MCOE",
+   "what": "Quevedo returns. Draft F native records and Draft G Form 700 decision after duplicate check."
+  },
+  {
+   "date": "2026-12-29",
+   "entity": "Delhi USD",
+   "what": "Search declaration asked by this date."
+  },
+  {
+   "date": "2026-12-30",
+   "entity": "AESD",
+   "what": "Remaining production expected."
+  },
+  {
+   "date": "2026-12-31",
+   "entity": "LAUSD",
+   "what": "CPRA determination expected, OGC Ctrl 0111673."
+  },
+  {
+   "date": "2026-12-31",
+   "entity": "UC Merced",
+   "what": "R001283 scope and date confirmation promised. Reissued download links for R001106 and R001157 requested Dec 22."
+  },
+  {
+   "date": "2027-01-04",
+   "entity": "MCCD / Merced College",
+   "what": "Next production batch anticipated."
+  },
+  {
+   "date": "2027-01-04",
+   "entity": "Fresno Unified",
+   "what": "Board and Superintendent Form 700 filing location answer."
+  },
+  {
+   "date": "2027-01-05",
+   "entity": "MUHSD",
+   "what": "September 3 and August 25 CPRA productions due."
+  },
+  {
+   "date": "2027-01-15",
+   "entity": "Merced County Registrar",
+   "what": "Checkpoint for canvass records and recall eligibility date in writing."
+  },
+  {
+   "date": "2027-01-19",
+   "entity": "MUHSD / City of Atwater",
+   "what": "MUHSD May 22 remainder and Atwater batch 3."
+  },
+  {
+   "date": "2027-01-28",
+   "entity": "MCOE",
+   "what": "Status date, rolling productions into February."
+  },
+  {
+   "date": "2027-02-26",
+   "entity": "Sacramento SCOE",
+   "what": "Additional response, production, or status anticipated."
+  }
+ ],
+ "held_counts_only": {
+  "needs_redaction_review": 1149,
+  "held_private": 218,
+  "held_personnel": 4,
+  "not_retrieved": 34,
+  "note": "Dec 14 staging manifest counts. Held material is never listed by title on this site. It moves to the library only after redaction review and David approval, item by item."
+ }
+}
