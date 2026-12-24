@@ -122,6 +122,32 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/a7a6xhvyc7554",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Censured Temecula school board member faces charges in bugging scandal",
+      "caption": "Censured Temecula school board member faces charges in bugging scandal\n\nThe Temecula Valley Unified School District board has censured board member Melinda Anderson and called for her immediate resignation after she was accused nearly three months ago of secretly recording board colleagues, the.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T11:48:00.000Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/a7a6xhvyc7554",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3da2kwhxfwcbb",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Decode the document in plain words.",
+      "caption": "Decode the document in plain words.\n\nA young girl was killed in a car crash on Highway 152 in Merced County on Friday morning.\n\nWho decided this, who benefits, and what is the next dated step? Say it in one clear sentence.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T11:19:00.470Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3da2kwhxfwcbb",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3tu7a63otuioa",
       "platform": "bluesky",
       "kind": "conversation",
@@ -252,30 +278,43 @@
       "origin": "public_bluesky"
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5eytc5ooc23",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "New reel from 209 Media Connect. La Finca Kill Neutral is up now. It fits the work we keep doing around Merced schools, ",
-      "caption": "New reel from 209 Media Connect. La Finca Kill Neutral is up now. It fits the work we keep doing around Merced schools, public records, and clear answers for the community. Watch it, share it with a neighbor, and tell me what records question you want asked next. Link in the first reply.",
-      "account": "@davidsicairos.bsky.social",
+      "id": "youtube-caXXXYKQ9N4",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "How We Built The Santa Show. Behind The Build.",
+      "caption": "How We Built The Santa Show. Behind The Build.\n\nRecords. Receipts. Community direction.\nhttps://209connect.com",
+      "account": "David Sicairos · YouTube",
       "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:09:28.421Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5eytc5ooc23",
-      "thumbnail": null,
-      "origin": "public_bluesky"
+      "published_at": "2026-12-24T15:26:51+00:00",
+      "url": "https://www.youtube.com/watch?v=caXXXYKQ9N4",
+      "thumbnail": "https://i4.ytimg.com/vi/caXXXYKQ9N4/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/7cgka77zmjiuw",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Ask the clarifying question first.",
-      "caption": "Ask the clarifying question first.\n\nSRI: Stoneridge Inc. filed SEC Form 8-K: Leadership Update... Quantisnow\n\nWho decided this, who benefits, and what is the next dated step? Say it in one clear sentence.",
-      "account": "@davidsicairos.bsky.social",
+      "id": "youtube-NJgmxtCRShk",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Merced 7UP Sign Ethics. Alberto and Luis. Where You At.",
+      "caption": "Merced 7UP Sign Ethics. Alberto and Luis. Where You At.\n\nRecords. Receipts. Community direction.\nhttps://209connect.com",
+      "account": "David Sicairos · YouTube",
       "brand": "David Sicairos",
-      "published_at": "2026-12-24T01:44:00.000Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/7cgka77zmjiuw",
-      "thumbnail": null,
-      "origin": "public_bluesky"
+      "published_at": "2026-12-24T15:24:29+00:00",
+      "url": "https://www.youtube.com/watch?v=NJgmxtCRShk",
+      "thumbnail": "https://i3.ytimg.com/vi/NJgmxtCRShk/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-zplw0_gqghY",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "LAUSD Form 700 Gold Standard. One Day. Full Record.",
+      "caption": "LAUSD produced Form 700 records fast and complete.\n\nRecords. Receipts. Community direction.\nhttps://209connect.com",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T15:23:11+00:00",
+      "url": "https://www.youtube.com/watch?v=zplw0_gqghY",
+      "thumbnail": "https://i3.ytimg.com/vi/zplw0_gqghY/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
       "id": "youtube-N4JnrkLO8v0",
@@ -419,70 +458,18 @@
       "url": "https://www.youtube.com/watch?v=EEdU1rtnkzU",
       "thumbnail": "https://i2.ytimg.com/vi/EEdU1rtnkzU/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-8FGMFZEziCg",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Kill Neutral La Finca Merced Your Money Is A Vote",
-      "caption": "Rafael Macias shared pro Trump content in public. That share is the receipt. David says he does not eat there and will call you out if you do. Equality is where you spend. Comment on the Facebook reel https://facebook.com/reel/2075390249843338/ and name the next one with proof. Survey and records https://209connect.com",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:20:07+00:00",
-      "url": "https://www.youtube.com/watch?v=8FGMFZEziCg",
-      "thumbnail": "https://i1.ytimg.com/vi/8FGMFZEziCg/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-JVrgBb0opnU",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Atwater Receipts Creighton Castle Hotel TCP Ferrari Ranch",
-      "caption": "Atwater Receipts: Creighton Castle Hotel, TCP, and Ferrari Ranch.\n\nVERIFIED SPINE: This explainer follows the documented receipts and records shown in the video, in order.\n\nTHEORY (LABELED): Any interpretation connecting those receipts is labeled as theory in the video. It is not presented as verified fact.\n\nQUESTIONS: The open questions raised by the receipts are labeled as questions for the record to answer.\n\nPlease comment on the Facebook reel, not on YouTube, so the discussion stays in one place.\n\n@sicairosdavid",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-23T23:07:32+00:00",
-      "url": "https://www.youtube.com/watch?v=JVrgBb0opnU",
-      "thumbnail": "https://i3.ytimg.com/vi/JVrgBb0opnU/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-U12BGBREyWc",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Uncle David and Yamia Study Lab The Lost Flashlight Voice Lock",
-      "caption": "Join Uncle David and Yamia on a Study Lab journey in The Lost Flashlight Voice Lock. Chip and Aria learn that going faster is not always safer, and that finding your center helps you stay safe. The lesson: slow down, retrace your steps, and solve one step at a time.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-23T23:07:06+00:00",
-      "url": "https://www.youtube.com/watch?v=U12BGBREyWc",
-      "thumbnail": "https://i2.ytimg.com/vi/U12BGBREyWc/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-IybiD53xSK0",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Uncle David and Yamia Study Lab Pass the Ball Voice Lock",
-      "caption": "Join Uncle David and Yamia in the Study Lab on a Pass the Ball journey with Chip and Aria. Learn to move faster, find your center, stay safe, and pass the ball so the whole team can win.\n\nThis Education lesson is made for kids and is part of the Study Lab playlist.\n\nAI disclosure: This video was created with AI assistance, including AI-generated or AI-altered content.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-23T23:06:50+00:00",
-      "url": "https://www.youtube.com/watch?v=IybiD53xSK0",
-      "thumbnail": "https://i2.ytimg.com/vi/IybiD53xSK0/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-24T08:50:57.829790+00:00",
+      "collected_at": "2026-12-24T16:30:12.550674+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-24T08:50:57.988399+00:00",
-      "count": 15
+      "collected_at": "2026-12-24T16:30:12.711896+00:00",
+      "count": 14
     }
   },
   "collection_note": "Recent public source items, not a complete account archive. No posting credentials used.",
