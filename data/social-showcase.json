@@ -122,6 +122,19 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5gvz5pyn227",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Predictive history, receipts first: by Jan 31, the Ledger gets judged in public — promises dated, outcomes checked, no d",
+      "caption": "Predictive history, receipts first: by Jan 31, the Ledger gets judged in public — promises dated, outcomes checked, no defamation, just records. Audience chooses: which promise should the Ledger score first? Survey: docs.google.com/forms/d/e/1F...",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T20:24:23.357Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5gvz5pyn227",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/a7a6xhvyc7554",
       "platform": "bluesky",
       "kind": "conversation",
@@ -265,17 +278,82 @@
       "origin": "public_bluesky"
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/36qbvgkhll2sq",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Form 460 filings list 33 CrossCurrents payments totaling 52880 dollars and 73 cents for Boyenga. That record is why I sa",
-      "caption": "Form 460 filings list 33 CrossCurrents payments totaling 52880 dollars and 73 cents for Boyenga. That record is why I say recall. Open every book. Argue it on the Facebook reel. 209.",
-      "account": "@davidsicairos.bsky.social",
+      "id": "youtube-iLBKf90Cr4w",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Bare Minimum Is Sad",
+      "caption": "Bare minimum is sad. Receipts first: who decided, who benefits, next dated step?\nReceipts PDF: https://drive.google.com/file/d/11orYJcSrVr-2kndJ5UWXiHNOu50yTMdo/view?usp=drivesdk\nSurvey: https://docs.google.com/forms/d/e/1FAIpQLScTKIF73DQ3JypTW_v613xcKU32Z8AblhYmC4yVSw6qjLdyig/viewform\nFacebook reel: https://facebook.com/reel/1658008502185717/\n#209media #mercedcounty #publicrecords",
+      "account": "David Sicairos · YouTube",
       "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:30:33.997Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/36qbvgkhll2sq",
-      "thumbnail": null,
-      "origin": "public_bluesky"
+      "published_at": "2026-12-24T20:23:48+00:00",
+      "url": "https://www.youtube.com/watch?v=iLBKf90Cr4w",
+      "thumbnail": "https://i2.ytimg.com/vi/iLBKf90Cr4w/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-Oe8aT2Cel-k",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Five Corners Billboard Who Pays Who Decides",
+      "caption": "Five Corners Billboard — who pays, who decides? Full video: https://youtu.be/k9Bqo7sT-Og\nReceipts PDF: https://drive.google.com/file/d/11orYJcSrVr-2kndJ5UWXiHNOu50yTMdo/view?usp=drivesdk\nSurvey: https://docs.google.com/forms/d/e/1FAIpQLScTKIF73DQ3JypTW_v613xcKU32Z8AblhYmC4yVSw6qjLdyig/viewform\n#209media #mercedcounty #publicrecords",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T20:22:57+00:00",
+      "url": "https://www.youtube.com/watch?v=Oe8aT2Cel-k",
+      "thumbnail": "https://i4.ytimg.com/vi/Oe8aT2Cel-k/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-k9Bqo7sT-Og",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Five Corners Billboard Who Pays Who Decides",
+      "caption": "Five Corners Billboard — who pays, who decides? Receipts first, in public.\n\nReceipts PDF: https://drive.google.com/file/d/11orYJcSrVr-2kndJ5UWXiHNOu50yTMdo/view?usp=drivesdk\nSurvey: https://docs.google.com/forms/d/e/1FAIpQLScTKIF73DQ3JypTW_v613xcKU32Z8AblhYmC4yVSw6qjLdyig/viewform\n\n#209media #mercedcounty #publicrecords",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T20:21:56+00:00",
+      "url": "https://www.youtube.com/watch?v=k9Bqo7sT-Og",
+      "thumbnail": "https://i4.ytimg.com/vi/k9Bqo7sT-Og/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-vg9MmQNQwok",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Midday Briefing Motivational Psychology Journal Automation",
+      "caption": "Midday Briefing — motivational psychology, journaling, and automation. Watch now, write one clear sentence, and let the system carry the receipts.\n\nReceipts PDF: https://drive.google.com/file/d/11orYJcSrVr-2kndJ5UWXiHNOu50yTMdo/view?usp=drivesdk\nSurvey: https://docs.google.com/forms/d/e/1FAIpQLScTKIF73DQ3JypTW_v613xcKU32Z8AblhYmC4yVSw6qjLdyig/viewform\n\n#middaybriefing #psychology #journaling #automation #209media",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T20:19:06+00:00",
+      "url": "https://www.youtube.com/watch?v=vg9MmQNQwok",
+      "thumbnail": "https://i3.ytimg.com/vi/vg9MmQNQwok/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-XgrIyR2GKKA",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Creighton Raymond Educate Me Please",
+      "caption": "Creighton Raymond — educate me, please. Receipts first: who decided, who benefits, and what is the next dated step?\n\nReceipts PDF: https://drive.google.com/file/d/11orYJcSrVr-2kndJ5UWXiHNOu50yTMdo/view?usp=drivesdk\nSurvey: https://docs.google.com/forms/d/e/1FAIpQLScTKIF73DQ3JypTW_v613xcKU32Z8AblhYmC4yVSw6qjLdyig/viewform\nFacebook reel: https://facebook.com/reel/2265906997603120/\n\n#209media #mercedcounty #publicrecords",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T20:17:03+00:00",
+      "url": "https://www.youtube.com/watch?v=XgrIyR2GKKA",
+      "thumbnail": "https://i1.ytimg.com/vi/XgrIyR2GKKA/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-fBSv8TYWuaE",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Serious Work 8 Brands One System David Sicairos",
+      "caption": "Serious Work 8 Brands One System David Sicairos\n\nDec 24 2026 full video. Eight brands. One system. Serious work built with automation and agents under human direction.\n\nThis is about county accountability and state accountability and education accountability and higher education accountability. Records first. Receipts always. Community direction.\n\nTag for accountability. Luis Lara on Instagram luislaramercosupervisorelect and Alberto Velarde by name. Community please tag accountability leaders and share this record where it belongs.\n\nSupport the audit on GoFundMe https://www.gofundme.com/f/209audit\n209connect https://209connect.com\nLinktree https://linktr.ee/209global\n\nJoin the Facebook community and continue the conversation https://facebook.com/100002421465287/posts/pfbid0UGASzN5KW6yCgqDZ4fbVQEDEg78zsejdysgePhXxwSsQcdUgPVrtPhebQ7KokjQLl/\n\nSubscribe and share. Bring receipts. Ask better questions.\n\n#209media #mercedcounty #publicrecords #accountability #education",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T17:42:50+00:00",
+      "url": "https://www.youtube.com/watch?v=fBSv8TYWuaE",
+      "thumbnail": "https://i3.ytimg.com/vi/fBSv8TYWuaE/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
       "id": "youtube-caXXXYKQ9N4",
@@ -288,6 +366,19 @@
       "published_at": "2026-12-24T15:26:51+00:00",
       "url": "https://www.youtube.com/watch?v=caXXXYKQ9N4",
       "thumbnail": "https://i4.ytimg.com/vi/caXXXYKQ9N4/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-1f1A0DjQPUA",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Sovereign University. Eight Doors. One Receipt.",
+      "caption": "Sovereign University. Eight Doors. One Receipt.\n\nRecords. Receipts. Community direction.\nhttps://209connect.com",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-24T15:25:33+00:00",
+      "url": "https://www.youtube.com/watch?v=1f1A0DjQPUA",
+      "thumbnail": "https://i2.ytimg.com/vi/1f1A0DjQPUA/hqdefault.jpg",
       "origin": "public_youtube"
     },
     {
@@ -380,96 +471,18 @@
       "url": "https://www.youtube.com/watch?v=x-FjyMPsIbY",
       "thumbnail": "https://i1.ytimg.com/vi/x-FjyMPsIbY/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-xvOdd-xtfDI",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Creighton Recall Voting Manipulation Explainer",
-      "caption": "Castle land, hotel deeds, TCP water money, Ferrari Ranch, recall Lara, recall Boyenga, Back the Badge, CrossCurrents money spine, voting manipulation charges labeled proof first. Comment on the Facebook version, not here. Records https://209connect.com",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T04:27:29+00:00",
-      "url": "https://www.youtube.com/watch?v=xvOdd-xtfDI",
-      "thumbnail": "https://i1.ytimg.com/vi/xvOdd-xtfDI/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-Lkcr14McsfY",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Merced 7UP Sign Ethics Alberto Luis Explainer",
-      "caption": "The sign is lit. The paper trail still needs light. Mayor Matthew Serratto organized the fundraiser. Ryan Menke said when the Mayor calls you answer. Who owns the sign, who picked the team, what bids came in, what each professional was paid, what sponsors gave. Is it legal. Is it ethical. Alberto praise, Luis silence, reports filed. Comment on the Facebook version, not here. Records https://209connect.com",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T04:26:34+00:00",
-      "url": "https://www.youtube.com/watch?v=Lkcr14McsfY",
-      "thumbnail": "https://i1.ytimg.com/vi/Lkcr14McsfY/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-5NH8hiiqe5s",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Recall Boyenga Open The Books Richard Lopez",
-      "caption": "Form 460 records show CrossCurrents got 52880 dollars and 73 cents in 33 payments. Open the books. Recall Boyenga. Richard Lopez to replace Boyenga. Ethical leadership loudly or go. Comment on the Facebook reel https://facebook.com/reel/1116502778114044/",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:28:40+00:00",
-      "url": "https://www.youtube.com/watch?v=5NH8hiiqe5s",
-      "thumbnail": "https://i2.ytimg.com/vi/5NH8hiiqe5s/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-rnHSpdQUKno",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Vote Sicairos District 3 Ethical Leadership Loudly",
-      "caption": "Ethical leadership loudly with receipts. No neutral. No silence. Compare notes with anyone asking for your vote. Comment on the Facebook reel https://facebook.com/reel/1049828030798516/ Take the survey. Share the records.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:26:39+00:00",
-      "url": "https://www.youtube.com/watch?v=rnHSpdQUKno",
-      "thumbnail": "https://i3.ytimg.com/vi/rnHSpdQUKno/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-qPD-5zTkB_o",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Recall Lara Compare Notes District 3 Sicairos",
-      "caption": "Is Luis Lara doing enough. Am I doing more. Compare notes in public. Accountability like promised loudly or stand aside. David Sicairos to replace District 3. Comment on the Facebook reel https://facebook.com/reel/4811798019100799/",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:24:03+00:00",
-      "url": "https://www.youtube.com/watch?v=qPD-5zTkB_o",
-      "thumbnail": "https://i2.ytimg.com/vi/qPD-5zTkB_o/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-EEdU1rtnkzU",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Tag Luis Lara Creighton Castle Hotel TCP Ferrari Ranch",
-      "caption": "Castle land 2.33 acres for 14000 dollars. TCP win 63 million locked to removal. Ferrari Ranch who pays. Luis Lara look into it and answer in public. Theory stays labeled theory until records prove each link. Comment and tag Luis Lara on the Facebook reel https://facebook.com/reel/1608560217961089/",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-24T02:22:07+00:00",
-      "url": "https://www.youtube.com/watch?v=EEdU1rtnkzU",
-      "thumbnail": "https://i2.ytimg.com/vi/EEdU1rtnkzU/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-24T16:30:12.550674+00:00",
+      "collected_at": "2026-12-24T21:34:56.275340+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-24T16:30:12.711896+00:00",
-      "count": 14
+      "collected_at": "2026-12-24T21:34:56.478893+00:00",
+      "count": 15
     }
   },
   "collection_note": "Recent public source items, not a complete account archive. No posting credentials used.",
