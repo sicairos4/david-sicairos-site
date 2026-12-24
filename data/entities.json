@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-23",
- "public_papers_total": 116,
- "public_papers_on_cards": 100,
+ "public_papers_total": 374,
+ "public_papers_on_cards": 374,
  "public_unattributed": 6,
  "held_papers_total": 0,
  "held_unattributed": 0,
@@ -109,7 +109,7 @@
    "type": "University",
    "place": "Merced",
    "status": "Records request unverified in portal",
-   "public_papers": 0,
+   "public_papers": 2,
    "held_papers": 0,
    "open_requests": "1 request, unverified",
    "next_clock": "Dec 31, 2026 estimate unverified",
@@ -141,7 +141,7 @@
    "type": "City government",
    "place": "Atwater",
    "status": "Rolling, expiring links, item map owed",
-   "public_papers": 9,
+   "public_papers": 10,
    "held_papers": 0,
    "open_requests": "Request 2026-76 + Oct 30 items",
    "next_clock": "Waiting reply to Dec 19 update",
@@ -557,7 +557,7 @@
    "type": "School district",
    "place": "Oakland",
    "status": "Form 700 determination and production received Dec 23",
-   "public_papers": 1,
+   "public_papers": 37,
    "held_papers": 0,
    "open_requests": "Form 700 request open",
    "next_clock": "Indexing now",
@@ -573,7 +573,7 @@
    "type": "County superintendent",
    "place": "Bakersfield",
    "status": "Production zip received Dec 23",
-   "public_papers": 1,
+   "public_papers": 15,
    "held_papers": 0,
    "open_requests": "CPRA and Form 700 open",
    "next_clock": "Indexing now",
@@ -589,7 +589,7 @@
    "type": "School district",
    "place": "San Diego",
    "status": "Partial final production received Dec 23",
-   "public_papers": 1,
+   "public_papers": 33,
    "held_papers": 0,
    "open_requests": "FY20262027.323 and .322 open",
    "next_clock": "Filer list in about three weeks",
@@ -709,6 +709,120 @@
    "note": "Processing confirmed Dec 22, 2026.",
    "agency": "LACCD",
    "directory_link": "/public-files.html?agency=LACCD"
+  },
+  {
+   "name": "LAUSD",
+   "agency_key": "LAUSD",
+   "public_papers": 166,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "CHP",
+   "agency_key": "CHP",
+   "public_papers": 15,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "MCOE",
+   "agency_key": "MCOE",
+   "public_papers": 12,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "MUHSD",
+   "agency_key": "MUHSD",
+   "public_papers": 9,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Unattributed",
+   "agency_key": "Unattributed",
+   "public_papers": 6,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "MCCD",
+   "agency_key": "MCCD",
+   "public_papers": 5,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Kern County Board of Education",
+   "agency_key": "Kern County Board of Education",
+   "public_papers": 5,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Sacramento County Office of Education",
+   "agency_key": "Sacramento County Office of Education",
+   "public_papers": 4,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "AESD",
+   "agency_key": "AESD",
+   "public_papers": 3,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Merced PHA",
+   "agency_key": "Merced PHA",
+   "public_papers": 3,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Livingston USD",
+   "agency_key": "Livingston USD",
+   "public_papers": 3,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "LACOE",
+   "agency_key": "LACOE",
+   "public_papers": 2,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "Delhi USD",
+   "agency_key": "Delhi USD",
+   "public_papers": 2,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
+  },
+  {
+   "name": "San Diego County Office of Education",
+   "agency_key": "San Diego County Office of Education",
+   "public_papers": 1,
+   "held_papers": 0,
+   "last_verified": "2026-12-23",
+   "note": "Indexed Dec 23, 2026 CPRA production. See public-files.html and records-updates.html."
   }
- ]
+ ],
+ "live_documents": 106,
+ "receipts_indexing": 268
 }
