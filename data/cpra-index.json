@@ -1,9 +1,9 @@
 {
  "generated": "2026-12-23",
  "rule": "Public records only. Private, personnel, and redaction review material is held out and never listed by title.",
- "count": 375,
+ "count": 376,
  "live_documents": 106,
- "receipts_indexing": 269,
+ "receipts_indexing": 270,
  "entities": {
   "LAUSD": 166,
   "Oakland Unified School District": 37,
@@ -39,6 +39,21 @@
   "Property and easements": 1
  },
  "records": [
+  {
+   "id": "receipt-aesd-auto-reply-20261223-1944",
+   "entity": "Atwater Elementary School District",
+   "title": "AESD counsel offices closed December 24 and 25, automatic reply",
+   "topic": "Determination and response letters",
+   "type": "Status notice",
+   "date": "2026-12-23",
+   "received": "2026-12-23",
+   "source": "Rebecca R. Glajchen automatic reply email Dec 23, 2026 7:44 PM PT, no attachment",
+   "receipt_status": "Received, indexing",
+   "description": "Automatic reply to the new narrow CPRA request on the AESD CCSPP $11,162,500 ledger, vendors, outcomes, lawyer costs, and Form 700. District counsel offices are closed for the holiday on December 24 and December 25. No records were produced in this message.",
+   "person": null,
+   "url": null,
+   "sha256": null
+  },
   {
    "id": "receipt-fresno-auto-reply-20261223-1919",
    "entity": "Fresno Unified School District",
@@ -746,7 +761,7 @@
   },
   {
    "id": "f03f069f-729b-4e79-85e1-097702fe1789",
-   "title": "[EXTERNAL] Re: Oct 7 determination — ob…",
+   "title": "[EXTERNAL] Re: Oct 7 determination \u2014 ob\u2026",
    "entity": "MCCD",
    "person": null,
    "topic": "Determination and response letters",
@@ -757,11 +772,11 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_039_EXTERNAL-Re-Oct-7-determination-ob.eml",
    "sha256": "1e87f63cbf551c406eddcb0897615ce93dec05fef9cf87ef4bd452299b184fe8",
-   "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). File: [EXTERNAL] Re: Oct 7 determination — ob…. Record CPRA_MCCD_039."
+   "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). File: [EXTERNAL] Re: Oct 7 determination \u2014 ob\u2026. Record CPRA_MCCD_039."
   },
   {
    "id": "1bc86a8f-7a02-4356-9836-89b5b67e9079",
-   "title": "LTR to D. Sicairos re Determination Res…",
+   "title": "LTR to D. Sicairos re Determination Res\u2026",
    "entity": "MCCD",
    "person": null,
    "topic": "Determination and response letters",
@@ -772,7 +787,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_041_LTR-to-D.pdf",
    "sha256": "32611bef3d7e936487c62913c202f45eb3807964e893b932154986d2eb392472",
-   "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). 6 pages. File: LTR to D. Sicairos re Determination Res…. Record CPRA_MCCD_041."
+   "description": "Agency-redacted CPRA record from MCCD. Received 2026-10-20. Request: MCCD Sep 13, 2026 PRA request (refined). 6 pages. File: LTR to D. Sicairos re Determination Res\u2026. Record CPRA_MCCD_041."
   },
   {
    "id": "0827881f-8f74-4780-8c01-4f234a7cad8f",
@@ -847,7 +862,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_074_R009119-062926_Documents.pdf",
    "sha256": "3c0323023d7d8e3892a5a2912e192d07e68301e3953d9baca79e87452f427672",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 — Robinson). 3 pages. File: R009119-062926_Documents.pdf. Record CPRA_CHP_074."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 3 pages. File: R009119-062926_Documents.pdf. Record CPRA_CHP_074."
   },
   {
    "id": "71cacfa6-bb16-4f3b-9632-c4fd6f53d14e",
@@ -862,7 +877,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_072_R009119-062926_Documents-2.pdf",
    "sha256": "adea85c174c786b90a4d580cb3182f882d845294816088fbd3c1ae87c82370c5",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 — Robinson). 5 pages. File: R009119-062926_Documents 2.pdf. Record CPRA_CHP_072."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 5 pages. File: R009119-062926_Documents 2.pdf. Record CPRA_CHP_072."
   },
   {
    "id": "3a75af8a-8872-4442-aab9-0b494639184e",
@@ -877,7 +892,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_073_R009119-062926_Documents-3.pdf",
    "sha256": "d0c913d69a7bcaea8ce705e1313218296ec9d2b0dfc70d6e8c3b99a36482281a",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 — Robinson). 5 pages. File: R009119-062926_Documents 3.pdf. Record CPRA_CHP_073."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 5 pages. File: R009119-062926_Documents 3.pdf. Record CPRA_CHP_073."
   },
   {
    "id": "f766b886-88bf-4408-ba5a-dfb0da6e0b03",
@@ -892,7 +907,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_082_RR2---Signed.pdf",
    "sha256": "d0049bc0cbc88325e315f1efd77ce4f9b1a87f1f4c9bacf15b981e40d34ecbad",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 — Robinson). 1 pages. File: RR2 - Signed.pdf. Record CPRA_CHP_082."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-10-13. Request: R009119-062926 (Oct 13 \u2014 Robinson). 1 pages. File: RR2 - Signed.pdf. Record CPRA_CHP_082."
   },
   {
    "id": "a9d5ffae-79fa-4130-be73-eb520e2127e3",
@@ -911,7 +926,7 @@
   },
   {
    "id": "6a0edbf2-93f5-462e-8d14-29fd30ca1d1d",
-   "title": "#3 Compiled Salary Schedules(58506175.1…",
+   "title": "#3 Compiled Salary Schedules(58506175.1\u2026",
    "entity": "Livingston USD",
    "person": null,
    "topic": "CPRA production",
@@ -1526,7 +1541,7 @@
   },
   {
    "id": "22bea3e1-6fee-418c-92d1-6ac708780b9a",
-   "title": "18200-475  STATUTORY DEMAND: Comprehens…",
+   "title": "18200-475  STATUTORY DEMAND: Comprehens\u2026",
    "entity": "City of Sonora",
    "person": null,
    "topic": "CPRA production",
@@ -1537,7 +1552,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CITYOF_031_18200-475-STATUTORY-DEMAND-Comprehens.eml",
    "sha256": "52df33605d5721acad118fd88f9839a145e2b99a2efdc864892434e509f623ee",
-   "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-25. Request: Sonora 16100-914 + 18200-475 (self-arch…. File: 18200-475  STATUTORY DEMAND: Comprehens…. Record CPRA_CITYOF_031."
+   "description": "Agency-redacted CPRA record from City of Sonora. Received 2026-09-25. Request: Sonora 16100-914 + 18200-475 (self-arch\u2026. File: 18200-475  STATUTORY DEMAND: Comprehens\u2026. Record CPRA_CITYOF_031."
   },
   {
    "id": "7cc1d934-827b-45f9-8a07-4e25bda2f8df",
@@ -1762,7 +1777,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_043_LTR-to-D.-Sicairos-re-Initial-Response-to-9_13_26-Request-58365961.1.pdf",
    "sha256": "43090f953b42df39204de4fd9371c882e6af0d134def6327f7d8aab697e9767f",
-   "description": "Agency-redacted CPRA record from MCCD. Received 2026-09-23. Request: MCCD Sep 13, 2026 PRA request [AALRR-CE…. 1 pages. File: LTR to D. Sicairos re Initial Response to 9_13_26 Request(58365961.1).pdf. Record CPRA_MCCD_043."
+   "description": "Agency-redacted CPRA record from MCCD. Received 2026-09-23. Request: MCCD Sep 13, 2026 PRA request [AALRR-CE\u2026. 1 pages. File: LTR to D. Sicairos re Initial Response to 9_13_26 Request(58365961.1).pdf. Record CPRA_MCCD_043."
   },
   {
    "id": "0dc9ae59-47e9-45b1-9af0-16bf0e50c1f0",
@@ -1852,7 +1867,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_081_R009119_signed.pdf",
    "sha256": "761bc94d99170a4ceb4482be2f70c088887b5201cfd81a3bf0852fc93ac2c721",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119_signed.pdf. Record CPRA_CHP_081."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119_signed.pdf. Record CPRA_CHP_081."
   },
   {
    "id": "9e2af57c-6791-42b9-abf5-c2c6fef05660",
@@ -1867,7 +1882,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_070_R009119-062926_CAD-log.pdf",
    "sha256": "27877c05d71742ce4d873974ecc5ad6f347cd7249704464af739a26eec7a7ae4",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 6 pages. File: R009119-062926_CAD log.pdf. Record CPRA_CHP_070."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 6 pages. File: R009119-062926_CAD log.pdf. Record CPRA_CHP_070."
   },
   {
    "id": "5f8ea68c-0f0b-42d2-82d6-eb3c3c23e03f",
@@ -1882,7 +1897,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_071_R009119-062926_CHP-180.pdf",
    "sha256": "b05f97af6e2bcacbdee970ba702816010feda71188166b4397588bb49b63ee8f",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_CHP 180.pdf. Record CPRA_CHP_071."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_CHP 180.pdf. Record CPRA_CHP_071."
   },
   {
    "id": "06e0ef15-b94d-4b39-ba01-f9bdb4a2ed7f",
@@ -1897,7 +1912,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_075_R009119-062926_Form-700_Clays.pdf",
    "sha256": "e5b5cdfc5d2036fca57c33c87cbc501e04f367e98540fe51aaaa546c2e834843",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_Form 700_Clays.pdf. Record CPRA_CHP_075."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Clays.pdf. Record CPRA_CHP_075."
   },
   {
    "id": "cb7d93a1-c50c-4069-a994-eee320a8163e",
@@ -1912,7 +1927,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_076_R009119-062926_Form-700_Duryee.pdf",
    "sha256": "2f0d577f175448a4b08fd89f2735bf6aacf254d414aa7e960df44071b361aeb4",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 2 pages. File: R009119-062926_Form 700_Duryee.pdf. Record CPRA_CHP_076."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 2 pages. File: R009119-062926_Form 700_Duryee.pdf. Record CPRA_CHP_076."
   },
   {
    "id": "cc7b68a3-a14c-4eef-b03d-ad560932f757",
@@ -1927,7 +1942,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_077_R009119-062926_Form-700_Ferreira.pdf",
    "sha256": "841b73f1051e27dbb507974802e8701d2affa6bcb27e06f359c66300c9595e9c",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_Form 700_Ferreira.pdf. Record CPRA_CHP_077."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Ferreira.pdf. Record CPRA_CHP_077."
   },
   {
    "id": "5b3212cc-b296-4bcd-b98a-a05227d98950",
@@ -1942,7 +1957,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_078_R009119-062926_Form-700_Gilmore.pdf",
    "sha256": "48d1cdd7e0177f6ac41fb615380700be09ebd2e59a06f2e8cadab2bd67b65fde",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_Form 700_Gilmore.pdf. Record CPRA_CHP_078."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Gilmore.pdf. Record CPRA_CHP_078."
   },
   {
    "id": "3ded47d1-01aa-4a9b-8711-5c1eb789db77",
@@ -1957,7 +1972,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_079_R009119-062926_Form-700_Troxell.pdf",
    "sha256": "f8e228472f8e0647475de41647c7816b08c2c0c7e033bb1c42854a1b189c5014",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_Form 700_Troxell.pdf. Record CPRA_CHP_079."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_Form 700_Troxell.pdf. Record CPRA_CHP_079."
   },
   {
    "id": "3d546dcf-e675-4411-b848-3a5d0e07ec38",
@@ -1972,7 +1987,7 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_CHP_080_R009119-062926_TSA-Signature-page.pdf",
    "sha256": "5db7b59c1d751ec107d4e47a4da16b0253d7b848d253e89b1f5a404e155d364f",
-   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 — Branaman). 1 pages. File: R009119-062926_TSA Signature page.pdf. Record CPRA_CHP_080."
+   "description": "Agency-redacted CPRA record from CHP. Received 2026-09-11. Request: R009119-062926 (Sep 11 \u2014 Branaman). 1 pages. File: R009119-062926_TSA Signature page.pdf. Record CPRA_CHP_080."
   },
   {
    "id": "12d737a2-21bf-405d-b566-69b0dab26e15",
@@ -4571,7 +4586,7 @@
   },
   {
    "id": "1820317b-701e-4cb9-a2e5-d248e6af86f6",
-   "title": "Atwater-Merced Veterinary Property Management LLC — acquisition and leaseback",
+   "title": "Atwater-Merced Veterinary Property Management LLC \u2014 acquisition and leaseback",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4586,7 +4601,7 @@
   },
   {
    "id": "868a9397-04a7-4bbb-801e-739dcbbeb3d5",
-   "title": "Caltrans and Merced County — AME cooperative agreement routing sheet, page-one excerpt",
+   "title": "Caltrans and Merced County \u2014 AME cooperative agreement routing sheet, page-one excerpt",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4601,7 +4616,7 @@
   },
   {
    "id": "ecd8fed6-7569-4eda-bc28-f3d86276acf0",
-   "title": "Determination Response to 9_13_26 Publi…",
+   "title": "Determination Response to 9_13_26 Publi\u2026",
    "entity": "MCCD",
    "person": null,
    "topic": "Determination and response letters",
@@ -4612,11 +4627,11 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_040_Determination-Response-to-9_13_26-Publi.eml",
    "sha256": "208b421cb6bb0216baf4b0f94eca341f5b21caf83e0db79f4e3ff78188872e28",
-   "description": "Agency-redacted CPRA record from MCCD. File: Determination Response to 9_13_26 Publi…. Record CPRA_MCCD_040."
+   "description": "Agency-redacted CPRA record from MCCD. File: Determination Response to 9_13_26 Publi\u2026. Record CPRA_MCCD_040."
   },
   {
    "id": "a3a0ac93-a596-4af5-823b-2f049d7a9ebe",
-   "title": "DPW file 274-189 — Brad Kessler Welding service agreement",
+   "title": "DPW file 274-189 \u2014 Brad Kessler Welding service agreement",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4631,7 +4646,7 @@
   },
   {
    "id": "f8b22c9a-2397-4ec3-8415-c7008c72a20b",
-   "title": "Ferrari and Digiovanni trustees — AME acquisition agenda, page-one excerpt",
+   "title": "Ferrari and Digiovanni trustees \u2014 AME acquisition agenda, page-one excerpt",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4676,7 +4691,7 @@
   },
   {
    "id": "d9433059-8af4-44e6-a461-81cd658acdf6",
-   "title": "Lincoln White Crane LTD — PG&E electric-line easement, DPW 300-1033",
+   "title": "Lincoln White Crane LTD \u2014 PG&E electric-line easement, DPW 300-1033",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4691,7 +4706,7 @@
   },
   {
    "id": "12a18c4d-f707-40eb-9ce3-98b742799333",
-   "title": "LTR to D. Sicairos re Determination Res…",
+   "title": "LTR to D. Sicairos re Determination Res\u2026",
    "entity": "MCCD",
    "person": null,
    "topic": "Determination and response letters",
@@ -4702,11 +4717,11 @@
    "receipt_status": "Live document",
    "url": "https://pub-6a08461308c541b6aefc5a82e658480c.r2.dev/cpra/CPRA_MCCD_042_LTR-to-D.pdf",
    "sha256": "7fa3dbe97aaa967383f9d62e3610a5b63a31dc01cfc58bbc6004f9ead4f235d6",
-   "description": "Agency-redacted CPRA record from MCCD. 6 pages. File: LTR to D. Sicairos re Determination Res…. Record CPRA_MCCD_042."
+   "description": "Agency-redacted CPRA record from MCCD. 6 pages. File: LTR to D. Sicairos re Determination Res\u2026. Record CPRA_MCCD_042."
   },
   {
    "id": "5905460a-88bc-4653-9d9e-4f09842e0147",
-   "title": "MCAG and Merced County — Atwater-Merced Expressway reimbursement agreement and amendment",
+   "title": "MCAG and Merced County \u2014 Atwater-Merced Expressway reimbursement agreement and amendment",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4721,7 +4736,7 @@
   },
   {
    "id": "86d83644-d484-4f9e-81cb-56878534c1dd",
-   "title": "Noah and Lorna Williams — AME acquisition packet, alternate scan",
+   "title": "Noah and Lorna Williams \u2014 AME acquisition packet, alternate scan",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
@@ -4736,7 +4751,7 @@
   },
   {
    "id": "ca9f8317-04f8-48c8-8f8c-db165f0d572e",
-   "title": "Noah and Lorna Williams — AME acquisition packet, DPW 300-989",
+   "title": "Noah and Lorna Williams \u2014 AME acquisition packet, DPW 300-989",
    "entity": "County of Merced",
    "person": null,
    "topic": "Vendor money and contracts",
