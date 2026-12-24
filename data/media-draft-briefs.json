@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-24T03:39:44.251179+00:00",
+  "generated_at": "2026-12-24T11:53:47.320122+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:N4JnrkLO8v0",
+      "source_url": "https://www.youtube.com/watch?v=N4JnrkLO8v0",
+      "title": "Dec 24 first post records and receipts",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:5MaWu1wj8Ao",
+      "source_url": "https://www.youtube.com/watch?v=5MaWu1wj8Ao",
+      "title": "Four Nights. What I Built In Four Nights.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:uOtepAZSMaw",
+      "source_url": "https://www.youtube.com/watch?v=uOtepAZSMaw",
+      "title": "Four Nights. AI Built The Conditions To Build Itself.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:w0F5Hwh3mXQ",
+      "source_url": "https://www.youtube.com/watch?v=w0F5Hwh3mXQ",
+      "title": "Creighton Recall Voting Manipulation Explainer Vision Deck",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:x-FjyMPsIbY",
+      "source_url": "https://www.youtube.com/watch?v=x-FjyMPsIbY",
+      "title": "Merced 7UP Sign Ethics Alberto Luis Explainer Vision Deck",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:xvOdd-xtfDI",
+      "source_url": "https://www.youtube.com/watch?v=xvOdd-xtfDI",
+      "title": "Creighton Recall Voting Manipulation Explainer",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Lkcr14McsfY",
+      "source_url": "https://www.youtube.com/watch?v=Lkcr14McsfY",
+      "title": "Merced 7UP Sign Ethics Alberto Luis Explainer",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:5NH8hiiqe5s",
+      "source_url": "https://www.youtube.com/watch?v=5NH8hiiqe5s",
+      "title": "Recall Boyenga Open The Books Richard Lopez",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:rnHSpdQUKno",
+      "source_url": "https://www.youtube.com/watch?v=rnHSpdQUKno",
+      "title": "Vote Sicairos District 3 Ethical Leadership Loudly",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:qPD-5zTkB_o",
+      "source_url": "https://www.youtube.com/watch?v=qPD-5zTkB_o",
+      "title": "Recall Lara Compare Notes District 3 Sicairos",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:EEdU1rtnkzU",
+      "source_url": "https://www.youtube.com/watch?v=EEdU1rtnkzU",
+      "title": "Tag Luis Lara Creighton Castle Hotel TCP Ferrari Ranch",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:8FGMFZEziCg",
+      "source_url": "https://www.youtube.com/watch?v=8FGMFZEziCg",
+      "title": "Kill Neutral La Finca Merced Your Money Is A Vote",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:JVrgBb0opnU",
       "source_url": "https://www.youtube.com/watch?v=JVrgBb0opnU",
@@ -195,90 +279,6 @@
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
       "source_url": "https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
       "title": "Frustrations are unsolved problems. Silence answers too.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:uDkhJn2CW6E",
-      "source_url": "https://www.youtube.com/watch?v=uDkhJn2CW6E",
-      "title": "Seven Submitted Five To Go",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:zD85VF-RSCU",
-      "source_url": "https://www.youtube.com/watch?v=zD85VF-RSCU",
-      "title": "Two Day Receipt Clock",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:LyOz15ZvIhM",
-      "source_url": "https://www.youtube.com/watch?v=LyOz15ZvIhM",
-      "title": "Where Campaign Money Went",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:_I4A8g9qBQk",
-      "source_url": "https://www.youtube.com/watch?v=_I4A8g9qBQk",
-      "title": "987 Votes Decided County",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
-      "source_url": "https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
-      "title": "The board knows. Peterson knows the board knows.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8smZZJuf0fs",
-      "source_url": "https://www.youtube.com/watch?v=8smZZJuf0fs",
-      "title": "Chip: When a Lawsuit Starts Moving Like a Game",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:rW2QntkczU8",
-      "source_url": "https://www.youtube.com/watch?v=rW2QntkczU8",
-      "title": "11 Emails for Bare Minimum Court Support",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Vk15ZNvJ3fo",
-      "source_url": "https://www.youtube.com/watch?v=Vk15ZNvJ3fo",
-      "title": "The Room Was Half Empty | The Smaller Half",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:WFHb6vvxEFs",
-      "source_url": "https://www.youtube.com/watch?v=WFHb6vvxEFs",
-      "title": "Pick The Bill To Score | Becerra First 100 Days",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:eURC8TSW9VM",
-      "source_url": "https://www.youtube.com/watch?v=eURC8TSW9VM",
-      "title": "Freeze The Prediction | Game Theory Scored",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:EWDNt3tYI_I",
-      "source_url": "https://www.youtube.com/watch?v=EWDNt3tYI_I",
-      "title": "Prediction Versus Actual: How a Newsroom Learns",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:L_oH9mlO86I",
-      "source_url": "https://www.youtube.com/watch?v=L_oH9mlO86I",
-      "title": "Two Clocks | 209 Record",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
