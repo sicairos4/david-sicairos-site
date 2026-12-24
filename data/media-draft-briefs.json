@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-24T19:11:06.549138+00:00",
+  "generated_at": "2026-12-24T23:44:18.477805+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:iLBKf90Cr4w",
+      "source_url": "https://www.youtube.com/watch?v=iLBKf90Cr4w",
+      "title": "Bare Minimum Is Sad",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Oe8aT2Cel-k",
+      "source_url": "https://www.youtube.com/watch?v=Oe8aT2Cel-k",
+      "title": "Five Corners Billboard Who Pays Who Decides",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:k9Bqo7sT-Og",
+      "source_url": "https://www.youtube.com/watch?v=k9Bqo7sT-Og",
+      "title": "Five Corners Billboard Who Pays Who Decides",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:vg9MmQNQwok",
+      "source_url": "https://www.youtube.com/watch?v=vg9MmQNQwok",
+      "title": "Midday Briefing Motivational Psychology Journal Automation",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:XgrIyR2GKKA",
+      "source_url": "https://www.youtube.com/watch?v=XgrIyR2GKKA",
+      "title": "Creighton Raymond Educate Me Please",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:fBSv8TYWuaE",
       "source_url": "https://www.youtube.com/watch?v=fBSv8TYWuaE",
@@ -244,41 +279,6 @@
       "source_id": "youtube:LlhUtRDDANg",
       "source_url": "https://www.youtube.com/watch?v=LlhUtRDDANg",
       "title": "Illegally Fired. A 209 Investigative Documentary",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:YpVztICxhHM",
-      "source_url": "https://www.youtube.com/watch?v=YpVztICxhHM",
-      "title": "Illegally Fired. My allegation. The court decides the record.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:btlWnzclDW4",
-      "source_url": "https://www.youtube.com/watch?v=btlWnzclDW4",
-      "title": "Illegally Fired. A 209 Investigative Documentary",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:pAKZHCxdLiQ",
-      "source_url": "https://www.youtube.com/watch?v=pAKZHCxdLiQ",
-      "title": "Illegally Fired. My allegation. The court decides the record.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
-      "source_url": "https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
-      "title": "Still listening: read the pamphlet, answer the survey",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
-      "source_url": "https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
-      "title": "Early Morning Builders Keep Receipts",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
