@@ -40,14 +40,14 @@ table{width:100%;border-collapse:collapse}td,th{border:1px solid var(--line);pad
 <label for="password">Password</label><input id="password" type="password" placeholder="Your password" autocomplete="current-password">
 <label for="displayName">Your name, for your resume and certificates</label><input id="displayName" placeholder="Full name">
 <p><button class="btn" id="signInBtn">Sign in and open my courses</button>
-<button class="btn ghost" id="demoBtn">Use local demo sign in</button></p>
-<p class="small" id="authMsg">Local demo sign in works right now on this device. Real member accounts turn on when the Supabase publishable key is added in the config block in this file.</p>
+<button class="btn ghost" id="demoBtn">Use demo sign in on this device</button></p>
+<p class="small" id="authMsg">Demo sign in works on this device only, so you can try the full school now. Real member accounts are not open yet. Nothing is charged.</p>
 </div>
 <aside class="card side"><h3>Your resume builder is waiting</h3>
 <p>Every finished assignment becomes a skill and a resume bullet. Sign in, finish work, tap add to resume, and your proof stacks up in one place, ready when you need it.</p>
 <p class="small">No degree claim. No job guarantee. Just work you can show.</p></aside></div>
 <h2>Course catalog preview, locked</h2><div class="grid" id="lockedCatalog"></div>
-<div class="notice"><strong>Plain disclosure:</strong> Sovereign University is an independent learning program. It is not accredited. Certificates document completed Sovereign coursework and portfolio evidence. They are not degrees and do not guarantee employment, licensure, or transfer credit. Legal review, including California BPPE review, comes before charging learners.</div>
+<div class="notice"><strong>How grading and the game work:</strong> 18 courses × 8 doors = 144 paths. XP for proof only, never for watching, clicks or spend. Receipt Form, not a quiz. Instant receipt, disclosed AI formative grading, human final stamp, free human appeal. Running grade and ring stay visible. David human grading is a proposal only, $350 paper check and $500 standalone, nothing charged, BPPE and legal review before charging. Locked means signed in so credit is yours, not a paywall.</div><div class="notice"><strong>Plain disclosure:</strong> Sovereign University is an independent learning program. It is not accredited. Certificates document completed Sovereign coursework and portfolio evidence. They are not degrees and do not guarantee employment, licensure, or transfer credit. Legal review, including California BPPE review, comes before charging learners.</div>
 </section>
 
 <!-- APP -->
@@ -211,7 +211,7 @@ function nextStep(){for(const c of COURSES){if(!(S.submissions[c.id]&&S.submissi
 /* ---------- Auth ---------- */
 async function signIn(){
   const email=$("email").value.trim(),password=$("password").value,name=$("displayName").value.trim();
-  if(SUPABASE_CONFIG.publishableKey.includes("PASTE_")){$("authMsg").textContent="Real Supabase sign in needs the publishable key pasted into the config block. Use local demo sign in to work right now.";return}
+  if(SUPABASE_CONFIG.publishableKey.includes("PASTE_")){$("authMsg").textContent="Real member accounts are not open yet. Use demo sign in on this device to work right now. Nothing is charged.";return}
   try{
     const r=await fetch(SUPABASE_CONFIG.url+"/auth/v1/token?grant_type=password",{method:"POST",headers:{"apikey":SUPABASE_CONFIG.publishableKey,"Content-Type":"application/json"},body:JSON.stringify({email,password})});
     const d=await r.json();if(!r.ok)throw new Error(d.error_description||d.msg||"Sign in failed");
