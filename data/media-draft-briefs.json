@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-25T06:55:23.810687+00:00",
+  "generated_at": "2026-12-25T15:06:34.189856+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:3dJ6Z_b0mSw",
+      "source_url": "https://www.youtube.com/watch?v=3dJ6Z_b0mSw",
+      "title": "Christmas Eve Night Warmth Records And Tomorrow Ready",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:x4U_0cdmizE",
+      "source_url": "https://www.youtube.com/watch?v=x4U_0cdmizE",
+      "title": "Christmas Morning Startup Wake Up Calm And Choose One Win",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:IWEdiqx-f8k",
+      "source_url": "https://www.youtube.com/watch?v=IWEdiqx-f8k",
+      "title": "Christmas Morning Startup Wake Up Calm And Choose One Win",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Y2QWx4EN8B8",
+      "source_url": "https://www.youtube.com/watch?v=Y2QWx4EN8B8",
+      "title": "Midday Reset Rest On Purpose And Choose One Outcome",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Q1lx1nhHdlA",
+      "source_url": "https://www.youtube.com/watch?v=Q1lx1nhHdlA",
+      "title": "David Teaches Himself Building Live: The Post First System",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/phase-three-is-moving",
       "source_url": "https://209connect.beehiiv.com/p/phase-three-is-moving",
@@ -244,41 +279,6 @@
       "source_id": "youtube:j_LMQguEVSw",
       "source_url": "https://www.youtube.com/watch?v=j_LMQguEVSw",
       "title": "Ruben and David Adventures — Yamía Pink Bows Correction | Build & Rebuild Journey",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:JWVuZX-GvI4",
-      "source_url": "https://www.youtube.com/watch?v=JWVuZX-GvI4",
-      "title": "Ruben and David Adventures — Animated Cartoon Preview We Chose | Build & Rebuild Journey",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:K6iM7QEMJdc",
-      "source_url": "https://www.youtube.com/watch?v=K6iM7QEMJdc",
-      "title": "Ruben and David Adventures — The Realistic Preview We Rejected | Build & Rebuild Journey",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:n3SyDZscXDs",
-      "source_url": "https://www.youtube.com/watch?v=n3SyDZscXDs",
-      "title": "How We Built The Santa Show Explainer V2",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:3KRWj__MRwA",
-      "source_url": "https://www.youtube.com/watch?v=3KRWj__MRwA",
-      "title": "How We Built The Santa Show Making Of",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:vfA5ATItcsk",
-      "source_url": "https://www.youtube.com/watch?v=vfA5ATItcsk",
-      "title": "Uncle David Asks Santa",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
