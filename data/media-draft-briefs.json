@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-24T23:44:18.477805+00:00",
+  "generated_at": "2026-12-25T06:55:23.810687+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/phase-three-is-moving",
+      "source_url": "https://209connect.beehiiv.com/p/phase-three-is-moving",
+      "title": "Phase three is moving",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:iLBKf90Cr4w",
       "source_url": "https://www.youtube.com/watch?v=iLBKf90Cr4w",
@@ -272,13 +279,6 @@
       "source_id": "youtube:vfA5ATItcsk",
       "source_url": "https://www.youtube.com/watch?v=vfA5ATItcsk",
       "title": "Uncle David Asks Santa",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:LlhUtRDDANg",
-      "source_url": "https://www.youtube.com/watch?v=LlhUtRDDANg",
-      "title": "Illegally Fired. A 209 Investigative Documentary",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
