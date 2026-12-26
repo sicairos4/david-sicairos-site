@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-26T07:50:27.569759+00:00",
+  "generated_at": "2026-12-26T15:12:08.600156+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/the-question-is-open-what-opportunity-should-every-teenager-experience",
+      "source_url": "https://209connect.beehiiv.com/p/the-question-is-open-what-opportunity-should-every-teenager-experience",
+      "title": "The question is open. What opportunity should every teenager experience?",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:Z625SOe00aA",
       "source_url": "https://www.youtube.com/watch?v=Z625SOe00aA",
@@ -272,13 +279,6 @@
       "source_id": "youtube:8FGMFZEziCg",
       "source_url": "https://www.youtube.com/watch?v=8FGMFZEziCg",
       "title": "Kill Neutral La Finca Merced Your Money Is A Vote",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:JVrgBb0opnU",
-      "source_url": "https://www.youtube.com/watch?v=JVrgBb0opnU",
-      "title": "Atwater Receipts Creighton Castle Hotel TCP Ferrari Ranch",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
