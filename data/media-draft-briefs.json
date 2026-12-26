@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-26T19:39:46.511852+00:00",
+  "generated_at": "2026-12-26T23:57:58.511340+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:BwKopr_V68k",
+      "source_url": "https://www.youtube.com/watch?v=BwKopr_V68k",
+      "title": "Who authorized the AETA endorsement?",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:QDmRMO0scHw",
+      "source_url": "https://www.youtube.com/watch?v=QDmRMO0scHw",
+      "title": "Endorsement real. Logo not authorized.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:giQw4sNH1rg",
+      "source_url": "https://www.youtube.com/watch?v=giQw4sNH1rg",
+      "title": "The endorsement was real. The logo was not authorized.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:H2qreYExpPA",
+      "source_url": "https://www.youtube.com/watch?v=H2qreYExpPA",
+      "title": "Transition. Living The Dream",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:JcugxtkWJMw",
+      "source_url": "https://www.youtube.com/watch?v=JcugxtkWJMw",
+      "title": "Midday Dec 26 2026 Organized Work Done Motivation Meditation Journal",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:9DlTjvoJZkA",
       "source_url": "https://www.youtube.com/watch?v=9DlTjvoJZkA",
@@ -244,41 +279,6 @@
       "source_id": "youtube:w0F5Hwh3mXQ",
       "source_url": "https://www.youtube.com/watch?v=w0F5Hwh3mXQ",
       "title": "Creighton Recall Voting Manipulation Explainer Vision Deck",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:x-FjyMPsIbY",
-      "source_url": "https://www.youtube.com/watch?v=x-FjyMPsIbY",
-      "title": "Merced 7UP Sign Ethics Alberto Luis Explainer Vision Deck",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:xvOdd-xtfDI",
-      "source_url": "https://www.youtube.com/watch?v=xvOdd-xtfDI",
-      "title": "Creighton Recall Voting Manipulation Explainer",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Lkcr14McsfY",
-      "source_url": "https://www.youtube.com/watch?v=Lkcr14McsfY",
-      "title": "Merced 7UP Sign Ethics Alberto Luis Explainer",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:5NH8hiiqe5s",
-      "source_url": "https://www.youtube.com/watch?v=5NH8hiiqe5s",
-      "title": "Recall Boyenga Open The Books Richard Lopez",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:rnHSpdQUKno",
-      "source_url": "https://www.youtube.com/watch?v=rnHSpdQUKno",
-      "title": "Vote Sicairos District 3 Ethical Leadership Loudly",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
