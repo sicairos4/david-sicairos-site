@@ -122,6 +122,32 @@
       "caption_is_excerpt": true
     },
     {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5oj5zfxnx2e",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "209 steer check for today. We are building a Mexican history engine with my dad and his father at the center. Records fi",
+      "caption": "209 steer check for today. We are building a Mexican history engine with my dad and his father at the center. Records first. Family voice first. Consent first.\n\nWhat town or surname should we research first, and what receipt would prove it? Comments open.",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-27T20:55:45.401Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5oj5zfxnx2e",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5o4i7lunk23",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Building live today at 209 Media Connect. Receipts first, survey next: who opened a door for you — a mentor, a teacher, ",
+      "caption": "Building live today at 209 Media Connect. Receipts first, survey next: who opened a door for you — a mentor, a teacher, a neighbor? Name them.\n\nSurvey for helpers and mentors: docs.google.com/forms/d/e/1F...",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-27T17:08:49.254Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5o4i7lunk23",
+      "thumbnail": null,
+      "origin": "public_bluesky"
+    },
+    {
       "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/5ursywxvv72rt",
       "platform": "bluesky",
       "kind": "conversation",
@@ -252,30 +278,17 @@
       "origin": "public_bluesky"
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5ngdsi4uk2w",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "200 receipts. 💪",
-      "caption": "200 receipts. 💪\nStrong Latina women — scientists, designers, authors, musicians, therapists, chefs, teachers, founders, creators — building in public with discipline.\nIcebreaker #18: what are you building next, mujeres? Drop it below. 👇",
-      "account": "@davidsicairos.bsky.social",
+      "id": "youtube-8VawI5bA95o",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Illegally Fired. 13 pages. Read it yourself. (Teaser 3) #Shorts",
+      "caption": "Illegally Fired. 13 pages. Read it yourself. (Teaser 3)\n\nFull explainer: https://youtu.be/hmtgxnA3kD0\n\nThe statements in the complaint are allegations. They are not findings, and they are not a verdict. The court decides.\n\nRedacted complaint: [REDACTED COMPLAINT LINK TO BE ADDED]\nSurvey: [SURVEY LINK TO BE ADDED]\nGoFundMe: [GOFUNDME LINK TO BE ADDED]\n\nNo private information is included here. Please do not post private information in the comments. Comments are open.",
+      "account": "David Sicairos · YouTube",
       "brand": "David Sicairos",
-      "published_at": "2026-12-27T10:32:38.963Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5ngdsi4uk2w",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5ngbawabc2b",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Icebreaker #17 🍎",
-      "caption": "Icebreaker #17 🍎\nLatina teachers: what's the lesson your students taught YOU this year?\nThe classroom receipts go both ways. 👇",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-27T10:31:13.442Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5ngbawabc2b",
-      "thumbnail": null,
-      "origin": "public_bluesky"
+      "published_at": "2026-12-27T16:45:20+00:00",
+      "url": "https://www.youtube.com/watch?v=8VawI5bA95o",
+      "thumbnail": "https://i1.ytimg.com/vi/8VawI5bA95o/hqdefault.jpg",
+      "origin": "public_youtube"
     },
     {
       "id": "youtube-t_kugQdP6bU",
@@ -458,30 +471,17 @@
       "url": "https://www.youtube.com/watch?v=erNtPUINpYg",
       "thumbnail": "https://i2.ytimg.com/vi/erNtPUINpYg/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-Z625SOe00aA",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Uncle David Feelings Ethics",
-      "caption": "Uncle David Feelings Ethics — a family moment about feelings, ethics, learning, and gratitude.\n\nJoin Uncle David as we talk about understanding our feelings, making kind and ethical choices, and learning together as a family. A reminder to listen, care for others, and be thankful along the way.\n\nThanks for watching! Share in the comments: how do you help others feel heard and make good choices?",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-25T18:25:31+00:00",
-      "url": "https://www.youtube.com/watch?v=Z625SOe00aA",
-      "thumbnail": "https://i3.ytimg.com/vi/Z625SOe00aA/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2026-12-27T16:39:48.969604+00:00",
+      "collected_at": "2026-12-27T21:02:27.782194+00:00",
       "count": 12
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-27T16:39:49.214320+00:00",
+      "collected_at": "2026-12-27T21:02:28.869909+00:00",
       "count": 15
     }
   },
