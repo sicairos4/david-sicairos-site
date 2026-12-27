@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-27T19:04:33.992419+00:00",
+  "generated_at": "2026-12-27T23:12:03.848534+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:7NDhBVZFG3Y",
+      "source_url": "https://www.youtube.com/watch?v=7NDhBVZFG3Y",
+      "title": "Build The Asset You Needed Today | Motivational Psychology Blueprint",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:8VawI5bA95o",
       "source_url": "https://www.youtube.com/watch?v=8VawI5bA95o",
@@ -272,13 +279,6 @@
       "source_id": "youtube:k9Bqo7sT-Og",
       "source_url": "https://www.youtube.com/watch?v=k9Bqo7sT-Og",
       "title": "Five Corners Billboard Who Pays Who Decides",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:vg9MmQNQwok",
-      "source_url": "https://www.youtube.com/watch?v=vg9MmQNQwok",
-      "title": "Midday Briefing Motivational Psychology Journal Automation",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
