@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-27T06:25:25.051810+00:00",
+  "generated_at": "2026-12-27T13:53:42.575627+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/dec-27-at-209connect-selector-intelligence-in-a-bottle",
+      "source_url": "https://209connect.beehiiv.com/p/dec-27-at-209connect-selector-intelligence-in-a-bottle",
+      "title": "Dec 27 at 209connect: Selector Intelligence in a Bottle",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/sunday-dec-27-two-lanes-from-winton",
+      "source_url": "https://209connect.beehiiv.com/p/sunday-dec-27-two-lanes-from-winton",
+      "title": "Sunday Dec. 27: Two Lanes From Winton",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:CIYB6UB9xQ0",
+      "source_url": "https://www.youtube.com/watch?v=CIYB6UB9xQ0",
+      "title": "Night Closeout",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "beehiiv:https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
       "source_url": "https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
@@ -258,27 +279,6 @@
       "source_id": "youtube:zplw0_gqghY",
       "source_url": "https://www.youtube.com/watch?v=zplw0_gqghY",
       "title": "LAUSD Form 700 Gold Standard. One Day. Full Record.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:N4JnrkLO8v0",
-      "source_url": "https://www.youtube.com/watch?v=N4JnrkLO8v0",
-      "title": "Dec 24 first post records and receipts",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:5MaWu1wj8Ao",
-      "source_url": "https://www.youtube.com/watch?v=5MaWu1wj8Ao",
-      "title": "Four Nights. What I Built In Four Nights.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:uOtepAZSMaw",
-      "source_url": "https://www.youtube.com/watch?v=uOtepAZSMaw",
-      "title": "Four Nights. AI Built The Conditions To Build Itself.",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
