@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-26T23:57:58.511340+00:00",
+  "generated_at": "2026-12-27T06:25:25.051810+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "beehiiv:https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
+      "source_url": "https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
+      "title": "What Phase 3 Looks Like From Inside the Work",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:BwKopr_V68k",
       "source_url": "https://www.youtube.com/watch?v=BwKopr_V68k",
@@ -272,13 +279,6 @@
       "source_id": "youtube:uOtepAZSMaw",
       "source_url": "https://www.youtube.com/watch?v=uOtepAZSMaw",
       "title": "Four Nights. AI Built The Conditions To Build Itself.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:w0F5Hwh3mXQ",
-      "source_url": "https://www.youtube.com/watch?v=w0F5Hwh3mXQ",
-      "title": "Creighton Recall Voting Manipulation Explainer Vision Deck",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
