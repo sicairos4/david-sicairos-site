@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-28T03:12:59.655197+00:00",
+  "generated_at": "2026-12-28T12:20:09.927923+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:gLi9mrCpbfk",
+      "source_url": "https://www.youtube.com/watch?v=gLi9mrCpbfk",
+      "title": "AI Scale Mobile Dec27 2026",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:d-OWMWiG7Do",
+      "source_url": "https://www.youtube.com/watch?v=d-OWMWiG7Do",
+      "title": "Mask Off Mobile Dec27 2026",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:_qhMyC-RO3g",
+      "source_url": "https://www.youtube.com/watch?v=_qhMyC-RO3g",
+      "title": "Castle 5 Wide Dec27 2026",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:NKK1cb4C_g8",
+      "source_url": "https://www.youtube.com/watch?v=NKK1cb4C_g8",
+      "title": "Castle 10 Wide Dec27 2026",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:TxM6qmqVhXw",
+      "source_url": "https://www.youtube.com/watch?v=TxM6qmqVhXw",
+      "title": "Castle 15 Wide Dec27 2026",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:XI5bGKadG-Q",
+      "source_url": "https://www.youtube.com/watch?v=XI5bGKadG-Q",
+      "title": "Mask Off Timeline Dec 27 2026 One Hour",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:iVoJpin_rNk",
+      "source_url": "https://www.youtube.com/watch?v=iVoJpin_rNk",
+      "title": "Five AIs A Day, Eight Brains, One Doctorate",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:M0DkETFLqL0",
+      "source_url": "https://www.youtube.com/watch?v=M0DkETFLqL0",
+      "title": "Midday Dec 27 2026 Scientific One Hour Mobile",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:fFlTKkVRE1Q",
+      "source_url": "https://www.youtube.com/watch?v=fFlTKkVRE1Q",
+      "title": "Midday Dec 27 2026 Scientific One Hour",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:7NDhBVZFG3Y",
       "source_url": "https://www.youtube.com/watch?v=7NDhBVZFG3Y",
@@ -216,69 +279,6 @@
       "source_id": "youtube:E5RbFI9Nw-U",
       "source_url": "https://www.youtube.com/watch?v=E5RbFI9Nw-U",
       "title": "Christmas morning in the 209 and the work still starts with people.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:3dJ6Z_b0mSw",
-      "source_url": "https://www.youtube.com/watch?v=3dJ6Z_b0mSw",
-      "title": "Christmas Eve Night Warmth Records And Tomorrow Ready",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:x4U_0cdmizE",
-      "source_url": "https://www.youtube.com/watch?v=x4U_0cdmizE",
-      "title": "Christmas Morning Startup Wake Up Calm And Choose One Win",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:IWEdiqx-f8k",
-      "source_url": "https://www.youtube.com/watch?v=IWEdiqx-f8k",
-      "title": "Christmas Morning Startup Wake Up Calm And Choose One Win",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Y2QWx4EN8B8",
-      "source_url": "https://www.youtube.com/watch?v=Y2QWx4EN8B8",
-      "title": "Midday Reset Rest On Purpose And Choose One Outcome",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Q1lx1nhHdlA",
-      "source_url": "https://www.youtube.com/watch?v=Q1lx1nhHdlA",
-      "title": "David Teaches Himself Building Live: The Post First System",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/phase-three-is-moving",
-      "source_url": "https://209connect.beehiiv.com/p/phase-three-is-moving",
-      "title": "Phase three is moving",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:iLBKf90Cr4w",
-      "source_url": "https://www.youtube.com/watch?v=iLBKf90Cr4w",
-      "title": "Bare Minimum Is Sad",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Oe8aT2Cel-k",
-      "source_url": "https://www.youtube.com/watch?v=Oe8aT2Cel-k",
-      "title": "Five Corners Billboard Who Pays Who Decides",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:k9Bqo7sT-Og",
-      "source_url": "https://www.youtube.com/watch?v=k9Bqo7sT-Og",
-      "title": "Five Corners Billboard Who Pays Who Decides",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
