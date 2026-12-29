@@ -278,6 +278,19 @@
       "origin": "public_bluesky"
     },
     {
+      "id": "youtube-bmczMn5HjzQ",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Replicate the System",
+      "caption": "We built it once. Now we teach it so families can build their own. HUD homelessness money is in court this week and local beds are the question. What should Merced protect first?",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-29T15:43:01+00:00",
+      "url": "https://www.youtube.com/watch?v=bmczMn5HjzQ",
+      "thumbnail": "https://i3.ytimg.com/vi/bmczMn5HjzQ/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-Epoj7nuzaiU",
       "platform": "youtube",
       "kind": "video",
@@ -458,30 +471,17 @@
       "url": "https://www.youtube.com/watch?v=BxJomWEYSdA",
       "thumbnail": "https://i3.ytimg.com/vi/BxJomWEYSdA/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-Gm9Ij6Tnyis",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "One Full Asset: Choose Your Learning Door | 209. Dec 28 2026",
-      "caption": "Visual Aural Read Write Kinesthetic Multimodal. One full asset pack voiceover captions wide tall framework QA receipts. Which door is yours? 209connect.com\n\nChapters\n00:00 Choose door\n00:30 Audio talks\n01:00 Seven steps\n01:30 Picture rules\n02:00 Feel think do\n02:30 Video types\n03:00 Asset rows\n03:30 Spider web\n04:00 Vault\n04:30 QA\n05:00 Receipt\n05:30 Choose",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-28T16:57:41+00:00",
-      "url": "https://www.youtube.com/watch?v=Gm9Ij6Tnyis",
-      "thumbnail": "https://i4.ytimg.com/vi/Gm9Ij6Tnyis/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
-      "state": "collected",
-      "collected_at": "2026-12-29T10:02:15.118545+00:00",
-      "count": 12
+      "state": "collection_unavailable",
+      "last_attempt_at": "2026-12-29T18:00:11.685135+00:00",
+      "retained_previous_collection": true
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-29T10:02:16.327102+00:00",
+      "collected_at": "2026-12-29T18:00:12.503031+00:00",
       "count": 15
     }
   },
