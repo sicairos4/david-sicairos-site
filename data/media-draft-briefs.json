@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-29T04:52:33.752996+00:00",
+  "generated_at": "2026-12-29T13:54:22.434659+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:Epoj7nuzaiU",
+      "source_url": "https://www.youtube.com/watch?v=Epoj7nuzaiU",
+      "title": "The Chess Move One Newspaper Answered",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:1C93qbR_zyA",
+      "source_url": "https://www.youtube.com/watch?v=1C93qbR_zyA",
+      "title": "Illegally Fired, The 13 Pages, Read It Yourself",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:4IQ45aap8_U",
+      "source_url": "https://www.youtube.com/watch?v=4IQ45aap8_U",
+      "title": "CrossCurrents Dec 28 2026 Short David Sicairos",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:CKRvpaj1fZ4",
+      "source_url": "https://www.youtube.com/watch?v=CKRvpaj1fZ4",
+      "title": "CrossCurrents Dec 28 2026 Tall Mobile David Sicairos",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:2EmCfRFTRf4",
+      "source_url": "https://www.youtube.com/watch?v=2EmCfRFTRf4",
+      "title": "CrossCurrents Dec 28 2026 Wide TV David Sicairos",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:0JMmxPdH31s",
       "source_url": "https://www.youtube.com/watch?v=0JMmxPdH31s",
@@ -244,41 +279,6 @@
       "source_id": "youtube:CIYB6UB9xQ0",
       "source_url": "https://www.youtube.com/watch?v=CIYB6UB9xQ0",
       "title": "Night Closeout",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
-      "source_url": "https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
-      "title": "What Phase 3 Looks Like From Inside the Work",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:BwKopr_V68k",
-      "source_url": "https://www.youtube.com/watch?v=BwKopr_V68k",
-      "title": "Who authorized the AETA endorsement?",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:QDmRMO0scHw",
-      "source_url": "https://www.youtube.com/watch?v=QDmRMO0scHw",
-      "title": "Endorsement real. Logo not authorized.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:giQw4sNH1rg",
-      "source_url": "https://www.youtube.com/watch?v=giQw4sNH1rg",
-      "title": "The endorsement was real. The logo was not authorized.",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:H2qreYExpPA",
-      "source_url": "https://www.youtube.com/watch?v=H2qreYExpPA",
-      "title": "Transition. Living The Dream",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
