@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-29T13:54:22.434659+00:00",
+  "generated_at": "2026-12-29T21:29:32.909768+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:MwkZ-SsccIs",
+      "source_url": "https://www.youtube.com/watch?v=MwkZ-SsccIs",
+      "title": "Who Do You Trust More? Exact Words Matter",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:wBB-e0m7JOE",
+      "source_url": "https://www.youtube.com/watch?v=wBB-e0m7JOE",
+      "title": "209 Receipt Orb. She Wins 90 Percent. Receipts Decide.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:BARB_AmA-nw",
+      "source_url": "https://www.youtube.com/watch?v=BARB_AmA-nw",
+      "title": "I Am Fighting With My AI And She Wins 90 Percent",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:k3FH_wG5Tns",
+      "source_url": "https://www.youtube.com/watch?v=k3FH_wG5Tns",
+      "title": "Ethical Leverage Opens Doors. Unethical Leverage Locks Them.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:c1o5rgPax9g",
+      "source_url": "https://www.youtube.com/watch?v=c1o5rgPax9g",
+      "title": "Hang Out With David. Sovereign Orbs and Building Live",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:bmczMn5HjzQ",
+      "source_url": "https://www.youtube.com/watch?v=bmczMn5HjzQ",
+      "title": "Replicate the System",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:Epoj7nuzaiU",
       "source_url": "https://www.youtube.com/watch?v=Epoj7nuzaiU",
@@ -237,48 +279,6 @@
       "source_id": "youtube:6xuzJxE598Y",
       "source_url": "https://www.youtube.com/watch?v=6xuzJxE598Y",
       "title": "Morning Dec 27, 2026 — Highlights That Make an Impact",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:WpT0QvgIOMM",
-      "source_url": "https://www.youtube.com/watch?v=WpT0QvgIOMM",
-      "title": "Top Video Commentary",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:OE22uCPQPII",
-      "source_url": "https://www.youtube.com/watch?v=OE22uCPQPII",
-      "title": "Solo Apps and Tools Journey",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:BQattu2uHp0",
-      "source_url": "https://www.youtube.com/watch?v=BQattu2uHp0",
-      "title": "Environment, Brother, and College",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/dec-27-at-209connect-selector-intelligence-in-a-bottle",
-      "source_url": "https://209connect.beehiiv.com/p/dec-27-at-209connect-selector-intelligence-in-a-bottle",
-      "title": "Dec 27 at 209connect: Selector Intelligence in a Bottle",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "beehiiv:https://209connect.beehiiv.com/p/sunday-dec-27-two-lanes-from-winton",
-      "source_url": "https://209connect.beehiiv.com/p/sunday-dec-27-two-lanes-from-winton",
-      "title": "Sunday Dec. 27: Two Lanes From Winton",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:CIYB6UB9xQ0",
-      "source_url": "https://www.youtube.com/watch?v=CIYB6UB9xQ0",
-      "title": "Night Closeout",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
