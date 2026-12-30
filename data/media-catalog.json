@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T21:29:32.909768+00:00",
+  "generated_at": "2026-12-30T02:08:42.477556+00:00",
   "items": [
+    {
+      "id": "youtube:Jr0HCOgchvY",
+      "platform": "youtube",
+      "title": "Night Wind Down | Guided Sleep Meditation & Gratitude Journaling",
+      "published_at": "2026-12-29T21:48:11+00:00",
+      "url": "https://www.youtube.com/watch?v=Jr0HCOgchvY",
+      "description": "",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
+      "state": "public_source_observed",
+      "published_date": {
+        "original": "2026-12-29T21:48:11+00:00",
+        "precision": "second",
+        "utc_iso": "2026-12-29T21:48:11+00:00",
+        "utc_epoch": 1798580891,
+        "timezone_assumed_utc": false
+      }
+    },
     {
       "id": "youtube:MwkZ-SsccIs",
       "platform": "youtube",
@@ -9,7 +26,7 @@
       "published_at": "2026-12-29T21:24:42+00:00",
       "url": "https://www.youtube.com/watch?v=MwkZ-SsccIs",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T21:24:42+00:00",
@@ -26,7 +43,7 @@
       "published_at": "2026-12-29T21:23:58+00:00",
       "url": "https://www.youtube.com/watch?v=wBB-e0m7JOE",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T21:23:58+00:00",
@@ -43,7 +60,7 @@
       "published_at": "2026-12-29T21:23:52+00:00",
       "url": "https://www.youtube.com/watch?v=BARB_AmA-nw",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T21:23:52+00:00",
@@ -60,7 +77,7 @@
       "published_at": "2026-12-29T21:23:35+00:00",
       "url": "https://www.youtube.com/watch?v=k3FH_wG5Tns",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T21:23:35+00:00",
@@ -77,7 +94,7 @@
       "published_at": "2026-12-29T21:21:19+00:00",
       "url": "https://www.youtube.com/watch?v=c1o5rgPax9g",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T21:21:19+00:00",
@@ -94,7 +111,7 @@
       "published_at": "2026-12-29T15:43:01+00:00",
       "url": "https://www.youtube.com/watch?v=bmczMn5HjzQ",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T15:43:01+00:00",
@@ -111,7 +128,7 @@
       "published_at": "2026-12-29T06:31:13+00:00",
       "url": "https://www.youtube.com/watch?v=Epoj7nuzaiU",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T06:31:13+00:00",
@@ -128,7 +145,7 @@
       "published_at": "2026-12-29T05:22:27+00:00",
       "url": "https://www.youtube.com/watch?v=1C93qbR_zyA",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T05:22:27+00:00",
@@ -145,7 +162,7 @@
       "published_at": "2026-12-29T00:47:29+00:00",
       "url": "https://www.youtube.com/watch?v=4IQ45aap8_U",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T00:47:29+00:00",
@@ -162,7 +179,7 @@
       "published_at": "2026-12-29T00:46:10+00:00",
       "url": "https://www.youtube.com/watch?v=CKRvpaj1fZ4",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T00:46:10+00:00",
@@ -179,7 +196,7 @@
       "published_at": "2026-12-29T00:44:27+00:00",
       "url": "https://www.youtube.com/watch?v=2EmCfRFTRf4",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-29T00:44:27+00:00",
@@ -196,7 +213,7 @@
       "published_at": "2026-12-28T21:42:00+00:00",
       "url": "https://www.youtube.com/watch?v=0JMmxPdH31s",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-28T21:42:00+00:00",
@@ -213,7 +230,7 @@
       "published_at": "2026-12-28T20:28:40+00:00",
       "url": "https://www.youtube.com/watch?v=Kkr_7BH4oEI",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-28T20:28:40+00:00",
@@ -230,7 +247,7 @@
       "published_at": "2026-12-28T20:26:52+00:00",
       "url": "https://www.youtube.com/watch?v=8n-yxsJvkoA",
       "description": "",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "2026-12-28T20:26:52+00:00",
@@ -366,7 +383,7 @@
       "published_at": "Mon, 28 Dec 2026 16:02:44 +0000",
       "url": "https://209connect.beehiiv.com/p/what-the-judge-kept-what-changed-today",
       "description": "Two claims move forward. One name was not pleaded right the first time. Today is the amended complaint deadline.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 28 Dec 2026 16:02:44 +0000",
@@ -740,7 +757,7 @@
       "published_at": "Sun, 27 Dec 2026 13:25:51 +0000",
       "url": "https://209connect.beehiiv.com/p/dec-27-at-209connect-selector-intelligence-in-a-bottle",
       "description": "Business clarity for a sovereign dad who chooses before he pours.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 27 Dec 2026 13:25:51 +0000",
@@ -757,7 +774,7 @@
       "published_at": "Sun, 27 Dec 2026 13:25:40 +0000",
       "url": "https://209connect.beehiiv.com/p/sunday-dec-27-two-lanes-from-winton",
       "description": "Covered California, AB 2148, and trust between Winton and Sacramento",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 27 Dec 2026 13:25:40 +0000",
@@ -791,7 +808,7 @@
       "published_at": "Sun, 27 Dec 2026 00:56:02 +0000",
       "url": "https://209connect.beehiiv.com/p/what-phase-3-looks-like-from-inside-the-work",
       "description": "A short public note from my own case study, with the full post set for December 27 at 3:40 AM.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 27 Dec 2026 00:56:02 +0000",
@@ -944,7 +961,7 @@
       "published_at": "Sat, 26 Dec 2026 15:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/the-question-is-open-what-opportunity-should-every-teenager-experience",
       "description": "One real opportunity can change what a young person believes is possible. Answer in your own words.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 26 Dec 2026 15:00:00 +0000",
@@ -1233,7 +1250,7 @@
       "published_at": "Fri, 25 Dec 2026 01:08:49 +0000",
       "url": "https://209connect.beehiiv.com/p/phase-three-is-moving",
       "description": "Phase two lasted about a week",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 25 Dec 2026 01:08:49 +0000",
@@ -1981,7 +1998,7 @@
       "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
       "url": "https://209connect.beehiiv.com/p/still-listening-read-the-pamphlet-answer-the-survey",
       "description": "A fresh follow-up on Boyenga and Merced County public education — read the pamphlet, answer the survey, and share this with 3 people.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Dec 2026 16:00:00 +0000",
@@ -1998,7 +2015,7 @@
       "published_at": "Tue, 22 Dec 2026 14:14:35 +0000",
       "url": "https://209connect.beehiiv.com/p/early-morning-builders-keep-receipts",
       "description": "AI accountability starts with records the community can check",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 22 Dec 2026 14:14:35 +0000",
@@ -2083,7 +2100,7 @@
       "published_at": "Mon, 21 Dec 2026 14:12:04 +0000",
       "url": "https://209connect.beehiiv.com/p/frustrations-are-unsolved-problems-silence-answers-too",
       "description": "Finals are done. Read the pamphlet, answer the survey, and share this with 3 people.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 21 Dec 2026 14:12:04 +0000",
@@ -2168,7 +2185,7 @@
       "published_at": "Sat, 19 Dec 2026 03:05:56 +0000",
       "url": "https://209connect.beehiiv.com/p/the-board-knows-peterson-knows-the-board-knows",
       "description": "Board at 3:50. Peterson at 3:51. Grand Jury at 3:59. Here is why the order matters.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 19 Dec 2026 03:05:56 +0000",
@@ -2661,7 +2678,7 @@
       "published_at": "Wed, 16 Dec 2026 21:19:35 +0000",
       "url": "https://209connect.beehiiv.com/p/who-is-hot-who-is-silent-and-who-decided-by-987-votes",
       "description": "Boyenga, AESD, CrossCurrents, Lara, salary, endorsements, and the scorecard.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Wed, 16 Dec 2026 21:19:35 +0000",
@@ -2848,7 +2865,7 @@
       "published_at": "Mon, 07 Dec 2026 03:48:33 +0000",
       "url": "https://209connect.beehiiv.com/p/my-federal-case-against-muhsd-is-moving-forward-444c",
       "description": "A judge signed the order on November 30. The core of Sicairos v. MUHSD is going ahead.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 07 Dec 2026 03:48:33 +0000",
@@ -3273,7 +3290,7 @@
       "published_at": "Tue, 01 Dec 2026 06:43:23 +0000",
       "url": "https://209connect.beehiiv.com/p/the-answer-came-back-today",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 01 Dec 2026 06:43:23 +0000",
@@ -3732,7 +3749,7 @@
       "published_at": "Sat, 28 Nov 2026 02:58:30 +0000",
       "url": "https://209connect.beehiiv.com/p/back-to-school-here-s-what-worked-this-week-topic-by-topic",
       "description": "What worked this week, topic by topic — and how it fits together.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sat, 28 Nov 2026 02:58:30 +0000",
@@ -3868,7 +3885,7 @@
       "published_at": "Fri, 27 Nov 2026 00:45:01 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote-certification-is-monday-and-the-recall-clock-hasn-t-started",
       "description": "The MCOE race is 978 votes. Here is what happens next — and why the work starts now.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 27 Nov 2026 00:45:01 +0000",
@@ -4735,7 +4752,7 @@
       "published_at": "Mon, 23 Nov 2026 20:31:30 +0000",
       "url": "https://209connect.beehiiv.com/p/70-712-didn-t-vote",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Mon, 23 Nov 2026 20:31:30 +0000",
@@ -5704,7 +5721,7 @@
       "published_at": "Fri, 20 Nov 2026 21:32:43 +0000",
       "url": "https://209connect.beehiiv.com/p/the-race-is-decided-the-work-isn-t",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Fri, 20 Nov 2026 21:32:43 +0000",
@@ -6333,7 +6350,7 @@
       "published_at": "Tue, 17 Nov 2026 16:03:02 +0000",
       "url": "https://209connect.beehiiv.com/p/1-947-ballots-left",
       "description": "Boyenga 33,067, Lopez 32,059, about 1,947 ballots left. The next count is Tuesday, Nov 17, at 5:00 PM PT. Do not report a winner.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 17 Nov 2026 16:03:02 +0000",
@@ -7642,7 +7659,7 @@
       "published_at": "Tue, 03 Nov 2026 21:11:24 +0000",
       "url": "https://209connect.beehiiv.com/p/21-microbrands",
       "description": "I’ve been connecting the work behind the scenes—making more time for local news, personal stories, and tools you can use.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Tue, 03 Nov 2026 21:11:24 +0000",
@@ -7812,7 +7829,7 @@
       "published_at": "Sun, 18 Oct 2026 18:23:32 +0000",
       "url": "https://209connect.beehiiv.com/p/16-days-out",
       "description": "They thought they were ending a career. They were actually clearing the site for a new build.",
-      "observed_at": "2026-12-29T21:29:32.909768+00:00",
+      "observed_at": "2026-12-30T02:08:42.477556+00:00",
       "state": "public_source_observed",
       "published_date": {
         "original": "Sun, 18 Oct 2026 18:23:32 +0000",
@@ -8098,15 +8115,15 @@
   "sources": {
     "youtube": {
       "status": "ok",
-      "last_attempt_at": "2026-12-29T21:29:32.909768+00:00",
-      "last_success_at": "2026-12-29T21:29:32.909768+00:00",
+      "last_attempt_at": "2026-12-30T02:08:42.477556+00:00",
+      "last_success_at": "2026-12-30T02:08:42.477556+00:00",
       "returned_count": 15,
       "coverage": "recent_feed_window_not_full_archive"
     },
     "beehiiv": {
       "status": "ok",
-      "last_attempt_at": "2026-12-29T21:29:32.909768+00:00",
-      "last_success_at": "2026-12-29T21:29:32.909768+00:00",
+      "last_attempt_at": "2026-12-30T02:08:42.477556+00:00",
+      "last_success_at": "2026-12-30T02:08:42.477556+00:00",
       "returned_count": 20,
       "coverage": "public_feed_window",
       "feed_url": "https://rss.beehiiv.com/feeds/o5XABkm90h.xml"
@@ -8115,7 +8132,7 @@
       "status": "blocked",
       "last_success_at": null,
       "owner_reported_uploads": 8,
-      "last_attempt_at": "2026-12-29T21:29:32.909768+00:00",
+      "last_attempt_at": "2026-12-30T02:08:42.477556+00:00",
       "error_type": "RuntimeError"
     }
   }

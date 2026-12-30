@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-29T21:29:32.909768+00:00",
+  "generated_at": "2026-12-30T02:08:42.477556+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:Jr0HCOgchvY",
+      "source_url": "https://www.youtube.com/watch?v=Jr0HCOgchvY",
+      "title": "Night Wind Down | Guided Sleep Meditation & Gratitude Journaling",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:MwkZ-SsccIs",
       "source_url": "https://www.youtube.com/watch?v=MwkZ-SsccIs",
@@ -272,13 +279,6 @@
       "source_id": "youtube:t_kugQdP6bU",
       "source_url": "https://www.youtube.com/watch?v=t_kugQdP6bU",
       "title": "Morning Highlights Dec 27, 2026 #Shorts",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:6xuzJxE598Y",
-      "source_url": "https://www.youtube.com/watch?v=6xuzJxE598Y",
-      "title": "Morning Dec 27, 2026 — Highlights That Make an Impact",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
