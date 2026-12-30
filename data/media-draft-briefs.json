@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-30T09:48:10.404812+00:00",
+  "generated_at": "2026-12-30T17:59:42.886803+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:GNDM7puWpNM",
+      "source_url": "https://www.youtube.com/watch?v=GNDM7puWpNM",
+      "title": "Morning Aims Dec 30 Atwater 382 Floor 420 Goal Boyenga Answers Due 5 PM",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:Poa7nzYOP7E",
       "source_url": "https://www.youtube.com/watch?v=Poa7nzYOP7E",
@@ -272,13 +279,6 @@
       "source_id": "youtube:XI5bGKadG-Q",
       "source_url": "https://www.youtube.com/watch?v=XI5bGKadG-Q",
       "title": "Mask Off Timeline Dec 27 2026 One Hour",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:iVoJpin_rNk",
-      "source_url": "https://www.youtube.com/watch?v=iVoJpin_rNk",
-      "title": "Five AIs A Day, Eight Brains, One Doctorate",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
