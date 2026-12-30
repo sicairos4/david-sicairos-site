@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-30T17:59:42.886803+00:00",
+  "generated_at": "2026-12-30T23:58:34.231343+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:jbU7oXRnIWk",
+      "source_url": "https://www.youtube.com/watch?v=jbU7oXRnIWk",
+      "title": "Midday Corrects Updated Dec 30",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:GNDM7puWpNM",
       "source_url": "https://www.youtube.com/watch?v=GNDM7puWpNM",
@@ -272,13 +279,6 @@
       "source_id": "youtube:TxM6qmqVhXw",
       "source_url": "https://www.youtube.com/watch?v=TxM6qmqVhXw",
       "title": "Castle 15 Wide Dec27 2026",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:XI5bGKadG-Q",
-      "source_url": "https://www.youtube.com/watch?v=XI5bGKadG-Q",
-      "title": "Mask Off Timeline Dec 27 2026 One Hour",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
