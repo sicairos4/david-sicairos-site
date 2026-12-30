@@ -278,6 +278,19 @@
       "origin": "public_bluesky"
     },
     {
+      "id": "youtube-GNDM7puWpNM",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Morning Aims Dec 30 Atwater 382 Floor 420 Goal Boyenga Answers Due 5 PM",
+      "caption": "Morning aims for Dec 30 in Atwater. Wind until 7 PM. Boyenga answers due at 5 PM. Story plus number plus record. Send this to one parent in your town. What should a public office publish before families have to ask? Comments open.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-30T15:43:41+00:00",
+      "url": "https://www.youtube.com/watch?v=GNDM7puWpNM",
+      "thumbnail": "https://i4.ytimg.com/vi/GNDM7puWpNM/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-Poa7nzYOP7E",
       "platform": "youtube",
       "kind": "video",
@@ -458,30 +471,17 @@
       "url": "https://www.youtube.com/watch?v=1C93qbR_zyA",
       "thumbnail": "https://i2.ytimg.com/vi/1C93qbR_zyA/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-4IQ45aap8_U",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "CrossCurrents Dec 28 2026 Short David Sicairos",
-      "caption": "CrossCurrents — Short edition.\n\nRead the record, publish the receipts, and keep the conversation in the open. Comments are open: bring evidence, context, and corrections.\n\nWide TV edition: https://youtu.be/2EmCfRFTRf4\nTall mobile edition: https://youtube.com/shorts/CKRvpaj1fZ4\n\nSubscribe for the next CrossCurrents update.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-29T00:47:29+00:00",
-      "url": "https://www.youtube.com/watch?v=4IQ45aap8_U",
-      "thumbnail": "https://i1.ytimg.com/vi/4IQ45aap8_U/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collection_unavailable",
-      "last_attempt_at": "2026-12-30T11:53:06.994311+00:00",
+      "last_attempt_at": "2026-12-30T19:31:32.279246+00:00",
       "retained_previous_collection": true
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-30T11:53:07.100335+00:00",
+      "collected_at": "2026-12-30T19:31:33.236720+00:00",
       "count": 15
     }
   },
