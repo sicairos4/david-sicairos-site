@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-31T15:41:04.372799+00:00",
+  "generated_at": "2026-12-31T22:07:19.644484+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:DPVVDViFYDI",
+      "source_url": "https://www.youtube.com/watch?v=DPVVDViFYDI",
+      "title": "Steer the 209 Dec 31 — How We Decide What Posts Now",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:m7P5OO8CM_0",
+      "source_url": "https://www.youtube.com/watch?v=m7P5OO8CM_0",
+      "title": "Steer the 209 Dec 31 How We Decide What Posts Now",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:lMt56eZpvJs",
       "source_url": "https://www.youtube.com/watch?v=lMt56eZpvJs",
@@ -265,20 +279,6 @@
       "source_id": "youtube:oDr1DJeVOl0",
       "source_url": "https://www.youtube.com/watch?v=oDr1DJeVOl0",
       "title": "First Read Dec 28. Beehiiv Delivered 146",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:chQyB3g-mUA",
-      "source_url": "https://www.youtube.com/watch?v=chQyB3g-mUA",
-      "title": "Court Plain Facts Dec 28. Allegation And Ruling Labels",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:JwnsTlY0OcY",
-      "source_url": "https://www.youtube.com/watch?v=JwnsTlY0OcY",
-      "title": "Direct Channel Dec 28. Side Stories Make Systems Sick",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
