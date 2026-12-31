@@ -278,6 +278,32 @@
       "origin": "public_bluesky"
     },
     {
+      "id": "youtube-DPVVDViFYDI",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Steer the 209 Dec 31 — How We Decide What Posts Now",
+      "caption": "FIRED hook, steering door: the Dec 31 explainer for how we decide what posts now. Boyenga record in brief — endorsement real, logo acceptable Dec 29, eight questions due Dec 30, 5 PM, deadline passed with no written answer, email sent Dec 31, 12:08 PM. Asking in writing is never fake, never illegal, nobody liable for a dated question. Silence dated, never an admission.Watch the explainer: https://youtu.be/m7P5OO8CM_0Receipts: https://209connect.comComments open — who answers in writing first in 2027? It starts at home. Speak up.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-31T21:26:06+00:00",
+      "url": "https://www.youtube.com/watch?v=DPVVDViFYDI",
+      "thumbnail": "https://i1.ytimg.com/vi/DPVVDViFYDI/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
+      "id": "youtube-m7P5OO8CM_0",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Steer the 209 Dec 31 How We Decide What Posts Now",
+      "caption": "How we decide what posts now — the steering explainer for December 31. Ten agents, one standard, building live. Silence is dated, never an admission.\n\nReceipts: https://209connect.com\nComments are open — what should be answered in writing first in 2027?\n\nIt starts at home. Speak up.",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-31T20:55:09+00:00",
+      "url": "https://www.youtube.com/watch?v=m7P5OO8CM_0",
+      "thumbnail": "https://i2.ytimg.com/vi/m7P5OO8CM_0/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-lMt56eZpvJs",
       "platform": "youtube",
       "kind": "video",
@@ -445,43 +471,17 @@
       "url": "https://www.youtube.com/watch?v=ctbGxGCDqAI",
       "thumbnail": "https://i4.ytimg.com/vi/ctbGxGCDqAI/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-3Kg-nL01vN4",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Midday Corrects December 30 2026 Volume Solved Qualified Attention Next",
-      "caption": "Unlock your entrepreneurial potential with our video series on Entrepreneurship, Mindset, Marketing, Sales, Small Business, Branding, and Personal Development!\n\nJoin us as we delve into topics like:\n\nDeveloping a Growth Mindset for Success\nMastering Marketing Strategies for Small Businesses\nBuilding a Strong Brand Identity that Stands Out\nEffective Sales Techniques to Close More Deals\nAnd much more!\n\nLearn from industry experts and gain valuable insights to:\n\nOvercome challenges and achieve your business goals\nAttract more customers and boost your sales\nBuild a thriving brand that resonates with your target audience\nUnleash your full potential and achieve your personal best\n\nThousands of viewers have already benefited from our engaging content. Watch now and join the journey!",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-31T02:55:44+00:00",
-      "url": "https://www.youtube.com/watch?v=3Kg-nL01vN4",
-      "thumbnail": "https://i4.ytimg.com/vi/3Kg-nL01vN4/hqdefault.jpg",
-      "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-l9WJFW-4_qE",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Midday Corrects December 30 2026",
-      "caption": "The record corrected in plain language, built in public in Atwater California.",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-31T02:48:56+00:00",
-      "url": "https://www.youtube.com/watch?v=l9WJFW-4_qE",
-      "thumbnail": "https://i1.ytimg.com/vi/l9WJFW-4_qE/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collection_unavailable",
-      "last_attempt_at": "2026-12-31T15:47:51.331092+00:00",
+      "last_attempt_at": "2026-12-31T21:53:37.367306+00:00",
       "retained_previous_collection": true
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-31T15:47:51.552934+00:00",
+      "collected_at": "2026-12-31T21:53:37.572650+00:00",
       "count": 15
     }
   },
