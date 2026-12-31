@@ -278,6 +278,19 @@
       "origin": "public_bluesky"
     },
     {
+      "id": "youtube-jbU7oXRnIWk",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "Midday Corrects Updated Dec 30",
+      "caption": "Unlock your entrepreneurial potential with our video series on Entrepreneurship, Mindset, Marketing, Sales, Small Business, Branding, and Personal Development!\n\nJoin us as we delve into topics like:\n\nDeveloping a Growth Mindset for Success\nMastering Marketing Strategies for Small Businesses\nBuilding a Strong Brand Identity that Stands Out\nEffective Sales Techniques to Close More Deals\nAnd much more!\n\nLearn from industry experts and gain valuable insights to:\n\nOvercome challenges and achieve your business goals\nAttract more customers and boost your sales\nBuild a thriving brand that resonates with your target audience\nUnleash your full potential and achieve your personal best\n\nThousands of viewers have already benefited from our engaging content. Watch now and join the journey!",
+      "account": "David Sicairos · YouTube",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-30T22:02:06+00:00",
+      "url": "https://www.youtube.com/watch?v=jbU7oXRnIWk",
+      "thumbnail": "https://i3.ytimg.com/vi/jbU7oXRnIWk/hqdefault.jpg",
+      "origin": "public_youtube"
+    },
+    {
       "id": "youtube-GNDM7puWpNM",
       "platform": "youtube",
       "kind": "video",
@@ -458,30 +471,17 @@
       "url": "https://www.youtube.com/watch?v=Epoj7nuzaiU",
       "thumbnail": "https://i2.ytimg.com/vi/Epoj7nuzaiU/hqdefault.jpg",
       "origin": "public_youtube"
-    },
-    {
-      "id": "youtube-1C93qbR_zyA",
-      "platform": "youtube",
-      "kind": "video",
-      "title": "Illegally Fired, The 13 Pages, Read It Yourself",
-      "caption": "Read the pages yourself. Families in Merced County deserve receipts they can check. What would you ask first?",
-      "account": "David Sicairos · YouTube",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-29T05:22:27+00:00",
-      "url": "https://www.youtube.com/watch?v=1C93qbR_zyA",
-      "thumbnail": "https://i2.ytimg.com/vi/1C93qbR_zyA/hqdefault.jpg",
-      "origin": "public_youtube"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collection_unavailable",
-      "last_attempt_at": "2026-12-30T19:31:32.279246+00:00",
+      "last_attempt_at": "2026-12-31T00:43:50.624781+00:00",
       "retained_previous_collection": true
     },
     "youtube": {
       "state": "collected",
-      "collected_at": "2026-12-30T19:31:33.236720+00:00",
+      "collected_at": "2026-12-31T00:43:51.020949+00:00",
       "count": 15
     }
   },
