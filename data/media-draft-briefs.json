@@ -1,7 +1,35 @@
 {
-  "generated_at": "2027-01-01T03:09:29.235235+00:00",
+  "generated_at": "2027-01-01T11:45:14.384367+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:k2m864Y-ui8",
+      "source_url": "https://www.youtube.com/watch?v=k2m864Y-ui8",
+      "title": "A Substitute Walks In. The Classroom Tells the Truth.",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:5hVlnt1uCu4",
+      "source_url": "https://www.youtube.com/watch?v=5hVlnt1uCu4",
+      "title": "Parents: What Is School Not Telling You at the Kitchen Table?",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:Plwsqxl9bP4",
+      "source_url": "https://www.youtube.com/watch?v=Plwsqxl9bP4",
+      "title": "Always Do the Right Thing — Even in the Dark",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:XEDZbQIUudY",
+      "source_url": "https://www.youtube.com/watch?v=XEDZbQIUudY",
+      "title": "Midday CORRECTS Dec 31 Always Do The Right Thing Full 44 Minutes 41 Seconds",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:DPVVDViFYDI",
       "source_url": "https://www.youtube.com/watch?v=DPVVDViFYDI",
@@ -251,34 +279,6 @@
       "source_id": "youtube:2EmCfRFTRf4",
       "source_url": "https://www.youtube.com/watch?v=2EmCfRFTRf4",
       "title": "CrossCurrents Dec 28 2026 Wide TV David Sicairos",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:0JMmxPdH31s",
-      "source_url": "https://www.youtube.com/watch?v=0JMmxPdH31s",
-      "title": "Tesla The Man Not Car Castle Quick Facts Receipts",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:Kkr_7BH4oEI",
-      "source_url": "https://www.youtube.com/watch?v=Kkr_7BH4oEI",
-      "title": "Empathy Plus Record Dec 28. Care And Accountability",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:8n-yxsJvkoA",
-      "source_url": "https://www.youtube.com/watch?v=8n-yxsJvkoA",
-      "title": "Bluesky Gap Dec 28. Twelve Landed Target Fifty Five",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:oDr1DJeVOl0",
-      "source_url": "https://www.youtube.com/watch?v=oDr1DJeVOl0",
-      "title": "First Read Dec 28. Beehiiv Delivered 146",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
