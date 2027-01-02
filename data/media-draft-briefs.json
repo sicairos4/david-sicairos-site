@@ -1,7 +1,42 @@
 {
-  "generated_at": "2027-01-02T01:32:11.065769+00:00",
+  "generated_at": "2027-01-02T08:23:17.941858+00:00",
   "publishing_enabled": false,
   "briefs": [
+    {
+      "source_id": "youtube:XIhAR0jyXTc",
+      "source_url": "https://www.youtube.com/watch?v=XIhAR0jyXTc",
+      "title": "JANUARY 2 IN THE 209 IN ONE MINUTE",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:JGL7WH0uZlA",
+      "source_url": "https://www.youtube.com/watch?v=JGL7WH0uZlA",
+      "title": "DAY ONE LESSONS IN PLAIN WORDS",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:ZUpZ9H9JpkM",
+      "source_url": "https://www.youtube.com/watch?v=ZUpZ9H9JpkM",
+      "title": "DAY ONE CLOSEOUT IN ONE ROOM",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:_cHTiYdZdxI",
+      "source_url": "https://www.youtube.com/watch?v=_cHTiYdZdxI",
+      "title": "1 Billion XRP Unlocked Today. XRP Escrow Mechanics Explained",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
+    {
+      "source_id": "youtube:KAu-SApMnCA",
+      "source_url": "https://www.youtube.com/watch?v=KAu-SApMnCA",
+      "title": "Crypto Amplifier Cycle Flare FXRP Core Vault Explained",
+      "state": "draft_requires_review",
+      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
+    },
     {
       "source_id": "youtube:bS38YH7290k",
       "source_url": "https://www.youtube.com/watch?v=bS38YH7290k",
@@ -244,41 +279,6 @@
       "source_id": "youtube:kymArl2l4pQ",
       "source_url": "https://www.youtube.com/watch?v=kymArl2l4pQ",
       "title": "Closer Consolidates December 30 2026 Full 44 Minutes 41 Seconds Atwater",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:m86pfByG9PY",
-      "source_url": "https://www.youtube.com/watch?v=m86pfByG9PY",
-      "title": "Score The Calls Before You Believe Them",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:q3PKIZ2MQlU",
-      "source_url": "https://www.youtube.com/watch?v=q3PKIZ2MQlU",
-      "title": "Final Closure December 30 2026. 44 Minutes 41 Seconds. Receipts Counted",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:ctbGxGCDqAI",
-      "source_url": "https://www.youtube.com/watch?v=ctbGxGCDqAI",
-      "title": "Night Closeout December 30 2026 Receipts Counted Tomorrow Covered California",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:3Kg-nL01vN4",
-      "source_url": "https://www.youtube.com/watch?v=3Kg-nL01vN4",
-      "title": "Midday Corrects December 30 2026 Volume Solved Qualified Attention Next",
-      "state": "draft_requires_review",
-      "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
-    },
-    {
-      "source_id": "youtube:l9WJFW-4_qE",
-      "source_url": "https://www.youtube.com/watch?v=l9WJFW-4_qE",
-      "title": "Midday Corrects December 30 2026",
       "state": "draft_requires_review",
       "instruction": "Prepare platform-specific social copy or an audio/video script from this source; review claims, freshness, rights and prior publication before approval."
     }
