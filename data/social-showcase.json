@@ -122,19 +122,6 @@
       "caption_is_excerpt": true
     },
     {
-      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5t2sgkinm26",
-      "platform": "bluesky",
-      "kind": "conversation",
-      "title": "Flood Watch starts 4 PM today in Merced County and wind builds after 1 PM. Sandbags, low roads, neighbor check. That ord",
-      "caption": "Flood Watch starts 4 PM today in Merced County and wind builds after 1 PM. Sandbags, low roads, neighbor check. That order matters.\n\nWhat is the first low road near you that families should avoid tonight?",
-      "account": "@davidsicairos.bsky.social",
-      "brand": "David Sicairos",
-      "published_at": "2026-12-29T16:22:03.127Z",
-      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5t2sgkinm26",
-      "thumbnail": null,
-      "origin": "public_bluesky"
-    },
-    {
       "id": "youtube-T3TJQZ-xZ1Q",
       "platform": "youtube",
       "kind": "video",
@@ -328,18 +315,31 @@
       "url": "https://www.youtube.com/watch?v=PKKlKrH9kd8",
       "thumbnail": "https://i1.ytimg.com/vi/PKKlKrH9kd8/hqdefault.jpg",
       "origin": "public_youtube"
+    },
+    {
+      "id": "at://did:plc:uwl6atgpbqehumm7b74nklox/app.bsky.feed.post/3n5t2sgkinm26",
+      "platform": "bluesky",
+      "kind": "conversation",
+      "title": "Flood Watch starts 4 PM today in Merced County and wind builds after 1 PM. Sandbags, low roads, neighbor check. That ord",
+      "caption": "Flood Watch starts 4 PM today in Merced County and wind builds after 1 PM. Sandbags, low roads, neighbor check. That order matters.\n\nWhat is the first low road near you that families should avoid tonight?",
+      "account": "@davidsicairos.bsky.social",
+      "brand": "David Sicairos",
+      "published_at": "2026-12-29T16:22:03.127Z",
+      "url": "https://bsky.app/profile/davidsicairos.bsky.social/post/3n5t2sgkinm26",
+      "thumbnail": null,
+      "origin": "public_bluesky"
     }
   ],
   "collection_status": {
     "bluesky": {
       "state": "collected",
-      "collected_at": "2027-01-02T00:42:34.986149+00:00",
+      "collected_at": "2027-01-02T07:15:20.936660+00:00",
       "count": 1
     },
     "youtube": {
-      "state": "collected",
-      "collected_at": "2027-01-02T00:42:35.149439+00:00",
-      "count": 15
+      "state": "collection_unavailable",
+      "last_attempt_at": "2027-01-02T07:15:20.985931+00:00",
+      "retained_previous_collection": true
     }
   },
   "collection_note": "Recent public source items, not a complete account archive. No posting credentials used.",
